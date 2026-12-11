@@ -1,0 +1,11 @@
+set_property PACKAGE_PIN BF10 [get_ports {Dout_0[0]}]
+set_property IOSTANDARD LVCMOS12 [get_ports {Dout_0[0]}]
+set_property IOSTANDARD LVCMOS12 [get_ports {Dout_1[0]}]
+set_property IOSTANDARD LVCMOS12 [get_ports {Dout_2[0]}]
+set_property IOSTANDARD LVCMOS12 [get_ports {Dout_3[0]}]
+set_property PACKAGE_PIN BF18 [get_ports {Dout_1[0]}]
+set_property PACKAGE_PIN BF15 [get_ports {Dout_2[0]}]
+set_property PACKAGE_PIN BF16 [get_ports {Dout_3[0]}]
+set_property IOSTANDARD LVCMOS12 [get_ports ext_reset_in_0]
+set_property PACKAGE_PIN BF8 [get_ports ext_reset_in_0]
+

@@ -1,0 +1,300 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x424D3211283E1594",
+      "device": "xc2ve3858-ssva2112-2MP-e-S",
+      "gen_directory": "../../../../Different_QoS_1.gen/sources_1/bd/RP1_RM2",
+      "name": "RP1_RM2",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2026.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "axi_noc2_0": "",
+      "axi_bram_ctrl_0": "",
+      "emb_mem_gen_0": "",
+      "ilconstant_0": ""
+    },
+    "interface_ports": {
+      "S00_INI_0": {
+        "mode": "Slave",
+        "vlnv_bus_definition": "xilinx.com:interface:inimm:1.0",
+        "vlnv": "xilinx.com:interface:inimm_rtl:1.0",
+        "parameters": {
+          "ADDR_WIDTH": {
+            "value": "64",
+            "value_src": "default"
+          },
+          "COMPUTED_STRATEGY": {
+            "value": "load",
+            "value_src": "default_prop"
+          },
+          "INI_STRATEGY": {
+            "value": "load"
+          }
+        },
+        "address_space_ref": "S00_INI_0",
+        "base_address": {
+          "minimum": "0x080000000000",
+          "maximum": "0x08000000FFFF",
+          "width": "64"
+        },
+        "bd_attributes": {
+          "TYPE": {
+            "value": "END_POINT",
+            "value_src": "auto"
+          }
+        },
+        "hdl_attributes": {
+          "LOCKED": {
+            "value": "FALSE",
+            "value_src": "default"
+          }
+        },
+        "port_maps": {
+          "INTERNOC": {
+            "physical_name": "S00_INI_0_internoc",
+            "direction": "I",
+            "left": "0",
+            "right": "0"
+          }
+        }
+      }
+    },
+    "ports": {
+      "aclk0_0": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "ASSOCIATED_RESET": {
+            "value": "s_axi_aresetn_0",
+            "value_src": "default"
+          },
+          "CLK_DOMAIN": {
+            "value": "RP1_RM2_aclk0_0",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "s_axi_aresetn_0": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
+      },
+      "Q_0": {
+        "type": "data",
+        "direction": "O",
+        "left": "15",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      }
+    },
+    "components": {
+      "axi_noc2_0": {
+        "vlnv": "xilinx.com:ip:axi_noc2:1.1",
+        "ip_revision": "2",
+        "xci_name": "RP1_RM2_axi_noc2_0_0",
+        "xci_path": "ip/RP1_RM2_axi_noc2_0_0/RP1_RM2_axi_noc2_0_0.xci",
+        "inst_hier_path": "axi_noc2_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "NUM_NSI": {
+            "value": "1"
+          },
+          "NUM_SI": {
+            "value": "0"
+          }
+        },
+        "interface_ports": {
+          "S00_INI": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:inimm:1.0",
+            "vlnv": "xilinx.com:interface:inimm_rtl:1.0",
+            "parameters": {
+              "CONNECTIONS": {
+                "value": "M00_AXI {read_bw {500} write_bw {500} read_avg_burst {4} write_avg_burst {4} }"
+              },
+              "INI_STRATEGY": {
+                "value": "load"
+              }
+            },
+            "bridges": [
+              "M00_AXI"
+            ],
+            "bd_attributes": {
+              "BRIDGES": {
+                "value": "M00_AXI",
+                "value_src": "auto"
+              },
+              "TYPE": {
+                "value": "INTERIOR",
+                "value_src": "auto"
+              }
+            }
+          },
+          "M00_AXI": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+            "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+            "parameters": {
+              "APERTURES": {
+                "value": "{0x800_0000_0000 64K}"
+              },
+              "DATA_WIDTH": {
+                "value": "32"
+              }
+            },
+            "base_address": {
+              "minimum": "0x080000000000",
+              "maximum": "0x08000000FFFF",
+              "width": "64"
+            },
+            "bd_attributes": {
+              "TYPE": {
+                "value": "INTERIOR",
+                "value_src": "auto"
+              }
+            }
+          }
+        }
+      },
+      "axi_bram_ctrl_0": {
+        "vlnv": "xilinx.com:ip:axi_bram_ctrl:4.1",
+        "ip_revision": "14",
+        "xci_name": "RP1_RM2_axi_bram_ctrl_0_0",
+        "xci_path": "ip/RP1_RM2_axi_bram_ctrl_0_0/RP1_RM2_axi_bram_ctrl_0_0.xci",
+        "inst_hier_path": "axi_bram_ctrl_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "SINGLE_PORT_BRAM": {
+            "value": "1"
+          }
+        },
+        "interface_ports": {
+          "S_AXI": {
+            "bd_attributes": {
+              "FUNCTION": {
+                "value": "BRAM_CTRL",
+                "value_src": "default"
+              }
+            }
+          }
+        }
+      },
+      "emb_mem_gen_0": {
+        "vlnv": "xilinx.com:ip:emb_mem_gen:1.0",
+        "ip_revision": "12",
+        "xci_name": "RP1_RM2_emb_mem_gen_0_0",
+        "xci_path": "ip/RP1_RM2_emb_mem_gen_0_0/RP1_RM2_emb_mem_gen_0_0.xci",
+        "inst_hier_path": "emb_mem_gen_0",
+        "has_run_ip_tcl": "true"
+      },
+      "ilconstant_0": {
+        "vlnv": "xilinx.com:inline_hdl:ilconstant:1.0"
+      }
+    },
+    "interface_nets": {
+      "S00_INI_0_1": {
+        "interface_ports": [
+          "S00_INI_0",
+          "axi_noc2_0/S00_INI"
+        ]
+      },
+      "axi_bram_ctrl_0_BRAM_PORTA": {
+        "interface_ports": [
+          "axi_bram_ctrl_0/BRAM_PORTA",
+          "emb_mem_gen_0/BRAM_PORTA"
+        ]
+      },
+      "axi_noc2_0_M00_AXI": {
+        "interface_ports": [
+          "axi_noc2_0/M00_AXI",
+          "axi_bram_ctrl_0/S_AXI"
+        ]
+      }
+    },
+    "nets": {
+      "aclk0_0_1": {
+        "ports": [
+          "aclk0_0",
+          "axi_noc2_0/aclk0",
+          "axi_bram_ctrl_0/s_axi_aclk"
+        ]
+      },
+      "ilconstant_0_dout": {
+        "ports": [
+          "ilconstant_0/dout",
+          "emb_mem_gen_0/regcea"
+        ]
+      },
+      "s_axi_aresetn_0_1": {
+        "ports": [
+          "s_axi_aresetn_0",
+          "axi_bram_ctrl_0/s_axi_aresetn"
+        ]
+      }
+    },
+    "addressing": {
+      "/": {
+        "address_spaces": {
+          "S00_INI_0": {
+            "range": "16E",
+            "width": "64",
+            "local_memory_map": {
+              "name": "S00_INI_0",
+              "description": "Address Space Segments",
+              "address_blocks": {
+                "S00_INI_0:APERTURE_0": {
+                  "name": "S00_INI_0:APERTURE_0",
+                  "display_name": "APERTURE_0",
+                  "base_address": "0x080000000000",
+                  "range": "64K",
+                  "width": "44",
+                  "usage": "all"
+                }
+              }
+            },
+            "segments": {
+              "SEG_axi_bram_ctrl_0_Mem0": {
+                "address_block": "/axi_bram_ctrl_0/S_AXI/Mem0",
+                "offset": "0x0000080000000000",
+                "range": "64K"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

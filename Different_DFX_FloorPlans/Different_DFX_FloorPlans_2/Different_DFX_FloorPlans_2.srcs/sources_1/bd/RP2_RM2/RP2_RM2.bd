@@ -1,0 +1,312 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x51188DCF3C075308",
+      "device": "xc2ve3858-ssva2112-2MP-e-S",
+      "gen_directory": "../../../../Different_DFX_FloorPlans_2.gen/sources_1/bd/RP2_RM2",
+      "name": "RP2_RM2",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2026.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "axi_noc2_0": "",
+      "axi_traffic_gen_0": ""
+    },
+    "interface_ports": {
+      "M00_INI": {
+        "mode": "Master",
+        "vlnv_bus_definition": "xilinx.com:interface:inimm:1.0",
+        "vlnv": "xilinx.com:interface:inimm_rtl:1.0",
+        "parameters": {
+          "ADDR_WIDTH": {
+            "value": "64",
+            "value_src": "default"
+          },
+          "COMPUTED_STRATEGY": {
+            "value": "driver"
+          },
+          "INI_STRATEGY": {
+            "value": "driver"
+          }
+        },
+        "memory_map_ref": "M00_INI",
+        "hdl_attributes": {
+          "LOCKED": {
+            "value": "FALSE",
+            "value_src": "default"
+          }
+        },
+        "port_maps": {
+          "INTERNOC": {
+            "physical_name": "M00_INI_internoc",
+            "direction": "O",
+            "left": "0",
+            "right": "0"
+          }
+        }
+      }
+    },
+    "ports": {
+      "aclk0": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "ASSOCIATED_RESET": {
+            "value": "s_axi_aresetn",
+            "value_src": "default"
+          },
+          "CLK_DOMAIN": {
+            "value": "bd_3838_ps11_0_0_pl0_ref_clk"
+          },
+          "FREQ_HZ": {
+            "value": "333329987"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "s_axi_aresetn": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
+      },
+      "core_ext_start": {
+        "direction": "I"
+      },
+      "core_ext_stop": {
+        "direction": "I"
+      }
+    },
+    "components": {
+      "axi_noc2_0": {
+        "vlnv": "xilinx.com:ip:axi_noc2:1.1",
+        "ip_revision": "2",
+        "xci_name": "RP2_RM2_axi_noc2_0_2",
+        "xci_path": "ip/RP2_RM2_axi_noc2_0_2/RP2_RM2_axi_noc2_0_2.xci",
+        "inst_hier_path": "axi_noc2_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "NUM_MI": {
+            "value": "0"
+          },
+          "NUM_NMI": {
+            "value": "1"
+          }
+        },
+        "interface_ports": {
+          "S00_AXI": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+            "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+            "parameters": {
+              "CONNECTIONS": {
+                "value": "M00_INI {read_bw {500} write_bw {500} }"
+              },
+              "DATA_WIDTH": {
+                "value": "32"
+              }
+            },
+            "bridges": [
+              "M00_INI"
+            ],
+            "bd_attributes": {
+              "BRIDGES": {
+                "value": "M00_INI",
+                "value_src": "auto"
+              },
+              "TYPE": {
+                "value": "INTERIOR",
+                "value_src": "auto"
+              }
+            }
+          },
+          "M00_INI": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:inimm:1.0",
+            "vlnv": "xilinx.com:interface:inimm_rtl:1.0",
+            "parameters": {
+              "INI_STRATEGY": {
+                "value": "driver"
+              }
+            },
+            "bd_attributes": {
+              "TYPE": {
+                "value": "INTERIOR",
+                "value_src": "auto"
+              }
+            }
+          }
+        }
+      },
+      "axi_traffic_gen_0": {
+        "vlnv": "xilinx.com:ip:axi_traffic_gen:3.0",
+        "ip_revision": "23",
+        "xci_name": "RP2_RM2_axi_traffic_gen_0_1",
+        "xci_path": "ip/RP2_RM2_axi_traffic_gen_0_1/RP2_RM2_axi_traffic_gen_0_1.xci",
+        "inst_hier_path": "axi_traffic_gen_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "ATG_OPTIONS": {
+            "value": "High Level Traffic"
+          },
+          "C_ATG_MODE_L2": {
+            "value": "Advanced"
+          },
+          "C_ATG_STATIC_INCR": {
+            "value": "true"
+          },
+          "C_ATG_STATIC_WR_ADDRESS": {
+            "value": "0x00000000"
+          },
+          "C_ATG_STATIC_WR_HIGH_ADDRESS": {
+            "value": "0x00001FFF"
+          },
+          "C_ATG_STATIC_WR_HIGH_ADDRESS_EXT": {
+            "value": "0x00000800"
+          },
+          "C_EXTENDED_ADDRESS_WIDTH": {
+            "value": "64"
+          },
+          "C_EXTENDED_ADDRESS_WIDTH_HLT": {
+            "value": "64"
+          },
+          "DATA_ITG_GAP": {
+            "value": "16"
+          },
+          "DATA_TRAFFIC_PATTERN": {
+            "value": "Fixed"
+          },
+          "DATA_TRANS_TYPE": {
+            "value": "Write_Only"
+          },
+          "DATA_WRITE_SHARE": {
+            "value": "100"
+          },
+          "MASTER_BASE_ADDRESS_EXT": {
+            "value": "0x00000800"
+          },
+          "MASTER_HIGH_ADDRESS": {
+            "value": "0x0000FFFF"
+          },
+          "MASTER_HIGH_ADDRESS_EXT": {
+            "value": "0x00000800"
+          },
+          "TRAFFIC_PROFILE": {
+            "value": "Data"
+          }
+        },
+        "interface_ports": {
+          "M_AXI": {
+            "bd_attributes": {
+              "TYPE": {
+                "value": "END_POINT",
+                "value_src": "auto"
+              }
+            },
+            "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+            "mode": "Master",
+            "address_space_ref": "Data",
+            "base_address": {
+              "minimum": "0x00000000",
+              "maximum": "0xFFFFFFFFFFFFFFFF",
+              "width": "64"
+            }
+          }
+        },
+        "addressing": {
+          "address_spaces": {
+            "Data": {
+              "range": "16E",
+              "width": "64"
+            }
+          }
+        }
+      }
+    },
+    "interface_nets": {
+      "axi_noc2_0_M00_INI": {
+        "interface_ports": [
+          "M00_INI",
+          "axi_noc2_0/M00_INI"
+        ]
+      },
+      "axi_traffic_gen_0_M_AXI": {
+        "interface_ports": [
+          "axi_noc2_0/S00_AXI",
+          "axi_traffic_gen_0/M_AXI"
+        ]
+      }
+    },
+    "nets": {
+      "aclk0_1": {
+        "ports": [
+          "aclk0",
+          "axi_traffic_gen_0/s_axi_aclk",
+          "axi_noc2_0/aclk0"
+        ]
+      },
+      "core_ext_start_1": {
+        "ports": [
+          "core_ext_start",
+          "axi_traffic_gen_0/core_ext_start"
+        ]
+      },
+      "s_axi_aresetn_1": {
+        "ports": [
+          "s_axi_aresetn",
+          "axi_traffic_gen_0/s_axi_aresetn"
+        ]
+      }
+    },
+    "addressing": {
+      "/": {
+        "memory_maps": {
+          "M00_INI": {
+            "address_blocks": {
+              "Reg": {
+                "base_address": "0",
+                "range": "64K",
+                "width": "16",
+                "usage": "memory"
+              }
+            }
+          }
+        }
+      },
+      "/axi_traffic_gen_0": {
+        "address_spaces": {
+          "Data": {
+            "segments": {
+              "SEG_M00_INI_Reg": {
+                "address_block": "/M00_INI/Reg",
+                "offset": "0x0000080000000000",
+                "range": "64K"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

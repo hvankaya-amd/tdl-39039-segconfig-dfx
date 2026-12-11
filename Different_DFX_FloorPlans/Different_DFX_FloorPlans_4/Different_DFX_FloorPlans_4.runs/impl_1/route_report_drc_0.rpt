@@ -1,0 +1,62 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Wed Dec  9 01:01:33 2026
+| Host         : xcoapps66 running 64-bit Ubuntu 20.04.6 LTS
+| Command      : report_drc -file route_report_drc_0.rpt -pb route_report_drc_0.pb -rpx route_report_drc_0.rpx
+| Design       : top_led_wrapper
+| Device       : xc2ve3858-ssva2112-2MP-e-S
+| Speed File   : -2MP
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 2
++-----------+----------+---------------------+--------+
+| Rule      | Severity | Description         | Checks |
++-----------+----------+---------------------+--------+
+| CSUC-1    | Warning  | Unconnected channel | 1      |
+| RTSTAT-10 | Warning  | No routable loads   | 1      |
++-----------+----------+---------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+CSUC-1#1 Warning
+Unconnected channel  
+HW Debug port top_led_i/ps_wizard_0/pl0_resetn is unconnected.  Unconnected channels may cause errors during implementation.  Since this port cannot be removed, please connect this port or remove the associated debug core.
+Related violations: <none>
+
+RTSTAT-10#1 Warning
+No routable loads  
+4772 net(s) have no routable loads. The problem bus(es) and/or net(s) are top_led_i/axi_noc_0/inst/M00_AXI_nsu/bd_251f_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[63:0],
+top_led_i/axi_noc_0/inst/M00_AXI_nsu/bd_251f_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARBURST[1:0],
+top_led_i/axi_noc_0/inst/M00_AXI_nsu/bd_251f_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARCACHE[3:0],
+top_led_i/axi_noc_0/inst/M00_AXI_nsu/bd_251f_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARCID[1:0],
+top_led_i/axi_noc_0/inst/M00_AXI_nsu/bd_251f_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARLEN[7:0],
+top_led_i/axi_noc_0/inst/M00_AXI_nsu/bd_251f_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARLOCK[0],
+top_led_i/axi_noc_0/inst/M00_AXI_nsu/bd_251f_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARPROT[2:0],
+top_led_i/axi_noc_0/inst/M00_AXI_nsu/bd_251f_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARQOS[3:0],
+top_led_i/axi_noc_0/inst/M00_AXI_nsu/bd_251f_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARREGION[3:0],
+top_led_i/axi_noc_0/inst/M00_AXI_nsu/bd_251f_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARSIZE[2:0],
+top_led_i/axi_noc_0/inst/M00_AXI_nsu/bd_251f_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARUSER[17:0],
+top_led_i/axi_noc_0/inst/M00_AXI_nsu/bd_251f_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARVALID,
+top_led_i/axi_noc_0/inst/M00_AXI_nsu/bd_251f_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_AWADDR[63:0],
+top_led_i/axi_noc_0/inst/M00_AXI_nsu/bd_251f_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_AWBURST[1:0],
+top_led_i/axi_noc_0/inst/M00_AXI_nsu/bd_251f_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_AWCACHE[3:0]
+ (the first 15 of 837 listed).
+Related violations: <none>
+
+

@@ -1,0 +1,868 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite GOLD license has been detected. Your current license is active and will expire on 01-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec  8 21:44:41 2026
+# Process ID         : 1030426
+# Current directory  : /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/top_axi_noc_0_0_synth_1
+# Command line       : vivado -log top_axi_noc_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_axi_noc_0_0.tcl
+# Log file           : /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/top_axi_noc_0_0_synth_1/top_axi_noc_0_0.vds
+# Journal file       : /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/top_axi_noc_0_0_synth_1/vivado.jou
+# Running On         : xcoapps66
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 20.04.6 LTS
+# Processor Detail   : Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz
+# CPU Frequency      : 1200.087 MHz
+# CPU Physical cores : 24
+# CPU Logical cores  : 48
+# Host memory        : 540936 MB
+# Swap memory        : 107374 MB
+# Total Virtual      : 648310 MB
+# Available Virtual  : 325202 MB
+#-----------------------------------------------------------
+source top_axi_noc_0_0.tcl -notrace
+Command: synth_design -top top_axi_noc_0_0 -part xc2ve3858-ssva2112-2MP-e-S -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc2ve3858'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc2ve3858'
+INFO: [Device 21-403] Loading part xc2ve3858-ssva2112-2MP-e-S
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1035521
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 3016.832 ; gain = 42.875 ; free physical = 14320 ; free virtual = 308181
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'CMU2XCV_DCI', assumed default net type 'wire' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:359]
+INFO: [Synth 8-11241] undeclared symbol 'XCV2XCV_CPHY_CLK_IN', assumed default net type 'wire' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:371]
+INFO: [Synth 8-11241] undeclared symbol 'XCV2XCV_PDQS_IN', assumed default net type 'wire' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:373]
+INFO: [Synth 8-11241] undeclared symbol 'XCV2XCV_PAD_P', assumed default net type 'wire' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:374]
+INFO: [Synth 8-11241] undeclared symbol 'XCV2XCV_PAD_N', assumed default net type 'wire' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:375]
+INFO: [Synth 8-11241] undeclared symbol 'XCV2XCV_RX0_RDQS_IN', assumed default net type 'wire' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:376]
+INFO: [Synth 8-11241] undeclared symbol 'XCV2XCV_RX1_RDQS_IN', assumed default net type 'wire' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:377]
+INFO: [Synth 8-11241] undeclared symbol 'XCV2XCV_RX2_RDQS_IN', assumed default net type 'wire' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:378]
+INFO: [Synth 8-11241] undeclared symbol 'XCV2XCV_RX2TX_DIN', assumed default net type 'wire' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:379]
+INFO: [Synth 8-11241] undeclared symbol 'XCV2XCV_VREF_H1M_I', assumed default net type 'wire' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:380]
+INFO: [Synth 8-11241] undeclared symbol 'XCV2XCV_VREF_H1P_I', assumed default net type 'wire' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:381]
+INFO: [Synth 8-11241] undeclared symbol 'sys_rst', assumed default net type 'wire' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_pll_wrapper.sv:226]
+INFO: [Synth 8-6157] synthesizing module 'top_axi_noc_0_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/synth/top_axi_noc_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/synth/bd_d0e7.v:10]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_MC0_ddrc_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/hdl/rtl/bd_d0e7_MC0_ddrc_0.sv:76]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_MC0_ddrc_0_ddr5' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/hdl/rtl/bd_d0e7_MC0_ddrc_0_ddr5.sv:78]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_MC0_ddrc_0_phy' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy.sv:76]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_MC0_ddrc_0_phy_ddr5' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:76]
+INFO: [Synth 8-6157] synthesizing module 'OBUF' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:113400]
+INFO: [Synth 8-6155] done synthesizing module 'OBUF' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:113400]
+INFO: [Synth 8-6157] synthesizing module 'x5phio_hb_wrapper' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:22]
+INFO: [Synth 8-6157] synthesizing module 'CMPHY_OCTAD' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:5029]
+INFO: [Synth 8-6155] done synthesizing module 'CMPHY_OCTAD' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:5029]
+WARNING: [Synth 8-7071] port 'SEQ_DONE' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_OUT' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_OUT' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'SEQ_DONE_I' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_IN0' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_IN1' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_IN2' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_IN3' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_IN0' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_IN1' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_IN2' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_IN3' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7023] instance 'I_CMPHY_OCTAD' of module 'CMPHY_OCTAD' has 120 connections declared, but only 108 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+INFO: [Synth 8-6157] synthesizing module 'X5PHIO_DCCINVBUF' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:176012]
+INFO: [Synth 8-6155] done synthesizing module 'X5PHIO_DCCINVBUF' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:176012]
+INFO: [Synth 8-6157] synthesizing module 'CMPHY_OCTAD__parameterized0' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:5029]
+INFO: [Synth 8-6155] done synthesizing module 'CMPHY_OCTAD__parameterized0' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:5029]
+WARNING: [Synth 8-7071] port 'SEQ_DONE' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_OUT' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_OUT' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'SEQ_DONE_I' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_IN0' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_IN1' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_IN2' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_IN3' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_IN0' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_IN1' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_IN2' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_IN3' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7023] instance 'I_CMPHY_OCTAD' of module 'CMPHY_OCTAD' has 120 connections declared, but only 108 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+INFO: [Synth 8-6157] synthesizing module 'CMPHY_OCTAD__parameterized1' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:5029]
+INFO: [Synth 8-6155] done synthesizing module 'CMPHY_OCTAD__parameterized1' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:5029]
+WARNING: [Synth 8-7071] port 'SEQ_DONE' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_OUT' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_OUT' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'SEQ_DONE_I' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_IN0' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_IN1' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_IN2' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_IN3' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_IN0' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_IN1' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_IN2' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_IN3' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7023] instance 'I_CMPHY_OCTAD' of module 'CMPHY_OCTAD' has 120 connections declared, but only 108 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+INFO: [Synth 8-6157] synthesizing module 'CMPHY_OCTAD__parameterized2' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:5029]
+INFO: [Synth 8-6155] done synthesizing module 'CMPHY_OCTAD__parameterized2' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:5029]
+WARNING: [Synth 8-7071] port 'SEQ_DONE' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_OUT' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_OUT' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'SEQ_DONE_I' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_IN0' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_IN1' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_IN2' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DLY_IN3' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_IN0' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_IN1' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_IN2' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7071] port 'VT_DRFT_IN3' of module 'CMPHY_OCTAD' is unconnected for instance 'I_CMPHY_OCTAD' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-7023] instance 'I_CMPHY_OCTAD' of module 'CMPHY_OCTAD' has 120 connections declared, but only 108 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+INFO: [Synth 8-6157] synthesizing module 'IOBUF' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:87508]
+INFO: [Synth 8-6155] done synthesizing module 'IOBUF' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:87508]
+INFO: [Synth 8-6157] synthesizing module 'IBUF' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:82818]
+INFO: [Synth 8-6155] done synthesizing module 'IBUF' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:82818]
+INFO: [Synth 8-6157] synthesizing module 'x5phio_xcvr_x2_wrapper' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:21]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_31' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7071] port 'XCV2CGL_RX0_RDQS_P_OUT_CLK' of module 'x5phio_xcvr_x2_wrapper' is unconnected for instance 'I_x5phio_xcvr_x2_inst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+INFO: [Synth 8-6157] synthesizing module 'x5phio_xcvr_x2_wrapper__parameterized0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:21]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_32' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7071] port 'XCV2CGL_RX0_RDQS_P_OUT_CLK' of module 'x5phio_xcvr_x2_wrapper' is unconnected for instance 'I_x5phio_xcvr_x2_inst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_33' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7071] port 'XCV2CGL_RX0_RDQS_P_OUT_CLK' of module 'x5phio_xcvr_x2_wrapper' is unconnected for instance 'I_x5phio_xcvr_x2_inst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+INFO: [Synth 8-6157] synthesizing module 'x5phio_xcvr_x2_wrapper__parameterized1' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:21]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_34' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7071] port 'XCV2CGL_RX0_RDQS_P_OUT_CLK' of module 'x5phio_xcvr_x2_wrapper' is unconnected for instance 'I_x5phio_xcvr_x2_inst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_35' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7071] port 'XCV2CGL_RX0_RDQS_P_OUT_CLK' of module 'x5phio_xcvr_x2_wrapper' is unconnected for instance 'I_x5phio_xcvr_x2_inst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+INFO: [Synth 8-6157] synthesizing module 'x5phio_xcvr_x2_wrapper__parameterized2' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:21]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_36' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7071] port 'XCV2CGL_RX0_RDQS_P_OUT_CLK' of module 'x5phio_xcvr_x2_wrapper' is unconnected for instance 'I_x5phio_xcvr_x2_inst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_37' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7071] port 'XCV2CGL_RX0_RDQS_P_OUT_CLK' of module 'x5phio_xcvr_x2_wrapper' is unconnected for instance 'I_x5phio_xcvr_x2_inst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+INFO: [Synth 8-6157] synthesizing module 'x5phio_xcvr_x2_wrapper__parameterized3' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:21]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_38' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7071] port 'XCV2CGL_RX0_RDQS_P_OUT_CLK' of module 'x5phio_xcvr_x2_wrapper' is unconnected for instance 'I_x5phio_xcvr_x2_inst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_39' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7071] port 'XCV2CGL_RX0_RDQS_P_OUT_CLK' of module 'x5phio_xcvr_x2_wrapper' is unconnected for instance 'I_x5phio_xcvr_x2_inst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_40' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7071] port 'XCV2CGL_RX0_RDQS_P_OUT_CLK' of module 'x5phio_xcvr_x2_wrapper' is unconnected for instance 'I_x5phio_xcvr_x2_inst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_41' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7071] port 'XCV2CGL_RX0_RDQS_P_OUT_CLK' of module 'x5phio_xcvr_x2_wrapper' is unconnected for instance 'I_x5phio_xcvr_x2_inst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_42' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7071] port 'XCV2CGL_RX0_RDQS_P_OUT_CLK' of module 'x5phio_xcvr_x2_wrapper' is unconnected for instance 'I_x5phio_xcvr_x2_inst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_43' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7071] port 'XCV2CGL_RX0_RDQS_P_OUT_CLK' of module 'x5phio_xcvr_x2_wrapper' is unconnected for instance 'I_x5phio_xcvr_x2_inst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_44' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7071] port 'XCV2CGL_RX0_RDQS_P_OUT_CLK' of module 'x5phio_xcvr_x2_wrapper' is unconnected for instance 'I_x5phio_xcvr_x2_inst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_45' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7071] port 'XCV2CGL_RX0_RDQS_P_OUT_CLK' of module 'x5phio_xcvr_x2_wrapper' is unconnected for instance 'I_x5phio_xcvr_x2_inst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_46' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7071] port 'XCV2CGL_RX0_RDQS_P_OUT_CLK' of module 'x5phio_xcvr_x2_wrapper' is unconnected for instance 'I_x5phio_xcvr_x2_inst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+INFO: [Synth 8-6157] synthesizing module 'X5PHIO_CMU_WRAPPER' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_cmu_wrapper.sv:22]
+INFO: [Synth 8-6157] synthesizing module 'X5PHIO_CMUIF' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:175863]
+INFO: [Synth 8-6155] done synthesizing module 'X5PHIO_CMUIF' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:175863]
+INFO: [Synth 8-6157] synthesizing module 'X5PHIO_CMU_X32' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:175905]
+INFO: [Synth 8-6155] done synthesizing module 'X5PHIO_CMU_X32' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:175905]
+INFO: [Synth 8-6155] done synthesizing module 'X5PHIO_CMU_WRAPPER' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_cmu_wrapper.sv:22]
+WARNING: [Synth 8-7071] port 'POR_B_VCCINT_SOC' of module 'X5PHIO_CMU_WRAPPER' is unconnected for instance 'I_X5PHIO_CMU_WRAPPER' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1866]
+WARNING: [Synth 8-7071] port 'DFX_SCAN_EN' of module 'X5PHIO_CMU_WRAPPER' is unconnected for instance 'I_X5PHIO_CMU_WRAPPER' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1866]
+WARNING: [Synth 8-7071] port 'DFX_SCAN_MODE' of module 'X5PHIO_CMU_WRAPPER' is unconnected for instance 'I_X5PHIO_CMU_WRAPPER' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1866]
+WARNING: [Synth 8-7071] port 'DFX_SCAN_MODE_RST_N' of module 'X5PHIO_CMU_WRAPPER' is unconnected for instance 'I_X5PHIO_CMU_WRAPPER' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1866]
+WARNING: [Synth 8-7071] port 'DFX_SCAN_RST_BYP' of module 'X5PHIO_CMU_WRAPPER' is unconnected for instance 'I_X5PHIO_CMU_WRAPPER' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1866]
+WARNING: [Synth 8-7071] port 'CMU_SCAN_EN' of module 'X5PHIO_CMU_WRAPPER' is unconnected for instance 'I_X5PHIO_CMU_WRAPPER' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1866]
+WARNING: [Synth 8-7071] port 'CMU_SCAN_MODE' of module 'X5PHIO_CMU_WRAPPER' is unconnected for instance 'I_X5PHIO_CMU_WRAPPER' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1866]
+WARNING: [Synth 8-7071] port 'CMU_SCAN_MODE_RST_B' of module 'X5PHIO_CMU_WRAPPER' is unconnected for instance 'I_X5PHIO_CMU_WRAPPER' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1866]
+WARNING: [Synth 8-7071] port 'CMU_SCAN_RST_BYP' of module 'X5PHIO_CMU_WRAPPER' is unconnected for instance 'I_X5PHIO_CMU_WRAPPER' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1866]
+WARNING: [Synth 8-7023] instance 'I_X5PHIO_CMU_WRAPPER' of module 'X5PHIO_CMU_WRAPPER' has 35 connections declared, but only 26 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1866]
+INFO: [Synth 8-6155] done synthesizing module 'x5phio_hb_wrapper' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:22]
+WARNING: [Synth 8-6104] Input port 'ch0_lpddr5_rdqs_t' has an internal driver [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2029]
+WARNING: [Synth 8-6104] Input port 'ch0_lpddr5_rdqs_c' has an internal driver [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2029]
+WARNING: [Synth 8-6104] Input port 'ch0_lpddr5_rdqs_t' has an internal driver [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2029]
+WARNING: [Synth 8-6104] Input port 'ch0_lpddr5_rdqs_c' has an internal driver [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2029]
+INFO: [Synth 8-7071] port 'DLY_RDY' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'MUX2APB_PCLK' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'PHY_PD' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'PHY_RDY' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'PHY_STATUS' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'RXFIFO_WR_CLK' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'DYN_DCI_IN' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'IBUFDISABLE' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'PHY_2TO1_CLK' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'PHY_KEEPER_EN' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'PHY_LP_RX_DIS_OR_TERM_EN' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'PHY_LP_TX_O_0' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'PHY_LP_TX_O_1' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'PHY_LP_TX_T' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'RX_RST' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'T' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'TX_RST' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'DQS_DLY_OUT_R' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'XCV2CLK_DIV64_CLK' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'CMU2CMU_RCAL_OUT' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'DCI_LOCK_DONE_DWN' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'DCI_LOCK_DONE_UP' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'POR_B_VCCINT_SOC_CMU' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'MUX2APB_PCLK_CMU' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'CMU2CMU_RCAL_IN' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'DCI_LOCK_INIT_DWN' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-7071] port 'DCI_LOCK_INIT_UP' of module 'x5phio_hb_wrapper' is unconnected for instance 'x5phio_hb_wrapper_bank0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Common 17-14] Message 'Synth 8-7071' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-7023] instance 'x5phio_hb_wrapper_bank0' of module 'x5phio_hb_wrapper' has 59 connections declared, but only 28 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2001]
+INFO: [Synth 8-6157] synthesizing module 'x5phio_hb_wrapper__parameterized0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:22]
+INFO: [Synth 8-6157] synthesizing module 'CMPHY_OCTAD__parameterized3' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:5029]
+INFO: [Synth 8-6155] done synthesizing module 'CMPHY_OCTAD__parameterized3' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:5029]
+WARNING: [Synth 8-7023] instance 'I_CMPHY_OCTAD' of module 'CMPHY_OCTAD' has 120 connections declared, but only 108 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+INFO: [Synth 8-6157] synthesizing module 'CMPHY_OCTAD__parameterized4' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:5029]
+INFO: [Synth 8-6155] done synthesizing module 'CMPHY_OCTAD__parameterized4' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:5029]
+WARNING: [Synth 8-7023] instance 'I_CMPHY_OCTAD' of module 'CMPHY_OCTAD' has 120 connections declared, but only 108 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+INFO: [Synth 8-6157] synthesizing module 'CMPHY_OCTAD__parameterized5' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:5029]
+INFO: [Synth 8-6155] done synthesizing module 'CMPHY_OCTAD__parameterized5' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:5029]
+WARNING: [Synth 8-7023] instance 'I_CMPHY_OCTAD' of module 'CMPHY_OCTAD' has 120 connections declared, but only 108 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+INFO: [Synth 8-6157] synthesizing module 'CMPHY_OCTAD__parameterized6' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:5029]
+INFO: [Synth 8-6155] done synthesizing module 'CMPHY_OCTAD__parameterized6' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:5029]
+WARNING: [Synth 8-7023] instance 'I_CMPHY_OCTAD' of module 'CMPHY_OCTAD' has 120 connections declared, but only 108 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:934]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_47' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_48' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_49' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+INFO: [Synth 8-6157] synthesizing module 'x5phio_xcvr_x2_wrapper__parameterized4' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:21]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_50' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_51' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_52' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_53' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+INFO: [Synth 8-6157] synthesizing module 'x5phio_xcvr_x2_wrapper__parameterized5' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_xcvr_x2_wrapper.sv:21]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_54' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_55' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_56' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_57' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_58' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_59' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_60' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_61' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-689] width (10) of port connection 'PHY2XCV_WR_CTL' does not match port width (8) of module 'x5phio_xcvr_x2_wrapper_bbox_62' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1751]
+WARNING: [Synth 8-7023] instance 'I_x5phio_xcvr_x2_inst' of module 'x5phio_xcvr_x2_wrapper' has 38 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1739]
+WARNING: [Synth 8-7023] instance 'I_X5PHIO_CMU_WRAPPER' of module 'X5PHIO_CMU_WRAPPER' has 35 connections declared, but only 26 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:1866]
+INFO: [Synth 8-6155] done synthesizing module 'x5phio_hb_wrapper__parameterized0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:22]
+WARNING: [Synth 8-6104] Input port 'ch0_lpddr5_rdqs_t' has an internal driver [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2519]
+WARNING: [Synth 8-6104] Input port 'ch0_lpddr5_rdqs_c' has an internal driver [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2519]
+WARNING: [Synth 8-6104] Input port 'ch0_lpddr5_rdqs_t' has an internal driver [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2519]
+WARNING: [Synth 8-6104] Input port 'ch0_lpddr5_rdqs_c' has an internal driver [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2519]
+INFO: [Synth 8-7023] instance 'x5phio_hb_wrapper_bank1' of module 'x5phio_hb_wrapper' has 59 connections declared, but only 28 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:2491]
+INFO: [Synth 8-6157] synthesizing module 'DDRMC5E' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:44285]
+INFO: [Synth 8-6155] done synthesizing module 'DDRMC5E' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:44285]
+WARNING: [Synth 8-689] width (3) of port connection 'PHY52DMC_PD' does not match port width (12) of module 'DDRMC5E' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:3261]
+WARNING: [Synth 8-689] width (8) of port connection 'IF_NOC2DMC_IN_0_NOC_VALID' does not match port width (5) of module 'DDRMC5E' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:3406]
+WARNING: [Synth 8-689] width (8) of port connection 'IF_NOC2DMC_IN_1_NOC_VALID' does not match port width (5) of module 'DDRMC5E' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:3412]
+WARNING: [Synth 8-689] width (8) of port connection 'IF_NOC2DMC_IN_1_NOC_CREDIT_RETURN' does not match port width (5) of module 'DDRMC5E' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:3416]
+INFO: [Synth 8-7023] instance 'DDRMC5_COMP' of module 'DDRMC5E' has 301 connections declared, but only 239 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:3224]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_MC0_ddrc_0_phy_pll_wrapper' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_pll_wrapper.sv:67]
+INFO: [Synth 8-6157] synthesizing module 'x5pll_wrapper' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/clocking/x5pll_wrapper.sv:34]
+INFO: [Synth 8-6157] synthesizing module 'X5PLL_INTF' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:176450]
+INFO: [Synth 8-6155] done synthesizing module 'X5PLL_INTF' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:176450]
+INFO: [Synth 8-6157] synthesizing module 'X5PLL_S2P' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:176510]
+INFO: [Synth 8-6155] done synthesizing module 'X5PLL_S2P' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:176510]
+INFO: [Synth 8-6157] synthesizing module 'X5PLL' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:176312]
+INFO: [Synth 8-6155] done synthesizing module 'X5PLL' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:176312]
+INFO: [Synth 8-6155] done synthesizing module 'x5pll_wrapper' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/clocking/x5pll_wrapper.sv:34]
+WARNING: [Synth 8-7023] instance 'I_xpll_wrapper' of module 'x5pll_wrapper' has 44 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_pll_wrapper.sv:194]
+WARNING: [Synth 8-605] same-named implicit nets 'sys_rst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_pll_wrapper.sv:226]
+INFO: [Synth 8-556] previous implicit net 'sys_rst' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_pll_wrapper.sv:226]
+WARNING: [Synth 8-7023] instance 'I_xpll_wrapper' of module 'x5pll_wrapper' has 44 connections declared, but only 37 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_pll_wrapper.sv:194]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_MC0_ddrc_0_phy_pll_wrapper' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_pll_wrapper.sv:67]
+INFO: [Synth 8-7023] instance 'pll_wrapper_inst' of module 'bd_d0e7_MC0_ddrc_0_phy_pll_wrapper' has 25 connections declared, but only 20 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:3506]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_MC0_ddrc_0_phy_ddr5' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:76]
+WARNING: [Synth 8-689] width (8) of port connection 'dmc2noc_credit_rtn_0' does not match port width (5) of module 'bd_d0e7_MC0_ddrc_0_phy_ddr5' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy.sv:384]
+WARNING: [Synth 8-689] width (8) of port connection 'dmc2noc_valid_out_0' does not match port width (5) of module 'bd_d0e7_MC0_ddrc_0_phy_ddr5' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy.sv:385]
+WARNING: [Synth 8-689] width (8) of port connection 'noc2dmc_credit_rtn_0' does not match port width (5) of module 'bd_d0e7_MC0_ddrc_0_phy_ddr5' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy.sv:389]
+WARNING: [Synth 8-689] width (8) of port connection 'dmc2noc_credit_rtn_1' does not match port width (5) of module 'bd_d0e7_MC0_ddrc_0_phy_ddr5' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy.sv:394]
+WARNING: [Synth 8-689] width (8) of port connection 'dmc2noc_valid_out_1' does not match port width (5) of module 'bd_d0e7_MC0_ddrc_0_phy_ddr5' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy.sv:395]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_MC0_ddrc_0_phy' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy.sv:76]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_MC0_ddrc_0_ddr5' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/hdl/rtl/bd_d0e7_MC0_ddrc_0_ddr5.sv:78]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_MC0_ddrc_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/hdl/rtl/bd_d0e7_MC0_ddrc_0.sv:76]
+WARNING: [Synth 8-7023] instance 'MC0_ddrc' of module 'bd_d0e7_MC0_ddrc_0' has 34 connections declared, but only 14 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/synth/bd_d0e7.v:1567]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S00_AXI_nmu_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_10/hdl/bfm/bd_d0e7_S00_AXI_nmu_0.sv:55]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S00_AXI_nmu_0_top' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_10/hdl/bfm/bd_d0e7_S00_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6157] synthesizing module 'NOC2_NMU128' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+INFO: [Synth 8-6155] done synthesizing module 'NOC2_NMU128' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+WARNING: [Synth 8-7023] instance 'NOC2_NMU128_INST' of module 'NOC2_NMU128' has 76 connections declared, but only 75 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_10/hdl/bfm/bd_d0e7_S00_AXI_nmu_0_top.sv:756]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S00_AXI_nmu_0_top' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_10/hdl/bfm/bd_d0e7_S00_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S00_AXI_nmu_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_10/hdl/bfm/bd_d0e7_S00_AXI_nmu_0.sv:55]
+WARNING: [Synth 8-7023] instance 'S00_AXI_nmu' of module 'bd_d0e7_S00_AXI_nmu_0' has 56 connections declared, but only 47 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/synth/bd_d0e7.v:1583]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S01_AXI_nmu_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_7/hdl/bfm/bd_d0e7_S01_AXI_nmu_0.sv:55]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S01_AXI_nmu_0_top' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_7/hdl/bfm/bd_d0e7_S01_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6157] synthesizing module 'NOC2_NMU128__parameterized0' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+INFO: [Synth 8-6155] done synthesizing module 'NOC2_NMU128__parameterized0' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+WARNING: [Synth 8-7023] instance 'NOC2_NMU128_INST' of module 'NOC2_NMU128' has 76 connections declared, but only 75 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_7/hdl/bfm/bd_d0e7_S01_AXI_nmu_0_top.sv:756]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S01_AXI_nmu_0_top' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_7/hdl/bfm/bd_d0e7_S01_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S01_AXI_nmu_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_7/hdl/bfm/bd_d0e7_S01_AXI_nmu_0.sv:55]
+WARNING: [Synth 8-7023] instance 'S01_AXI_nmu' of module 'bd_d0e7_S01_AXI_nmu_0' has 56 connections declared, but only 47 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/synth/bd_d0e7.v:1632]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S02_AXI_nmu_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_5/hdl/bfm/bd_d0e7_S02_AXI_nmu_0.sv:55]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S02_AXI_nmu_0_top' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_5/hdl/bfm/bd_d0e7_S02_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6157] synthesizing module 'NOC2_NMU128__parameterized1' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+INFO: [Synth 8-6155] done synthesizing module 'NOC2_NMU128__parameterized1' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+WARNING: [Synth 8-7023] instance 'NOC2_NMU128_INST' of module 'NOC2_NMU128' has 76 connections declared, but only 75 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_5/hdl/bfm/bd_d0e7_S02_AXI_nmu_0_top.sv:756]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S02_AXI_nmu_0_top' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_5/hdl/bfm/bd_d0e7_S02_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S02_AXI_nmu_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_5/hdl/bfm/bd_d0e7_S02_AXI_nmu_0.sv:55]
+WARNING: [Synth 8-7023] instance 'S02_AXI_nmu' of module 'bd_d0e7_S02_AXI_nmu_0' has 56 connections declared, but only 47 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/synth/bd_d0e7.v:1681]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S03_AXI_nmu_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_6/hdl/bfm/bd_d0e7_S03_AXI_nmu_0.sv:55]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S03_AXI_nmu_0_top' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_6/hdl/bfm/bd_d0e7_S03_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6157] synthesizing module 'NOC2_NMU128__parameterized2' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+INFO: [Synth 8-6155] done synthesizing module 'NOC2_NMU128__parameterized2' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+WARNING: [Synth 8-7023] instance 'NOC2_NMU128_INST' of module 'NOC2_NMU128' has 76 connections declared, but only 75 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_6/hdl/bfm/bd_d0e7_S03_AXI_nmu_0_top.sv:756]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S03_AXI_nmu_0_top' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_6/hdl/bfm/bd_d0e7_S03_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S03_AXI_nmu_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_6/hdl/bfm/bd_d0e7_S03_AXI_nmu_0.sv:55]
+WARNING: [Synth 8-7023] instance 'S03_AXI_nmu' of module 'bd_d0e7_S03_AXI_nmu_0' has 56 connections declared, but only 47 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/synth/bd_d0e7.v:1730]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S04_AXI_nmu_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_4/hdl/bfm/bd_d0e7_S04_AXI_nmu_0.sv:55]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S04_AXI_nmu_0_top' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_4/hdl/bfm/bd_d0e7_S04_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6157] synthesizing module 'NOC2_NMU128__parameterized3' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+INFO: [Synth 8-6155] done synthesizing module 'NOC2_NMU128__parameterized3' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+WARNING: [Synth 8-7023] instance 'NOC2_NMU128_INST' of module 'NOC2_NMU128' has 76 connections declared, but only 75 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_4/hdl/bfm/bd_d0e7_S04_AXI_nmu_0_top.sv:756]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S04_AXI_nmu_0_top' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_4/hdl/bfm/bd_d0e7_S04_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S04_AXI_nmu_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_4/hdl/bfm/bd_d0e7_S04_AXI_nmu_0.sv:55]
+WARNING: [Synth 8-7023] instance 'S04_AXI_nmu' of module 'bd_d0e7_S04_AXI_nmu_0' has 56 connections declared, but only 47 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/synth/bd_d0e7.v:1779]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S05_AXI_nmu_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_2/hdl/bfm/bd_d0e7_S05_AXI_nmu_0.sv:55]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S05_AXI_nmu_0_top' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_2/hdl/bfm/bd_d0e7_S05_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6157] synthesizing module 'NOC2_NMU128__parameterized4' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+INFO: [Synth 8-6155] done synthesizing module 'NOC2_NMU128__parameterized4' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+WARNING: [Synth 8-7023] instance 'NOC2_NMU128_INST' of module 'NOC2_NMU128' has 76 connections declared, but only 75 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_2/hdl/bfm/bd_d0e7_S05_AXI_nmu_0_top.sv:756]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S05_AXI_nmu_0_top' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_2/hdl/bfm/bd_d0e7_S05_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S05_AXI_nmu_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_2/hdl/bfm/bd_d0e7_S05_AXI_nmu_0.sv:55]
+WARNING: [Synth 8-7023] instance 'S05_AXI_nmu' of module 'bd_d0e7_S05_AXI_nmu_0' has 56 connections declared, but only 47 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/synth/bd_d0e7.v:1828]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S06_AXI_nmu_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_9/hdl/bfm/bd_d0e7_S06_AXI_nmu_0.sv:55]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S06_AXI_nmu_0_top' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_9/hdl/bfm/bd_d0e7_S06_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6157] synthesizing module 'NOC2_NMU128__parameterized5' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+INFO: [Synth 8-6155] done synthesizing module 'NOC2_NMU128__parameterized5' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+WARNING: [Synth 8-7023] instance 'NOC2_NMU128_INST' of module 'NOC2_NMU128' has 76 connections declared, but only 75 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_9/hdl/bfm/bd_d0e7_S06_AXI_nmu_0_top.sv:756]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S06_AXI_nmu_0_top' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_9/hdl/bfm/bd_d0e7_S06_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S06_AXI_nmu_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_9/hdl/bfm/bd_d0e7_S06_AXI_nmu_0.sv:55]
+WARNING: [Synth 8-7023] instance 'S06_AXI_nmu' of module 'bd_d0e7_S06_AXI_nmu_0' has 56 connections declared, but only 47 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/synth/bd_d0e7.v:1877]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S07_AXI_nmu_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_1/hdl/bfm/bd_d0e7_S07_AXI_nmu_0.sv:55]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S07_AXI_nmu_0_top' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_1/hdl/bfm/bd_d0e7_S07_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6157] synthesizing module 'NOC2_NMU128__parameterized6' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+INFO: [Synth 8-6155] done synthesizing module 'NOC2_NMU128__parameterized6' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+WARNING: [Synth 8-7023] instance 'NOC2_NMU128_INST' of module 'NOC2_NMU128' has 76 connections declared, but only 75 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_1/hdl/bfm/bd_d0e7_S07_AXI_nmu_0_top.sv:756]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S07_AXI_nmu_0_top' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_1/hdl/bfm/bd_d0e7_S07_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S07_AXI_nmu_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_1/hdl/bfm/bd_d0e7_S07_AXI_nmu_0.sv:55]
+WARNING: [Synth 8-7023] instance 'S07_AXI_nmu' of module 'bd_d0e7_S07_AXI_nmu_0' has 56 connections declared, but only 47 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/synth/bd_d0e7.v:1926]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S08_AXI_rpu_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_8/hdl/bfm/bd_d0e7_S08_AXI_rpu_0.sv:55]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S08_AXI_rpu_0_top' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_8/hdl/bfm/bd_d0e7_S08_AXI_rpu_0_top.sv:89]
+INFO: [Synth 8-6157] synthesizing module 'NOC2_NMU128__parameterized7' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+INFO: [Synth 8-6155] done synthesizing module 'NOC2_NMU128__parameterized7' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+WARNING: [Synth 8-7023] instance 'NOC2_NMU128_INST' of module 'NOC2_NMU128' has 76 connections declared, but only 75 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_8/hdl/bfm/bd_d0e7_S08_AXI_rpu_0_top.sv:756]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S08_AXI_rpu_0_top' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_8/hdl/bfm/bd_d0e7_S08_AXI_rpu_0_top.sv:89]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S08_AXI_rpu_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_8/hdl/bfm/bd_d0e7_S08_AXI_rpu_0.sv:55]
+WARNING: [Synth 8-7023] instance 'S08_AXI_rpu' of module 'bd_d0e7_S08_AXI_rpu_0' has 56 connections declared, but only 47 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/synth/bd_d0e7.v:1975]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S09_AXI_nmu_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_3/hdl/bfm/bd_d0e7_S09_AXI_nmu_0.sv:55]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S09_AXI_nmu_0_top' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_3/hdl/bfm/bd_d0e7_S09_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6157] synthesizing module 'NOC2_NMU128__parameterized8' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+INFO: [Synth 8-6155] done synthesizing module 'NOC2_NMU128__parameterized8' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:105156]
+WARNING: [Synth 8-7023] instance 'NOC2_NMU128_INST' of module 'NOC2_NMU128' has 76 connections declared, but only 75 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_3/hdl/bfm/bd_d0e7_S09_AXI_nmu_0_top.sv:757]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S09_AXI_nmu_0_top' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_3/hdl/bfm/bd_d0e7_S09_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S09_AXI_nmu_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_3/hdl/bfm/bd_d0e7_S09_AXI_nmu_0.sv:55]
+WARNING: [Synth 8-7023] instance 'S09_AXI_nmu' of module 'bd_d0e7_S09_AXI_nmu_0' has 57 connections declared, but only 48 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/synth/bd_d0e7.v:2024]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S10_AXI_nmu_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_0/hdl/bfm/bd_d0e7_S10_AXI_nmu_0.sv:55]
+INFO: [Synth 8-6157] synthesizing module 'bd_d0e7_S10_AXI_nmu_0_top' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_0/hdl/bfm/bd_d0e7_S10_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6157] synthesizing module 'NOC2_NMU512' [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:106062]
+INFO: [Synth 8-6155] done synthesizing module 'NOC2_NMU512' (0#1) [/proj/gsd/vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:106062]
+WARNING: [Synth 8-689] width (1) of port connection 'IF_NOC_AXI_AWID' does not match port width (16) of module 'NOC2_NMU512' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_0/hdl/bfm/bd_d0e7_S10_AXI_nmu_0_top.sv:758]
+WARNING: [Synth 8-689] width (1) of port connection 'IF_NOC_AXI_BID' does not match port width (16) of module 'NOC2_NMU512' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_0/hdl/bfm/bd_d0e7_S10_AXI_nmu_0_top.sv:763]
+WARNING: [Synth 8-689] width (1) of port connection 'IF_NOC_AXI_RID' does not match port width (16) of module 'NOC2_NMU512' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_0/hdl/bfm/bd_d0e7_S10_AXI_nmu_0_top.sv:769]
+WARNING: [Synth 8-689] width (1) of port connection 'IF_NOC_AXI_ARID' does not match port width (16) of module 'NOC2_NMU512' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_0/hdl/bfm/bd_d0e7_S10_AXI_nmu_0_top.sv:781]
+WARNING: [Synth 8-7023] instance 'NOC2_NMU512_INST' of module 'NOC2_NMU512' has 75 connections declared, but only 74 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_0/hdl/bfm/bd_d0e7_S10_AXI_nmu_0_top.sv:754]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S10_AXI_nmu_0_top' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_0/hdl/bfm/bd_d0e7_S10_AXI_nmu_0_top.sv:89]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7_S10_AXI_nmu_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_0/hdl/bfm/bd_d0e7_S10_AXI_nmu_0.sv:55]
+WARNING: [Synth 8-7023] instance 'S10_AXI_nmu' of module 'bd_d0e7_S10_AXI_nmu_0' has 56 connections declared, but only 47 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/synth/bd_d0e7.v:2074]
+INFO: [Synth 8-6155] done synthesizing module 'bd_d0e7' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/synth/bd_d0e7.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'top_axi_noc_0_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/synth/top_axi_noc_0_0.v:53]
+WARNING: [Synth 8-3848] Net POR_B_VCCINT_SOC in module/entity X5PHIO_CMU_WRAPPER does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_cmu_wrapper.sv:91]
+WARNING: [Synth 8-3848] Net MUX2APB_PCLK_CMU in module/entity X5PHIO_CMU_WRAPPER does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ipshared/ce1d/hdl/hb_wrapper/x5phio_cmu_wrapper.sv:92]
+WARNING: [Synth 8-3848] Net MUX2APB_PCLK in module/entity x5phio_hb_wrapper does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:483]
+WARNING: [Synth 8-3848] Net POR_B_VCCINT_SOC_CMU in module/entity x5phio_hb_wrapper does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:541]
+WARNING: [Synth 8-3848] Net MUX2APB_PCLK in module/entity x5phio_hb_wrapper__parameterized0 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:483]
+WARNING: [Synth 8-3848] Net POR_B_VCCINT_SOC_CMU in module/entity x5phio_hb_wrapper__parameterized0 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:541]
+WARNING: [Synth 8-3848] Net UNUSED in module/entity x5phio_hb_wrapper__parameterized0 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/hb_wrapper/x5phio_hb_wrapper.sv:709]
+WARNING: [Synth 8-3848] Net pll_loop[0].x5pll.sys_rst in module/entity bd_d0e7_MC0_ddrc_0_phy_pll_wrapper does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_pll_wrapper.sv:226]
+WARNING: [Synth 8-3848] Net clkoutphyen in module/entity bd_d0e7_MC0_ddrc_0_phy_pll_wrapper does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_pll_wrapper.sv:127]
+WARNING: [Synth 8-3848] Net clkoutphy_casc_in_0 in module/entity bd_d0e7_MC0_ddrc_0_phy_pll_wrapper does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_pll_wrapper.sv:128]
+WARNING: [Synth 8-3848] Net clkoutphy_casc_in_90 in module/entity bd_d0e7_MC0_ddrc_0_phy_pll_wrapper does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_pll_wrapper.sv:129]
+WARNING: [Synth 8-3848] Net pwrdwn in module/entity bd_d0e7_MC0_ddrc_0_phy_pll_wrapper does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_pll_wrapper.sv:132]
+WARNING: [Synth 8-3848] Net pll_loop[1].x5pll.sys_rst in module/entity bd_d0e7_MC0_ddrc_0_phy_pll_wrapper does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_pll_wrapper.sv:226]
+INFO: [Synth 8-3848] Net unused_0 in module/entity bd_d0e7_MC0_ddrc_0_phy_ddr5 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:1531]
+INFO: [Synth 8-3848] Net unused_1 in module/entity bd_d0e7_MC0_ddrc_0_phy_ddr5 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:1532]
+INFO: [Synth 8-3848] Net nc_dmc_d in module/entity bd_d0e7_MC0_ddrc_0_phy_ddr5 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:1239]
+INFO: [Synth 8-3848] Net nc_dmc2phy5_fifo_rden in module/entity bd_d0e7_MC0_ddrc_0_phy_ddr5 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:1247]
+INFO: [Synth 8-3848] Net nc_dmc2phy_rdcs0 in module/entity bd_d0e7_MC0_ddrc_0_phy_ddr5 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:1240]
+INFO: [Synth 8-3848] Net nc_dmc2phy_rdcs1 in module/entity bd_d0e7_MC0_ddrc_0_phy_ddr5 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:1241]
+INFO: [Synth 8-3848] Net nc_dmc2phy_rden in module/entity bd_d0e7_MC0_ddrc_0_phy_ddr5 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:1242]
+INFO: [Synth 8-3848] Net nc_dmc2apb5_rdclk in module/entity bd_d0e7_MC0_ddrc_0_phy_ddr5 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:1246]
+INFO: [Synth 8-3848] Net nc_dmc2phy_wrcs0 in module/entity bd_d0e7_MC0_ddrc_0_phy_ddr5 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:1243]
+INFO: [Synth 8-3848] Net nc_dmc2phy_wrcs1 in module/entity bd_d0e7_MC0_ddrc_0_phy_ddr5 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:1244]
+INFO: [Synth 8-3848] Net nc_dmc2phy_wren in module/entity bd_d0e7_MC0_ddrc_0_phy_ddr5 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:1245]
+INFO: [Synth 8-3848] Net PHY52DMC_FIFO_EMPTY in module/entity bd_d0e7_MC0_ddrc_0_phy_ddr5 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:1236]
+INFO: [Synth 8-3848] Net PHY52DMC_PD in module/entity bd_d0e7_MC0_ddrc_0_phy_ddr5 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:1264]
+INFO: [Synth 8-3848] Net nc_phy52dmc_fifo_empty in module/entity bd_d0e7_MC0_ddrc_0_phy_ddr5 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/rtl/bd_d0e7_MC0_ddrc_0_phy_ddr5.sv:1248]
+WARNING: [Synth 8-3848] Net M00_INI_internoc in module/entity bd_d0e7 does not have driver. [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/synth/bd_d0e7.v:522]
+INFO: [Synth 8-7129] Port BYPASS_SRLCK_FRQ_DBLR in module x5pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[95] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[94] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[93] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[92] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[91] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[90] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[89] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[88] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[87] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[86] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[85] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[84] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[83] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[82] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[81] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[80] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[79] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[78] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[77] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[76] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[75] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[74] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[73] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[72] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[71] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[70] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[69] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[68] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[67] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[66] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[65] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[64] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[63] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[62] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[61] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[60] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[59] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[58] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[57] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[56] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[55] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[54] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[53] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[52] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[51] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[50] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[49] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[48] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[47] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[46] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[45] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[44] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[43] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[42] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[41] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[40] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[39] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[38] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[37] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[36] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[35] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[34] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[33] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port prdata[32] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port pready[5] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port pready[4] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port pready[3] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port pready[2] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port pslverr[5] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port pslverr[4] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port pslverr[3] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port pslverr[2] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port psdone[5] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port psdone[4] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port psdone[3] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port psdone[2] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port pclk[5] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port pclk[4] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port pclk[3] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port pclk[2] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port presetn[5] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port presetn[4] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port presetn[3] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port presetn[2] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port paddr[59] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port paddr[58] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port paddr[57] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port paddr[56] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port paddr[55] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port paddr[54] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port paddr[53] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port paddr[52] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port paddr[51] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port paddr[50] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port paddr[49] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port paddr[48] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port paddr[47] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port paddr[46] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port paddr[45] in module bd_d0e7_MC0_ddrc_0_phy_pll_wrapper is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 3172.770 ; gain = 198.812 ; free physical = 14149 ; free virtual = 308012
+---------------------------------------------------------------------------------
+Warning: net diff_p_int[0] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[0] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[2] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[2] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[3] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[4] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[4] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[5] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[5] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[6] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[6] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[8] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[8] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[10] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[10] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[11] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[12] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[12] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[13] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[13] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[14] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[14] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[0] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[0] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[1] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[1] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[2] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[2] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[4] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[4] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[6] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[6] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[7] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[8] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[8] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[9] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[9] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[10] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[10] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[11] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[12] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[12] has 1 drive pin and 1 bidir pins
+Warning: net diff_p_int[14] has 1 drive pin and 1 bidir pins
+Warning: net diff_n_int[14] has 1 drive pin and 1 bidir pins
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 3172.770 ; gain = 198.812 ; free physical = 14149 ; free virtual = 308012
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 3172.770 ; gain = 198.812 ; free physical = 14149 ; free virtual = 308012
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3172.770 ; gain = 0.000 ; free physical = 14146 ; free virtual = 308009
+INFO: [Constraints 18-6358] GCLK_DESKEW_DEFAULT not specified in Clock Expansion Window constraints config file for device xc2ve3858.  GCLK Deskew mode will be Off and cannot be enabled via GCLK_DESKEW override.
+INFO: [Constraints 18-5720] The default GCLK Deskew mode is Off.
+INFO: [Device 21-9335] Optimized delay calculation is enabled for this device.
+INFO: [Constraints 18-13227] Created floorplan with Advanced Flow Feature Set
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/top_axi_noc_0_0_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/top_axi_noc_0_0_ooc.xdc] for cell 'inst'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/top_axi_noc_0_0_ooc.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_axi_noc_0_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_axi_noc_0_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_0/xdc/bd_d0e7_S10_AXI_nmu_0.xdc] for cell 'inst/S10_AXI_nmu/bd_d0e7_S10_AXI_nmu_0_top_INST'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_0/xdc/bd_d0e7_S10_AXI_nmu_0.xdc] for cell 'inst/S10_AXI_nmu/bd_d0e7_S10_AXI_nmu_0_top_INST'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_1/xdc/bd_d0e7_S07_AXI_nmu_0.xdc] for cell 'inst/S07_AXI_nmu/bd_d0e7_S07_AXI_nmu_0_top_INST'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_1/xdc/bd_d0e7_S07_AXI_nmu_0.xdc] for cell 'inst/S07_AXI_nmu/bd_d0e7_S07_AXI_nmu_0_top_INST'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_2/xdc/bd_d0e7_S05_AXI_nmu_0.xdc] for cell 'inst/S05_AXI_nmu/bd_d0e7_S05_AXI_nmu_0_top_INST'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_2/xdc/bd_d0e7_S05_AXI_nmu_0.xdc] for cell 'inst/S05_AXI_nmu/bd_d0e7_S05_AXI_nmu_0_top_INST'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_3/xdc/bd_d0e7_S09_AXI_nmu_0.xdc] for cell 'inst/S09_AXI_nmu/bd_d0e7_S09_AXI_nmu_0_top_INST'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_3/xdc/bd_d0e7_S09_AXI_nmu_0.xdc] for cell 'inst/S09_AXI_nmu/bd_d0e7_S09_AXI_nmu_0_top_INST'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_4/xdc/bd_d0e7_S04_AXI_nmu_0.xdc] for cell 'inst/S04_AXI_nmu/bd_d0e7_S04_AXI_nmu_0_top_INST'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_4/xdc/bd_d0e7_S04_AXI_nmu_0.xdc] for cell 'inst/S04_AXI_nmu/bd_d0e7_S04_AXI_nmu_0_top_INST'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_5/xdc/bd_d0e7_S02_AXI_nmu_0.xdc] for cell 'inst/S02_AXI_nmu/bd_d0e7_S02_AXI_nmu_0_top_INST'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_5/xdc/bd_d0e7_S02_AXI_nmu_0.xdc] for cell 'inst/S02_AXI_nmu/bd_d0e7_S02_AXI_nmu_0_top_INST'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_6/xdc/bd_d0e7_S03_AXI_nmu_0.xdc] for cell 'inst/S03_AXI_nmu/bd_d0e7_S03_AXI_nmu_0_top_INST'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_6/xdc/bd_d0e7_S03_AXI_nmu_0.xdc] for cell 'inst/S03_AXI_nmu/bd_d0e7_S03_AXI_nmu_0_top_INST'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_7/xdc/bd_d0e7_S01_AXI_nmu_0.xdc] for cell 'inst/S01_AXI_nmu/bd_d0e7_S01_AXI_nmu_0_top_INST'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_7/xdc/bd_d0e7_S01_AXI_nmu_0.xdc] for cell 'inst/S01_AXI_nmu/bd_d0e7_S01_AXI_nmu_0_top_INST'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_8/xdc/bd_d0e7_S08_AXI_rpu_0.xdc] for cell 'inst/S08_AXI_rpu/bd_d0e7_S08_AXI_rpu_0_top_INST'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_8/xdc/bd_d0e7_S08_AXI_rpu_0.xdc] for cell 'inst/S08_AXI_rpu/bd_d0e7_S08_AXI_rpu_0_top_INST'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_9/xdc/bd_d0e7_S06_AXI_nmu_0.xdc] for cell 'inst/S06_AXI_nmu/bd_d0e7_S06_AXI_nmu_0_top_INST'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_9/xdc/bd_d0e7_S06_AXI_nmu_0.xdc] for cell 'inst/S06_AXI_nmu/bd_d0e7_S06_AXI_nmu_0_top_INST'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_10/xdc/bd_d0e7_S00_AXI_nmu_0.xdc] for cell 'inst/S00_AXI_nmu/bd_d0e7_S00_AXI_nmu_0_top_INST'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_10/xdc/bd_d0e7_S00_AXI_nmu_0.xdc] for cell 'inst/S00_AXI_nmu/bd_d0e7_S00_AXI_nmu_0_top_INST'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/par/bd_d0e7_MC0_ddrc_0_phy_ip.xdc] for cell 'inst/MC0_ddrc/inst/noc_ddr5_phy/inst'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/hdl/par/bd_d0e7_MC0_ddrc_0_phy_ip.xdc] for cell 'inst/MC0_ddrc/inst/noc_ddr5_phy/inst'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/hdl/par/bd_d0e7_MC0_ddrc_0_ip.xdc] for cell 'inst/MC0_ddrc/inst'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/hdl/par/bd_d0e7_MC0_ddrc_0_ip.xdc] for cell 'inst/MC0_ddrc/inst'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/top_axi_noc_0_0_board.xdc] for cell 'inst'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/top_axi_noc_0_0_board.xdc] for cell 'inst'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/top_axi_noc_0_0.xdc] for cell 'inst'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/top_axi_noc_0_0.xdc] for cell 'inst'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/top_axi_noc_0_0.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_axi_noc_0_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_axi_noc_0_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/top_axi_noc_0_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/top_axi_noc_0_0_synth_1/dont_touch.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/top_axi_noc_0_0_synth_1/dont_touch.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_axi_noc_0_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_axi_noc_0_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3286.227 ; gain = 0.000 ; free physical = 14196 ; free virtual = 307948
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.44 ; elapsed = 00:00:00.29 . Memory (MB): peak = 3308.039 ; gain = 0.000 ; free physical = 14235 ; free virtual = 307946
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 3308.039 ; gain = 334.082 ; free physical = 14274 ; free virtual = 307944
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc2ve3858-ssva2112-2MP-e-S
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 3316.043 ; gain = 342.086 ; free physical = 14274 ; free virtual = 307944
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:32 ; elapsed = 00:00:34 . Memory (MB): peak = 3316.043 ; gain = 342.086 ; free physical = 14273 ; free virtual = 307943
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 3316.043 ; gain = 342.086 ; free physical = 14274 ; free virtual = 307944
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 2064 (col length:188)
+BRAMs: 2684 (col length: RAMB18 190 RAMB36 95)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3332] Sequential element (x5phio_hb_wrapper_bank1/IOB_BUFFER[15].I_OBUF) is unused and will be removed from module bd_d0e7_MC0_ddrc_0_phy_ddr5.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:35 ; elapsed = 00:00:38 . Memory (MB): peak = 3316.043 ; gain = 342.086 ; free physical = 14278 ; free virtual = 307948
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:24 ; elapsed = 00:01:29 . Memory (MB): peak = 4281.355 ; gain = 1307.398 ; free physical = 13252 ; free virtual = 306922
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:24 ; elapsed = 00:01:29 . Memory (MB): peak = 4289.355 ; gain = 1315.398 ; free physical = 13244 ; free virtual = 306914
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11322] No global retiming is needed without any clock constraint
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:26 ; elapsed = 00:01:30 . Memory (MB): peak = 4306.082 ; gain = 1332.125 ; free physical = 13231 ; free virtual = 306901
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11322] No global retiming is needed without any clock constraint
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:31 ; elapsed = 00:01:36 . Memory (MB): peak = 4500.895 ; gain = 1526.938 ; free physical = 13049 ; free virtual = 306719
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:31 ; elapsed = 00:01:36 . Memory (MB): peak = 4500.895 ; gain = 1526.938 ; free physical = 13049 ; free virtual = 306719
+---------------------------------------------------------------------------------
+Warning: net x5phio_hb_wrapper_bank0/diff_p_int[0] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_n_int[0] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_p_int[2] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_n_int[2] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_p_int[3] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_p_int[4] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_n_int[4] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_p_int[5] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_n_int[5] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_p_int[6] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_n_int[6] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_p_int[8] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_n_int[8] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_p_int[10] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_n_int[10] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_p_int[11] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_p_int[12] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_n_int[12] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_p_int[13] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_n_int[13] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_p_int[14] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank0/diff_n_int[14] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_p_int[0] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_n_int[0] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_p_int[1] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_n_int[1] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_p_int[2] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_n_int[2] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_p_int[4] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_n_int[4] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_p_int[6] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_n_int[6] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_p_int[7] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_p_int[8] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_n_int[8] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_p_int[9] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_n_int[9] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_p_int[10] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_n_int[10] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_p_int[11] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_p_int[12] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_n_int[12] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_p_int[14] has 1 drive pin and 1 bidir pins
+Warning: net x5phio_hb_wrapper_bank1/diff_n_int[14] has 1 drive pin and 1 bidir pins
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:31 ; elapsed = 00:01:36 . Memory (MB): peak = 4500.895 ; gain = 1526.938 ; free physical = 13048 ; free virtual = 306718
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:31 ; elapsed = 00:01:36 . Memory (MB): peak = 4500.895 ; gain = 1526.938 ; free physical = 13048 ; free virtual = 306718
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:31 ; elapsed = 00:01:36 . Memory (MB): peak = 4500.895 ; gain = 1526.938 ; free physical = 13048 ; free virtual = 306718
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:31 ; elapsed = 00:01:36 . Memory (MB): peak = 4500.895 ; gain = 1526.938 ; free physical = 13048 ; free virtual = 306718
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+-----------------------+----------+
+|      |BlackBox name          |Instances |
++------+-----------------------+----------+
+|1     |x5phio_xcvr_x2_wrapper |        32|
++------+-----------------------+----------+
+
+Report Cell Usage: 
++------+----------------------------+------+
+|      |Cell                        |Count |
++------+----------------------------+------+
+|1     |x5phio_xcvr_x2_wrapper_bbox |    32|
+|33    |CMPHY_OCTAD                 |     8|
+|41    |DDRMC5E                     |     1|
+|42    |NOC2_NMU128                 |    10|
+|43    |NOC2_NMU512                 |     1|
+|44    |X5PHIO_CMUIF                |     2|
+|45    |X5PHIO_CMU_X32              |     2|
+|46    |X5PHIO_DCCINVBUF            |    16|
+|47    |X5PLL                       |     2|
+|48    |X5PLL_INTF                  |     2|
+|49    |X5PLL_S2P                   |     2|
+|50    |IBUF                        |     8|
+|51    |IOBUF                       |    36|
+|52    |OBUF                        |    20|
++------+----------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:31 ; elapsed = 00:01:36 . Memory (MB): peak = 4500.895 ; gain = 1526.938 ; free physical = 13048 ; free virtual = 306718
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:22 ; elapsed = 00:01:26 . Memory (MB): peak = 4500.895 ; gain = 1391.668 ; free physical = 13048 ; free virtual = 306718
+Synthesis Optimization Complete : Time (s): cpu = 00:01:32 ; elapsed = 00:01:37 . Memory (MB): peak = 4500.895 ; gain = 1526.938 ; free physical = 13048 ; free virtual = 306718
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.07 . Memory (MB): peak = 4500.895 ; gain = 0.000 ; free physical = 13197 ; free virtual = 306867
+INFO: [Constraints 18-6358] GCLK_DESKEW_DEFAULT not specified in Clock Expansion Window constraints config file for device xc2ve3858.  GCLK Deskew mode will be Off and cannot be enabled via GCLK_DESKEW override.
+INFO: [Constraints 18-5720] The default GCLK Deskew mode is Off.
+INFO: [Device 21-9335] Optimized delay calculation is enabled for this device.
+INFO: [Constraints 18-13227] Created floorplan with Advanced Flow Feature Set
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Constraints 18-5243] Reading ELF File '/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/ip/top_axi_noc_0_0/bd_0/ip/ip_11/ip_0/bd_d0e7_MC0_ddrc_0_phy_ddrmc.elf' for cell 'inst/MC0_ddrc/inst/noc_ddr5_phy/inst/DDRMC5_COMP'
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4500.895 ; gain = 0.000 ; free physical = 13189 ; free virtual = 306859
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: c26a03ac
+INFO: [Common 17-83] Releasing license: Synthesis
+321 Infos, 208 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:03 ; elapsed = 00:02:14 . Memory (MB): peak = 4500.895 ; gain = 2606.352 ; free physical = 13192 ; free virtual = 306862
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 3243.247; main = 3243.247; forked = 176.286
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 5342.082; main = 4483.438; forked = 1035.996
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4507.445 ; gain = 0.000 ; free physical = 13190 ; free virtual = 306865
+INFO: [Common 17-1381] The checkpoint '/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/top_axi_noc_0_0_synth_1/top_axi_noc_0_0.dcp' has been generated.
+INFO: [Ipptcl 7-1612] Added synthesis output to IP cache for IP top_axi_noc_0_0, cache-ID = 3ee278d0ca183956
+INFO: [Coretcl 2-1174] Renamed 42 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 4507.445 ; gain = 0.000 ; free physical = 13158 ; free virtual = 306844
+INFO: [Common 17-1381] The checkpoint '/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/top_axi_noc_0_0_synth_1/top_axi_noc_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file top_axi_noc_0_0_utilization_synth.rpt -pb top_axi_noc_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  8 21:47:23 2026...

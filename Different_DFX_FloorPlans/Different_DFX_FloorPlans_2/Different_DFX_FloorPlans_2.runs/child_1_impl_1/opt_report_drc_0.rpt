@@ -1,0 +1,56 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Wed Dec  9 00:16:33 2026
+| Host         : xcoapps66 running 64-bit Ubuntu 20.04.6 LTS
+| Command      : report_drc -file opt_report_drc_0.rpt -pb opt_report_drc_0.pb -rpx opt_report_drc_0.rpx
+| Design       : top_wrapper
+| Device       : xc2ve3858-ssva2112-2MP-e-S
+| Speed File   : -2MP
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 1
++----------+------------------+----------------------------+--------+
+| Rule     | Severity         | Description                | Checks |
++----------+------------------+----------------------------+--------+
+| RTSTAT-3 | Critical Warning | Unplaced terminals on nets | 1      |
++----------+------------------+----------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+RTSTAT-3#1 Critical Warning
+Unplaced terminals on nets  
+12075 net(s) have unplaced terminals. The problem bus(es) and/or net(s) are top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_ARREADY,
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_AWREADY,
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_BID[0],
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_BRESP[1:0],
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_BVALID,
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_RDATA[31:0],
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_RID[0],
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_RLAST[0],
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_RRESP[1:0],
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_RVALID,
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_WREADY,
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_NPP_IN_NOC_CREDIT_RETURN[7:0],
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_NPP_OUT_NOC_CREDIT_RDY,
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_NPP_OUT_NOC_FLIT[181:0],
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_NPP_OUT_NOC_VALID[7:0]
+ (the first 15 of 7964 listed), GLOBAL_LOGIC0, GLOBAL_LOGIC1.
+Related violations: <none>
+
+

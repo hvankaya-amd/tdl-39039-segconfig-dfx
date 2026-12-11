@@ -1,0 +1,132 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Wed Dec  9 22:38:14 2026
+| Host         : xcoapps66 running 64-bit Ubuntu 20.04.6 LTS
+| Command      : report_drc -file opt_report_drc_0.rpt -pb opt_report_drc_0.pb -rpx opt_report_drc_0.rpx
+| Design       : top_wrapper
+| Device       : xc2ve3858-ssva2112-2MP-e-S
+| Speed File   : -2MP
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 6
++-----------+------------------+-------------------------------------+--------+
+| Rule      | Severity         | Description                         | Checks |
++-----------+------------------+-------------------------------------+--------+
+| RTSTAT-1  | Critical Warning | Unrouted nets                       | 1      |
+| RTSTAT-2  | Critical Warning | Partially routed nets               | 1      |
+| RTSTAT-3  | Critical Warning | Unplaced terminals on nets          | 1      |
+| RTSTAT-5  | Critical Warning | Partial antennas                    | 1      |
+| RTSTAT-9  | Critical Warning | Partially routed physical-only nets | 1      |
+| RTSTAT-10 | Warning          | No routable loads                   | 1      |
++-----------+------------------+-------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+RTSTAT-1#1 Critical Warning
+Unrouted nets  
+5043 net(s) are unrouted. The problem bus(es) and/or net(s) are top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/DMC2APB5_RDCLK[7:0],
+top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/DMC2PHY5_CLK[7:0],
+top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/DMC2PHY5_FIFO_RDEN[7:0],
+top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/DMC2PHY5_RST[7:0],
+top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/DMC2PHY_RDCS0[31:0],
+top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/DMC2PHY_RDCS1[31:0],
+top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/DMC2PHY_RDEN[31:0],
+top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/DMC2PHY_T_B[31:0],
+top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/DMC2PHY_WRCS0[31:0],
+top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/DMC2PHY_WRCS1[31:0],
+top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/DMC2PHY_WR_DQ0[63:0],
+top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/DMC2PHY_WR_DQ1[63:0],
+top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/DMC2PHY_WR_DQ2[63:0],
+top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/DMC2PHY_WR_DQ3[63:0],
+top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/DMC2PHY_WR_DQ4[63:0]
+ (the first 15 of 1323 listed).
+Related violations: <none>
+
+RTSTAT-2#1 Critical Warning
+Partially routed nets  
+1923 net(s) are partially routed. The problem bus(es) and/or net(s) are top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/x5phio_hb_wrapper_bank0/XCV2XCV_PDQS_O[13:5],
+top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/x5phio_hb_wrapper_bank1/XCV2XCV_PDQS_O[9:1],
+top_i/ps_wizard_0/inst/ps11_0/inst/fpd_init_vccaux_lvlsh_b,
+top_i/ps_wizard_0/inst/ps11_0/inst/fpd_mmi_por_n,
+top_i/ps_wizard_0/inst/ps11_0/inst/fpx_mmi_topsw_clk,
+top_i/ps_wizard_0/inst/ps11_0/inst/gem0_mdio_t_tmp,
+top_i/ps_wizard_0/inst/ps11_0/inst/gem1_mdio_t_tmp,
+top_i/ps_wizard_0/inst/ps11_0/inst/hsdp_perst_n,
+top_i/ps_wizard_0/inst/ps11_0/inst/if_mmi_ps_dc_axi_arready,
+top_i/ps_wizard_0/inst/ps11_0/inst/if_mmi_ps_dc_axi_arreadychk,
+top_i/ps_wizard_0/inst/ps11_0/inst/if_mmi_ps_dc_axi_awready,
+top_i/ps_wizard_0/inst/ps11_0/inst/if_mmi_ps_dc_axi_awreadychk,
+top_i/ps_wizard_0/inst/ps11_0/inst/if_mmi_ps_dc_axi_bid[11:0],
+top_i/ps_wizard_0/inst/ps11_0/inst/if_mmi_ps_dc_axi_bidchk[1:0],
+top_i/ps_wizard_0/inst/ps11_0/inst/if_mmi_ps_dc_axi_bresp[1:0]
+ (the first 15 of 179 listed).
+Related violations: <none>
+
+RTSTAT-3#1 Critical Warning
+Unplaced terminals on nets  
+7560 net(s) have unplaced terminals. The problem bus(es) and/or net(s) are top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state[0]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state[1]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state[2]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state[3]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state_reg_n_0_[0],
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state_reg_n_0_[3],
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/INCLUDE_DPHASE_TIMER.dpto_cnt[0]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/INCLUDE_DPHASE_TIMER.dpto_cnt[1]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/INCLUDE_DPHASE_TIMER.dpto_cnt[2]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/INCLUDE_DPHASE_TIMER.dpto_cnt[3]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/INCLUDE_DPHASE_TIMER.dpto_cnt_reg[3:0],
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/I_DECODER/Bus_RNW_reg,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/I_DECODER/Bus_RNW_reg_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/I_DECODER/GEN_BKEND_CE_REGISTERS[0].ce_out_i_reg,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/I_DECODER/GEN_BKEND_CE_REGISTERS[1].ce_out_i_reg
+ (the first 15 of 1443 listed), GLOBAL_LOGIC0, GLOBAL_LOGIC1.
+Related violations: <none>
+
+RTSTAT-5#1 Critical Warning
+Partial antennas  
+4 net(s) have a partial antenna. The problem bus(es) and/or net(s) are top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/x5phio_hb_wrapper_bank0/XCV2XCV_PDQS_O[13:5]
+top_i/axi_noc_0/inst/MC0_ddrc/inst/noc_ddr5_phy/inst/x5phio_hb_wrapper_bank1/XCV2XCV_PDQS_O[9:1].
+Related violations: <none>
+
+RTSTAT-9#1 Critical Warning
+Partially routed physical-only nets  
+2 net(s) are partially unrouted. The problem bus(es) and/or net(s) are GLOBAL_LOGIC0, GLOBAL_LOGIC1.
+Related violations: <none>
+
+RTSTAT-10#1 Warning
+No routable loads  
+3518 net(s) have no routable loads. The problem bus(es) and/or net(s) are top_i/ps_wizard_0/inst/ps11_0/inst/apu_event_o[3:0],
+top_i/ps_wizard_0/inst/ps11_0/inst/asu_apb_pl_addr[31:0],
+top_i/ps_wizard_0/inst/ps11_0/inst/asu_apb_pl_enable,
+top_i/ps_wizard_0/inst/ps11_0/inst/asu_apb_pl_prot[2:0],
+top_i/ps_wizard_0/inst/ps11_0/inst/asu_apb_pl_psel,
+top_i/ps_wizard_0/inst/ps11_0/inst/asu_apb_pl_pwrite,
+top_i/ps_wizard_0/inst/ps11_0/inst/asu_apb_pl_strb[3:0],
+top_i/ps_wizard_0/inst/ps11_0/inst/asu_apb_pl_wdata[31:0],
+top_i/ps_wizard_0/inst/ps11_0/inst/asu_pl_data[127:0],
+top_i/ps_wizard_0/inst/ps11_0/inst/asu_pl_keyout[255:0],
+top_i/ps_wizard_0/inst/ps11_0/inst/asu_pl_last,
+top_i/ps_wizard_0/inst/ps11_0/inst/asu_pl_strb[15:0],
+top_i/ps_wizard_0/inst/ps11_0/inst/asu_pl_valid,
+top_i/ps_wizard_0/inst/ps11_0/inst/bscan_user1_usr_capture,
+top_i/ps_wizard_0/inst/ps11_0/inst/bscan_user1_usr_drck
+ (the first 15 of 727 listed).
+Related violations: <none>
+
+

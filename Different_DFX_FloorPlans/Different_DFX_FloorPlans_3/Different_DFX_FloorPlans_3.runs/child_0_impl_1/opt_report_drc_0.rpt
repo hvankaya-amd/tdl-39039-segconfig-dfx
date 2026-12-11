@@ -1,0 +1,77 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Wed Dec  9 22:50:36 2026
+| Host         : xcoapps66 running 64-bit Ubuntu 20.04.6 LTS
+| Command      : report_drc -file opt_report_drc_0.rpt -pb opt_report_drc_0.pb -rpx opt_report_drc_0.rpx
+| Design       : top_wrapper
+| Device       : xc2ve3858-ssva2112-2MP-e-S
+| Speed File   : -2MP
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 2
++-----------+------------------+----------------------------+--------+
+| Rule      | Severity         | Description                | Checks |
++-----------+------------------+----------------------------+--------+
+| RTSTAT-3  | Critical Warning | Unplaced terminals on nets | 1      |
+| RTSTAT-10 | Warning          | No routable loads          | 1      |
++-----------+------------------+----------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+RTSTAT-3#1 Critical Warning
+Unplaced terminals on nets  
+2528 net(s) have unplaced terminals. The problem bus(es) and/or net(s) are top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state[0]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state[1]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state[2]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state[3]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state_reg_n_0_[0],
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state_reg_n_0_[3],
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/INCLUDE_DPHASE_TIMER.dpto_cnt[0]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/INCLUDE_DPHASE_TIMER.dpto_cnt[1]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/INCLUDE_DPHASE_TIMER.dpto_cnt[2]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/INCLUDE_DPHASE_TIMER.dpto_cnt[3]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/INCLUDE_DPHASE_TIMER.dpto_cnt_reg[3:0],
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/I_DECODER/Bus_RNW_reg,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/I_DECODER/Bus_RNW_reg_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/I_DECODER/GEN_BKEND_CE_REGISTERS[0].ce_out_i_reg,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/I_DECODER/GEN_BKEND_CE_REGISTERS[1].ce_out_i_reg
+ (the first 15 of 1608 listed), GLOBAL_LOGIC0, GLOBAL_LOGIC1.
+Related violations: <none>
+
+RTSTAT-10#1 Warning
+No routable loads  
+4771 net(s) have no routable loads. The problem bus(es) and/or net(s) are top_i/axi_noc_0/inst/M00_AXI_nsu/bd_d0e7_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[63:0],
+top_i/axi_noc_0/inst/M00_AXI_nsu/bd_d0e7_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARBURST[1:0],
+top_i/axi_noc_0/inst/M00_AXI_nsu/bd_d0e7_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARCACHE[3:0],
+top_i/axi_noc_0/inst/M00_AXI_nsu/bd_d0e7_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARCID[1:0],
+top_i/axi_noc_0/inst/M00_AXI_nsu/bd_d0e7_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARLEN[7:0],
+top_i/axi_noc_0/inst/M00_AXI_nsu/bd_d0e7_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARLOCK[0],
+top_i/axi_noc_0/inst/M00_AXI_nsu/bd_d0e7_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARPROT[2:0],
+top_i/axi_noc_0/inst/M00_AXI_nsu/bd_d0e7_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARQOS[3:0],
+top_i/axi_noc_0/inst/M00_AXI_nsu/bd_d0e7_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARREGION[3:0],
+top_i/axi_noc_0/inst/M00_AXI_nsu/bd_d0e7_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARSIZE[2:0],
+top_i/axi_noc_0/inst/M00_AXI_nsu/bd_d0e7_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARUSER[17:0],
+top_i/axi_noc_0/inst/M00_AXI_nsu/bd_d0e7_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARVALID,
+top_i/axi_noc_0/inst/M00_AXI_nsu/bd_d0e7_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_AWADDR[63:0],
+top_i/axi_noc_0/inst/M00_AXI_nsu/bd_d0e7_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_AWBURST[1:0],
+top_i/axi_noc_0/inst/M00_AXI_nsu/bd_d0e7_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_AWCACHE[3:0]
+ (the first 15 of 836 listed).
+Related violations: <none>
+
+

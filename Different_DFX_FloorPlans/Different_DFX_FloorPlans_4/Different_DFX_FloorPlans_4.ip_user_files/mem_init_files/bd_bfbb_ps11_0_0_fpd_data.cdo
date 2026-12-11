@@ -1,0 +1,327 @@
+version 2.0
+marker 0x64 "FPD_INIT/0.0-FPD_PRE_INIT"
+proc 0x110a
+  marker 0 "This register controls the lpd_top_switch clock"
+  mask_write 0xeb5e0104 0xe03ff07 0x6000200
+  marker 0 "Control for a clock that will be generated in the PMC, but used in the LPD/FPD as a clock source for the peripheral clock muxes."
+  mask_write 0xf1260100 0x3ff00 0x100
+  marker 0 "This register controls the switch_timeout clock; This clock is not a PLL based clock. The input to this divider is IROCLK divide by 4."
+  mask_write 0xf1260144 0x3ff00 0x7300
+end
+marker 0x65 "FPD_INIT/0.0-FPD_PRE_INIT"
+marker 0x64 "FPD_DATA"
+marker 0 "Disabling CRF SLCR Write protection register."
+write 0xec20001c 0
+marker 0 "FP Domain SLCR Write protection register.Writes Enabled."
+mask_write 0xec8c0000 0x1 0
+marker 0 "FPD RESET RELESE"
+marker 0 "Reset for Individual block"
+mask_write 0xeb5e03d0 0x3 0
+marker 0 "RST_GIC"
+mask_write 0xec200320 0x1 0
+marker 0 "APLL1 INIT"
+mask_write 0xec200044 0xfe7fedef 0x7e5dcc6c
+marker 0 "BY PASS PLL"
+marker 0 "APLL1 Basic Control"
+mask_write 0xec200040 0x8 0x8
+marker 0 "UPDATE FB_DIV"
+marker 0 "APLL1 Basic Control"
+mask_write 0xec200040 0x73ff00 0x24800
+marker 0 "ASSERT RESET"
+marker 0 "APLL1 Basic Control"
+mask_write 0xec200040 0x1 0x1
+marker 0 "CLEAR ERROR STATUS AFTER RESET"
+marker 0 "PMC Error Status Register. If any of the bits in this register is 1, it could generate any of the following events: (1) PMC error routed to PMC Error Handling. Writing a 1 to any bit will clear the request. The register is only reset by the Power-on Reset and maintains its state through a System Reset."
+mask_write 0xeb450000 0x20 0x20
+marker 0 "DEASSERT RESET"
+marker 0 "APLL1 Basic Control"
+mask_write 0xec200040 0x1 0
+marker 0 "CHECK PLL STATUS"
+mask_poll 0xec200060 0x1 0x1 0x1000
+marker 0 "REMOVE PLL BY PASS"
+marker 0 "APLL1 Basic Control"
+mask_write 0xec200040 0x8 0
+marker 0 "APLL2 INIT"
+mask_write 0xec200054 0xfe7fedef 0x7e4b0c62
+marker 0 "BY PASS PLL"
+marker 0 "APLL2 Basic Control"
+mask_write 0xec200050 0x8 0x8
+marker 0 "UPDATE FB_DIV"
+marker 0 "APLL2 Basic Control"
+mask_write 0xec200050 0x73ff00 0x17000
+marker 0 "ASSERT RESET"
+marker 0 "APLL2 Basic Control"
+mask_write 0xec200050 0x1 0x1
+marker 0 "CLEAR ERROR STATUS AFTER RESET"
+marker 0 "PMC Error Status Register. If any of the bits in this register is 1, it could generate any of the following events: (1) PMC error routed to PMC Error Handling. Writing a 1 to any bit will clear the request. The register is only reset by the Power-on Reset and maintains its state through a System Reset."
+mask_write 0xeb450000 0x40 0x40
+marker 0 "DEASSERT RESET"
+marker 0 "APLL2 Basic Control"
+mask_write 0xec200050 0x1 0
+marker 0 "CHECK PLL STATUS"
+mask_poll 0xec200060 0x2 0x2 0x1000
+marker 0 "REMOVE PLL BY PASS"
+marker 0 "APLL2 Basic Control"
+mask_write 0xec200050 0x8 0
+marker 0 "FPD CLOCK CONTROL REGISTER"
+marker 0 "This register controls the apu0_clock"
+mask_write 0xec20010c 0x203ff07 0x2000103
+marker 0 "This register controls the apu1_clock"
+mask_write 0xec200110 0x203ff07 0x2000103
+marker 0 "This register controls the apu2_clock"
+mask_write 0xec200114 0x203ff07 0x2000103
+marker 0 "This register controls the apu3_clock"
+mask_write 0xec200118 0x203ff07 0x2000103
+marker 0 "This register controls the fpd_top_switch clock"
+mask_write 0xec200104 0x203ff07 0x2000203
+marker 0 "This register controls the fpd_lsbus clock"
+mask_write 0xec200108 0x203ff07 0x2000800
+marker 0 "This register controls the dbg_fpd clock"
+mask_write 0xec200124 0x203ff07 0x2000300
+marker 0 "TIMESTAMP RESET RELEASE"
+mask_write 0xec20033c 0x1 0
+marker 0 "FP Domain SLCR Write protection register.Writes Disabled."
+mask_write 0xec8c0000 0x1 0x1
+marker 0 "LP Domain SLCR Write protection register"
+mask_write 0xeb510000 0x1 0
+marker 0 "FPD PERIPHERAL RESET RELESE"
+marker 0 "RELEASE DEBUG RESETS IF DEBUGGER IS ENABLE"
+marker 0 "Reset for FPD Coresight block. The block also gets reset when LPD DBG reset is asserted"
+mask_write 0xec200310 0x1 0
+marker 0 "UHD FPD SRAM SP EMA/EMAW reprogramming for T50 yield recovery."
+mask_write 0xec8c0214 0x1f 0xa
+marker 0 "FPD_PERIPH_CLK_CTRL"
+mask_write 0xec200128 0x3ff07 0x300
+marker 0 "Enable writes to LPX_SECURE - disable write protection"
+mask_write 0xeb510000 0x1 0
+mask_write 0xeb511000 0x1 0
+marker 0 "LPD Reset Monitor 0 STATUS Register - write 1 to clear all sticky status bits"
+mask_write 0xeb510900 0xffffffff 0xffffffff
+marker 0 "LPD Reset Monitor 1 STATUS Register - write 1 to clear all sticky status bits (bits 31:29 reserved)"
+mask_write 0xeb510914 0x1fffffff 0x1fffffff
+marker 0 "Enable writes to FPX_SECURE - disable write protection"
+mask_write 0xec8e0000 0x1 0
+mask_write 0xec8e1000 0x1 0
+marker 0 "FPD Reset Monitor 0 STATUS Register - write 1 to clear all sticky status bits"
+mask_write 0xec8e0230 0xffffffff 0xffffffff
+marker 0 "FPD Reset Monitor 1 STATUS Register - write 1 to clear all sticky status bits (bits 31:18 reserved)"
+mask_write 0xec8e0244 0x3ffff 0x3ffff
+marker 0 "LPD Reset Monitor 0 Interrupt Enable Register. A write of 1 enables the interrupt. (RSTMON0_MASK: 0)"
+mask_write 0xeb510908 0xfe000000 0
+marker 0 "LPD Reset Monitor 1 Interrupt Enable Register. A write of 1 enables the interrupt. (RSTMON1_MASK: 0)"
+mask_write 0xeb51091c 0x7fffff 0
+marker 0 "FPD Reset Monitor 0 Interrupt Enable Register. A write of 1 enables the interrupt. (RSTMON0_MASK: 0)"
+mask_write 0xec8e0238 0x8000000 0
+marker 0 "PS-PMC PERIPHERAL ROUTING TO FPD SETTINGS"
+marker 0 "The CTI control register enables and disables the CTI."
+mask_write 0xec900000 0x1 0x1
+marker 0 "This register maps channels in the cross trigger system to trigger outputs. The CTIOUTEN registers are bit maps that allow any channel input to be mapped to the trigger output, including none (0x0) and all (0xF). There is one register per trigger output so it is possible to map any channel input to any combination of trigger outputs."
+mask_write 0xec9000b0 0xf 0x2
+marker 0 "This register maps channels in the cross trigger system to trigger outputs. The CTIOUTEN registers are bit maps that allow any channel input to be mapped to the trigger output, including none (0x0) and all (0xF). There is one register per trigger output so it is possible to map any channel input to any combination of trigger outputs."
+mask_write 0xec9000b4 0xf 0x1
+marker 0 "This register maps channels in the cross trigger system to trigger outputs. The CTIOUTEN registers are bit maps that allow any channel input to be mapped to the trigger output, including none (0x0) and all (0xF). There is one register per trigger output so it is possible to map any channel input to any combination of trigger outputs."
+mask_write 0xec9000b8 0xf 0x4
+marker 0 "This register maps channels in the cross trigger system to trigger outputs. The CTIOUTEN registers are bit maps that allow any channel input to be mapped to the trigger output, including none (0x0) and all (0xF). There is one register per trigger output so it is possible to map any channel input to any combination of trigger outputs."
+mask_write 0xec9000bc 0xf 0x8
+marker 0 "This register maps trigger inputs to channels in the cross trigger system. The CTIINEN registers are bit maps that allow the trigger input to be mapped to any channel output, including none (0x0) and all (0xF). There is one register per trigger input, so it is possible to map any combination of trigger inputs to any channel outputs."
+mask_write 0xec900030 0xf 0xd
+marker 0 "This register maps trigger inputs to channels in the cross trigger system. The CTIINEN registers are bit maps that allow the trigger input to be mapped to any channel output, including none (0x0) and all (0xF). There is one register per trigger input, so it is possible to map any combination of trigger inputs to any channel outputs."
+mask_write 0xec900034 0xf 0xe
+marker 0 "This register maps trigger inputs to channels in the cross trigger system. The CTIINEN registers are bit maps that allow the trigger input to be mapped to any channel output, including none (0x0) and all (0xF). There is one register per trigger input, so it is possible to map any combination of trigger inputs to any channel outputs."
+mask_write 0xec900038 0xf 0xb
+marker 0 "This register maps trigger inputs to channels in the cross trigger system. The CTIINEN registers are bit maps that allow the trigger input to be mapped to any channel output, including none (0x0) and all (0xF). There is one register per trigger input, so it is possible to map any combination of trigger inputs to any channel outputs."
+mask_write 0xec90003c 0xf 0x7
+marker 0 "LP Domain SLCR Write protection register"
+mask_write 0xeb510000 0x1 0x1
+marker 0 "FPD_SYSMON_SAT0"
+marker 0 "UNLOCK FPD SYSMON"
+marker 0 "NPI Lock Register"
+write 0xecc3000c 0xf9e8d7c6
+marker 0 "SYSMON FPD SATELLITE BASE CONFIGURATION"
+marker 0 "DMA WRITE 1"
+write 0xecc30100 0xff
+write 0xecc30104 0x1f1d77
+write 0xecc30108 0xf
+write 0xecc3010c 0x2128
+write 0xecc30110 0x2
+write 0xecc30114 0x1
+write 0xecc30124 0xdcdc2321 0x2de 0 0 0x60524 0x60 0x1bd6446 0x10624d 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+marker 0 "DMA WRITE 2"
+write 0xecc30188 0
+write 0xecc3018c 0
+write 0xecc30190 0
+write 0xecc30194 0
+write 0xecc30198 0
+write 0xecc3019c 0
+write 0xecc301a0 0
+write 0xecc30500 0 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0 0 0
+write 0xecc3011c 0xec4
+write 0xecc30120 0xec
+write 0xecc30118 0x4f
+marker 0 "FPD SATELLITE PCSR END SEQUENCE"
+marker 0 "GATEREG DEASSERT"
+marker 0 "Programming Mask Register"
+write 0xecc30000 0x2
+marker 0 "Programming Control Register"
+write 0xecc30004 0
+marker 0 "INITSTATE DEASSERT"
+marker 0 "Programming Mask Register"
+write 0xecc30000 0x40
+marker 0 "Programming Control Register"
+write 0xecc30004 0
+marker 0 "HOLDSTATE DE-ASSERTED AND PCOMPLETE ASSERTED IN AMS SATELLITES."
+marker 0 "Programming Mask Register"
+write 0xecc30000 0x81
+marker 0 "Programming Control Register"
+write 0xecc30004 0x1
+marker 0 "LOCK FPD SYSMON SAT"
+marker 0 "NPI Lock Register"
+write 0xecc3000c 0x1
+marker 0 "FPD_SYSMON_SAT1"
+marker 0 "UNLOCK FPD SYSMON"
+marker 0 "NPI Lock Register"
+write 0xecd3000c 0xf9e8d7c6
+marker 0 "SYSMON FPD SATELLITE BASE CONFIGURATION"
+marker 0 "DMA WRITE 1"
+write 0xecd30100 0xff
+write 0xecd30104 0x1f1d77
+write 0xecd30108 0xf
+write 0xecd3010c 0x2128
+write 0xecd30110 0x2
+write 0xecd30114 0x1
+write 0xecd30124 0xdcdc2321 0x2de 0 0 0x60524 0x60 0x1bd6446 0x10624d 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+marker 0 "DMA WRITE 2"
+write 0xecd30188 0
+write 0xecd3018c 0
+write 0xecd30190 0
+write 0xecd30194 0
+write 0xecd30198 0
+write 0xecd3019c 0
+write 0xecd301a0 0
+write 0xecd30500 0 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0 0 0
+write 0xecd30524 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+write 0xecd3011c 0xf04
+write 0xecd30120 0xf0
+write 0xecd30118 0x4f
+marker 0 "FPD SATELLITE PCSR END SEQUENCE"
+marker 0 "GATEREG DEASSERT"
+marker 0 "Programming Mask Register"
+write 0xecd30000 0x2
+marker 0 "Programming Control Register"
+write 0xecd30004 0
+marker 0 "INITSTATE DEASSERT"
+marker 0 "Programming Mask Register"
+write 0xecd30000 0x40
+marker 0 "Programming Control Register"
+write 0xecd30004 0
+marker 0 "HOLDSTATE DE-ASSERTED AND PCOMPLETE ASSERTED IN AMS SATELLITES."
+marker 0 "Programming Mask Register"
+write 0xecd30000 0x81
+marker 0 "Programming Control Register"
+write 0xecd30004 0x1
+marker 0 "LOCK FPD SYSMON SAT"
+marker 0 "NPI Lock Register"
+write 0xecd3000c 0x1
+marker 0 "FPD_SYSMON_SAT2"
+marker 0 "UNLOCK FPD SYSMON"
+marker 0 "NPI Lock Register"
+write 0xece3000c 0xf9e8d7c6
+marker 0 "SYSMON FPD SATELLITE BASE CONFIGURATION"
+marker 0 "DMA WRITE 1"
+write 0xece30100 0xff
+write 0xece30104 0x1f1d77
+write 0xece30108 0xf
+write 0xece3010c 0x2128
+write 0xece30110 0x2
+write 0xece30114 0x1
+write 0xece30124 0xdcdc2321 0x2de 0 0 0x60524 0x60 0x1bd6446 0x10624d 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+marker 0 "DMA WRITE 2"
+write 0xece30188 0
+write 0xece3018c 0
+write 0xece30190 0
+write 0xece30194 0
+write 0xece30198 0
+write 0xece3019c 0
+write 0xece301a0 0
+write 0xece30500 0 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0 0 0
+write 0xece30524 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+write 0xece3011c 0xf44
+write 0xece30120 0xf4
+write 0xece30118 0x4f
+marker 0 "FPD SATELLITE PCSR END SEQUENCE"
+marker 0 "GATEREG DEASSERT"
+marker 0 "Programming Mask Register"
+write 0xece30000 0x2
+marker 0 "Programming Control Register"
+write 0xece30004 0
+marker 0 "INITSTATE DEASSERT"
+marker 0 "Programming Mask Register"
+write 0xece30000 0x40
+marker 0 "Programming Control Register"
+write 0xece30004 0
+marker 0 "HOLDSTATE DE-ASSERTED AND PCOMPLETE ASSERTED IN AMS SATELLITES."
+marker 0 "Programming Mask Register"
+write 0xece30000 0x81
+marker 0 "Programming Control Register"
+write 0xece30004 0x1
+marker 0 "LOCK FPD SYSMON SAT"
+marker 0 "NPI Lock Register"
+write 0xece3000c 0x1
+marker 0 "FPD_SYSMON_SAT3"
+marker 0 "UNLOCK FPD SYSMON"
+marker 0 "NPI Lock Register"
+write 0xecf3000c 0xf9e8d7c6
+marker 0 "SYSMON FPD SATELLITE BASE CONFIGURATION"
+marker 0 "DMA WRITE 1"
+write 0xecf30100 0xff
+write 0xecf30104 0x1f1d77
+write 0xecf30108 0xf
+write 0xecf3010c 0x2128
+write 0xecf30110 0x2
+write 0xecf30114 0x1
+write 0xecf30124 0xdcdc2321 0x2de 0 0 0x60524 0x60 0x1bd6446 0x10624d 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+marker 0 "DMA WRITE 2"
+write 0xecf30188 0
+write 0xecf3018c 0
+write 0xecf30190 0
+write 0xecf30194 0
+write 0xecf30198 0
+write 0xecf3019c 0
+write 0xecf301a0 0
+write 0xecf30500 0 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0x28000000 0 0 0
+write 0xecf30524 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+write 0xecf3011c 0xf84
+write 0xecf30120 0xf8
+write 0xecf30118 0x4f
+marker 0 "FPD SATELLITE PCSR END SEQUENCE"
+marker 0 "GATEREG DEASSERT"
+marker 0 "Programming Mask Register"
+write 0xecf30000 0x2
+marker 0 "Programming Control Register"
+write 0xecf30004 0
+marker 0 "INITSTATE DEASSERT"
+marker 0 "Programming Mask Register"
+write 0xecf30000 0x40
+marker 0 "Programming Control Register"
+write 0xecf30004 0
+marker 0 "HOLDSTATE DE-ASSERTED AND PCOMPLETE ASSERTED IN AMS SATELLITES."
+marker 0 "Programming Mask Register"
+write 0xecf30000 0x81
+marker 0 "Programming Control Register"
+write 0xecf30004 0x1
+marker 0 "LOCK FPD SYSMON SAT"
+marker 0 "NPI Lock Register"
+write 0xecf3000c 0x1
+marker 0 "CLEAR FPD SSC BYPASS"
+marker 0 "UNLOCK PMC SYSMON"
+marker 0 "NPI Lock Register"
+write 0xf127000c 0xf9e8d7c6
+marker 0 "Description"
+marker 0 "Description"
+mask_write 0xf1270104 0x40000 0
+marker 0 "LOCK PMC SYSMON"
+marker 0 "NPI Lock Register"
+write 0xf127000c 0x1
+marker 0 "Enabling CRF SLCR Write protection register."
+write 0xec20001c 0x1
+marker 0x65 "FPD_DATA"

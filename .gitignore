@@ -1,0 +1,8 @@
+*.bit
+*.dcp
+*.jou
+*.log
+*.wdb
+*.vcd
+.Xil/
+*.xpr.zip

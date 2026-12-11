@@ -1,0 +1,160 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Tue Dec  8 23:04:24 2026
+| Host         : xcoapps66 running 64-bit Ubuntu 20.04.6 LTS
+| Command      : report_methodology -file route_report_methodology_0.rpt -pb route_report_methodology_0.pb -rpx route_report_methodology_0.rpx
+| Design       : top_wrapper
+| Device       : xc2ve3858-ssva2112-2MP-e-S
+| Speed File   : -2MP
+| Design State : Fully Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max checks: <unlimited>
+             Checks found: 16
++----------+----------+---------------------------------------------+--------+
+| Rule     | Severity | Description                                 | Checks |
++----------+----------+---------------------------------------------+--------+
+| LUTAR-1  | Warning  | LUT drives async reset alert                | 4      |
+| XDCB-5   | Warning  | Runtime inefficient way to find pin objects | 11     |
+| AVAL-344 | Advisory | Design_needs_USER_RAM_AVERAGE_ACTIVITY_set  | 1      |
++----------+----------+---------------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+LUTAR-1#1 Warning
+LUT drives async reset alert  
+LUT cell top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_aclk_ff1_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_aclk_ff1_reg/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_aclk_reg/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_aclk_reg_replica/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_aclk_reg_replica_1/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_aclk_reg_replica_10/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_aclk_reg_replica_11/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_aclk_reg_replica_12/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_aclk_reg_replica_13/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_aclk_reg_replica_14/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_aclk_reg_replica_15/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_aclk_reg_replica_16/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_aclk_reg_replica_17/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_aclk_reg_replica_18/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_aclk_reg_replica_19/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_aclk_reg_replica_2/CLR
+ (the first 15 of 76 listed). The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+LUTAR-1#2 Warning
+LUT drives async reset alert  
+LUT cell top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_pclk_ff1_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_pclk_ff1_reg/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_pclk_reg/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_pclk_reg_replica/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_pclk_reg_replica_1/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_pclk_reg_replica_10/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_pclk_reg_replica_11/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_pclk_reg_replica_12/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_pclk_reg_replica_13/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_pclk_reg_replica_14/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_pclk_reg_replica_15/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_pclk_reg_replica_16/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_pclk_reg_replica_17/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_pclk_reg_replica_18/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_pclk_reg_replica_19/CLR,
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/combrstn_t_pclk_reg_replica_2/CLR
+ (the first 15 of 26 listed). The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+LUTAR-1#3 Warning
+LUT drives async reset alert  
+LUT cell top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/gen_vio_status_monitor.u_vio_status_monitor/inst/probe_out_all_inst/reset_sync_inst/G_PROBE_OUT[0].probe_out_one_inst_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/gen_vio_status_monitor.u_vio_status_monitor/inst/probe_out_all_inst/reset_sync_inst/genblk1.xpm_cdc_async_rst_inst/arststages_ff_reg[0]/CLR
+top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/gen_vio_status_monitor.u_vio_status_monitor/inst/probe_out_all_inst/reset_sync_inst/genblk1.xpm_cdc_async_rst_inst/arststages_ff_reg[1]/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+LUTAR-1#4 Warning
+LUT drives async reset alert  
+LUT cell top_i/sim_trig_0/inst/sim_trig_inst/u_vio_tg_load/inst/probe_out_all_inst/reset_sync_inst/G_PROBE_OUT[0].probe_out_one_inst_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) top_i/sim_trig_0/inst/sim_trig_inst/u_vio_tg_load/inst/probe_out_all_inst/reset_sync_inst/genblk1.xpm_cdc_async_rst_inst/arststages_ff_reg[0]/CLR
+top_i/sim_trig_0/inst/sim_trig_inst/u_vio_tg_load/inst/probe_out_all_inst/reset_sync_inst/genblk1.xpm_cdc_async_rst_inst/arststages_ff_reg[1]/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+XDCB-5#1 Warning
+Runtime inefficient way to find pin objects  
+The option '-to : [get_pins -hierarchical -filter { NAME =~  */sim_trig_inst/u_synchronizer_1/SYNC[0].sync_reg_reg[0]/D }]' of constraint 'set_false_path' uses inefficient query to find pin objects (see constraint position '17' in the Timing Constraint window in Vivado IDE). To reduce runtime, it is recommended to get the pins through the cell objects. Please refer to Using Constraints Guide (Constraints Efficiency). An example of optimal query is: get_pins -filter {REF_PIN_NAME=~yy*} -of_objects [get_cells -hierarchical xx*].
+Current XDC: /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS__2/Different_QoS__2.gen/sources_1/bd/top/ip/top_sim_trig_0_0/hdl/par/top_sim_trig_0_0_ip.xdc (Line: 7)
+Related violations: <none>
+
+XDCB-5#2 Warning
+Runtime inefficient way to find pin objects  
+The option '-to : [get_pins -hierarchical -filter { NAME =~  */u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/cdc_*/D }]' of constraint 'set_false_path' uses inefficient query to find pin objects (see constraint position '6' in the Timing Constraint window in Vivado IDE). To reduce runtime, it is recommended to get the pins through the cell objects. Please refer to Using Constraints Guide (Constraints Efficiency). An example of optimal query is: get_pins -filter {REF_PIN_NAME=~yy*} -of_objects [get_cells -hierarchical xx*].
+Current XDC: /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS__2/Different_QoS__2.gen/sources_1/bd/top/ip/top_perf_axi_tg_0_0/hdl/par/top_perf_axi_tg_0_0_ip.xdc (Line: 13)
+Related violations: <none>
+
+XDCB-5#3 Warning
+Runtime inefficient way to find pin objects  
+The option '-to : [get_pins -hierarchical -filter { NAME =~  */u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/cdc_soft_resetn_sl_aclk_reg/CLR}]' of constraint 'set_false_path' uses inefficient query to find pin objects (see constraint position '7' in the Timing Constraint window in Vivado IDE). To reduce runtime, it is recommended to get the pins through the cell objects. Please refer to Using Constraints Guide (Constraints Efficiency). An example of optimal query is: get_pins -filter {REF_PIN_NAME=~yy*} -of_objects [get_cells -hierarchical xx*].
+Current XDC: /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS__2/Different_QoS__2.gen/sources_1/bd/top/ip/top_perf_axi_tg_0_0/hdl/par/top_perf_axi_tg_0_0_ip.xdc (Line: 14)
+Related violations: <none>
+
+XDCB-5#4 Warning
+Runtime inefficient way to find pin objects  
+The option '-to : [get_pins -hierarchical -filter { NAME =~  */u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/cdc_soft_resetn_sl_ff_reg/CLR}]' of constraint 'set_false_path' uses inefficient query to find pin objects (see constraint position '8' in the Timing Constraint window in Vivado IDE). To reduce runtime, it is recommended to get the pins through the cell objects. Please refer to Using Constraints Guide (Constraints Efficiency). An example of optimal query is: get_pins -filter {REF_PIN_NAME=~yy*} -of_objects [get_cells -hierarchical xx*].
+Current XDC: /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS__2/Different_QoS__2.gen/sources_1/bd/top/ip/top_perf_axi_tg_0_0/hdl/par/top_perf_axi_tg_0_0_ip.xdc (Line: 15)
+Related violations: <none>
+
+XDCB-5#5 Warning
+Runtime inefficient way to find pin objects  
+The option '-to : [get_pins -hierarchical -filter { NAME =~  */u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/extrst_n_aclk_reg/CLR }]' of constraint 'set_false_path' uses inefficient query to find pin objects (see constraint position '13' in the Timing Constraint window in Vivado IDE). To reduce runtime, it is recommended to get the pins through the cell objects. Please refer to Using Constraints Guide (Constraints Efficiency). An example of optimal query is: get_pins -filter {REF_PIN_NAME=~yy*} -of_objects [get_cells -hierarchical xx*].
+Current XDC: /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS__2/Different_QoS__2.gen/sources_1/bd/top/ip/top_perf_axi_tg_0_0/hdl/par/top_perf_axi_tg_0_0_ip.xdc (Line: 31)
+Related violations: <none>
+
+XDCB-5#6 Warning
+Runtime inefficient way to find pin objects  
+The option '-to : [get_pins -hierarchical -filter { NAME =~  */u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/extrst_n_pclk_reg/CLR }]' of constraint 'set_false_path' uses inefficient query to find pin objects (see constraint position '11' in the Timing Constraint window in Vivado IDE). To reduce runtime, it is recommended to get the pins through the cell objects. Please refer to Using Constraints Guide (Constraints Efficiency). An example of optimal query is: get_pins -filter {REF_PIN_NAME=~yy*} -of_objects [get_cells -hierarchical xx*].
+Current XDC: /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS__2/Different_QoS__2.gen/sources_1/bd/top/ip/top_perf_axi_tg_0_0/hdl/par/top_perf_axi_tg_0_0_ip.xdc (Line: 29)
+Related violations: <none>
+
+XDCB-5#7 Warning
+Runtime inefficient way to find pin objects  
+The option '-to : [get_pins -hierarchical -filter { NAME =~  */u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/rdata_reg[*]/D }]' of constraint 'set_false_path' uses inefficient query to find pin objects (see constraint position '5' in the Timing Constraint window in Vivado IDE). To reduce runtime, it is recommended to get the pins through the cell objects. Please refer to Using Constraints Guide (Constraints Efficiency). An example of optimal query is: get_pins -filter {REF_PIN_NAME=~yy*} -of_objects [get_cells -hierarchical xx*].
+Current XDC: /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS__2/Different_QoS__2.gen/sources_1/bd/top/ip/top_perf_axi_tg_0_0/hdl/par/top_perf_axi_tg_0_0_ip.xdc (Line: 12)
+Related violations: <none>
+
+XDCB-5#8 Warning
+Runtime inefficient way to find pin objects  
+The option '-to : [get_pins -hierarchical -filter { NAME =~  */u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/rst_n_ff1_reg/CLR }]' of constraint 'set_false_path' uses inefficient query to find pin objects (see constraint position '14' in the Timing Constraint window in Vivado IDE). To reduce runtime, it is recommended to get the pins through the cell objects. Please refer to Using Constraints Guide (Constraints Efficiency). An example of optimal query is: get_pins -filter {REF_PIN_NAME=~yy*} -of_objects [get_cells -hierarchical xx*].
+Current XDC: /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS__2/Different_QoS__2.gen/sources_1/bd/top/ip/top_perf_axi_tg_0_0/hdl/par/top_perf_axi_tg_0_0_ip.xdc (Line: 32)
+Related violations: <none>
+
+XDCB-5#9 Warning
+Runtime inefficient way to find pin objects  
+The option '-to : [get_pins -hierarchical -filter { NAME =~  */u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/rst_n_ff2_reg/CLR }]' of constraint 'set_false_path' uses inefficient query to find pin objects (see constraint position '12' in the Timing Constraint window in Vivado IDE). To reduce runtime, it is recommended to get the pins through the cell objects. Please refer to Using Constraints Guide (Constraints Efficiency). An example of optimal query is: get_pins -filter {REF_PIN_NAME=~yy*} -of_objects [get_cells -hierarchical xx*].
+Current XDC: /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS__2/Different_QoS__2.gen/sources_1/bd/top/ip/top_perf_axi_tg_0_0/hdl/par/top_perf_axi_tg_0_0_ip.xdc (Line: 30)
+Related violations: <none>
+
+XDCB-5#10 Warning
+Runtime inefficient way to find pin objects  
+The option '-to : [get_pins -hierarchical -filter { NAME =~  */u_top_axi_mst/u_tg_top/gen_aximm_reg_space.u_reg_space/tg_start_in_aclk_ff1_reg/D }]' of constraint 'set_false_path' uses inefficient query to find pin objects (see constraint position '10' in the Timing Constraint window in Vivado IDE). To reduce runtime, it is recommended to get the pins through the cell objects. Please refer to Using Constraints Guide (Constraints Efficiency). An example of optimal query is: get_pins -filter {REF_PIN_NAME=~yy*} -of_objects [get_cells -hierarchical xx*].
+Current XDC: /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS__2/Different_QoS__2.gen/sources_1/bd/top/ip/top_perf_axi_tg_0_0/hdl/par/top_perf_axi_tg_0_0_ip.xdc (Line: 28)
+Related violations: <none>
+
+XDCB-5#11 Warning
+Runtime inefficient way to find pin objects  
+The option '-to : [get_pins -hierarchical -filter { NAME =~  */u_top_axi_mst/u_tg_top/trig_in_out_sync_inst/u_synchronizer/SYNC[0].sync_reg_reg[0]/D }]' of constraint 'set_false_path' uses inefficient query to find pin objects (see constraint position '9' in the Timing Constraint window in Vivado IDE). To reduce runtime, it is recommended to get the pins through the cell objects. Please refer to Using Constraints Guide (Constraints Efficiency). An example of optimal query is: get_pins -filter {REF_PIN_NAME=~yy*} -of_objects [get_cells -hierarchical xx*].
+Current XDC: /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS__2/Different_QoS__2.gen/sources_1/bd/top/ip/top_perf_axi_tg_0_0/hdl/par/top_perf_axi_tg_0_0_ip.xdc (Line: 23)
+Related violations: <none>
+
+AVAL-344#1 Advisory
+Design_needs_USER_RAM_AVERAGE_ACTIVITY_set  
+The design property USER_RAM_AVERAGE_ACTIVITY on the top-level current_design object is unset (or set to -1).  The estimated RAM_AVERAGE_ACTIVITY used for the design is 2 and assumes a worst-case switching scenario for the URAM and BRAM.  RAM activity directly impacts clock uncertainty and the RAM_AVERAGE_ACTIVITY property may not be accurate for designs that are not final.  It is recommended that the USER_RAM_AVERAGE_ACTIVITY property be specified.  Please refer to the Versal ACAP Clocking Resources Architecture Manual and the Versal ACAP Hardware, IP, and Platform Development Methodology User Guide for more information on specifying the USER_RAM_AVERAGE_ACTIVITY.
+Related violations: <none>
+
+

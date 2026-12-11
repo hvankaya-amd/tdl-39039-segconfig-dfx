@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="RP1_RM1_inst_1_synth_1" LaunchPart="xc2ve3858-ssva2112-2MP-e-S" LaunchTime="1796791987" LaunchSegmentedConfiguration="true">
+  <File Type="VDS-TIMING-PB" Name="RP1_RM1_inst_1_timing_summary_synth.pb"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="RP1_RM1_inst_1_timing_summary_synth.rpt"/>
+  <File Type="RDS-DCP" Name="RP1_RM1_inst_1.dcp"/>
+  <File Type="RDS-UTIL-PB" Name="RP1_RM1_inst_1_utilization_synth.pb"/>
+  <File Type="RDS-UTIL" Name="RP1_RM1_inst_1_utilization_synth.rpt"/>
+  <File Type="RDS-PROPCONSTRS" Name="RP1_RM1_inst_1_drc_synth.rpt"/>
+  <File Type="RDS-RDS" Name="RP1_RM1_inst_1.vds"/>
+  <File Type="REPORTS-TCL" Name="RP1_RM1_inst_1_reports.tcl"/>
+  <File Type="PA-TCL" Name="RP1_RM1_inst_1.tcl"/>
+  <FileSet Name="sources" Type="BlockSrcs" RelSrcDir="$PGENDIR/sources_1/bd/top/bd/RP1_RM1_inst_1" RelGenDir="$PGENDIR/sources_1/bd/top/bd/RP1_RM1_inst_1">
+    <File Path="$PGENDIR/sources_1/bd/top/bd/RP1_RM1_inst_1/RP1_RM1_inst_1.bd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="RP1_RM1_inst_1"/>
+      <Option Name="TopRTLFile" Val="$PGENDIR/sources_1/bd/top/bd/RP1_RM1_inst_1/RP1_RM1_inst_1.bd"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="BlockSrcs" RelSrcDir="$PGENDIR/sources_1/bd/top/bd/RP1_RM1_inst_1" RelGenDir="$PGENDIR/sources_1/bd/top/bd/RP1_RM1_inst_1">
+    <File Path="$PGENDIR/sources_1/bd/top/bd/RP1_RM1_inst_1/RP1_RM1_inst_1.bd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="RP1_RM1_inst_1"/>
+      <Option Name="TopRTLFile" Val="$PGENDIR/sources_1/bd/top/bd/RP1_RM1_inst_1/RP1_RM1_inst_1.bd"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/top_wrapper.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2026"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>
