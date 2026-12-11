@@ -1,0 +1,64 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Wed Dec  9 00:16:25 2026
+| Host         : xcoapps66 running 64-bit Ubuntu 20.04.6 LTS
+| Command      : report_drc -file opt_report_drc_0.rpt -pb opt_report_drc_0.pb -rpx opt_report_drc_0.rpx
+| Design       : top_wrapper
+| Device       : xc2ve3858-ssva2112-2MP-e-S
+| Speed File   : -2MP
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 2
++-----------+------------------+----------------------------+--------+
+| Rule      | Severity         | Description                | Checks |
++-----------+------------------+----------------------------+--------+
+| RTSTAT-3  | Critical Warning | Unplaced terminals on nets | 1      |
+| RTSTAT-10 | Warning          | No routable loads          | 1      |
++-----------+------------------+----------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+RTSTAT-3#1 Critical Warning
+Unplaced terminals on nets  
+2531 net(s) have unplaced terminals. The problem bus(es) and/or net(s) are top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state[0]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state[1]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state[2]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state[3]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state_reg_n_0_[0],
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/FSM_onehot_state_reg_n_0_[3],
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/INCLUDE_DPHASE_TIMER.dpto_cnt[0]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/INCLUDE_DPHASE_TIMER.dpto_cnt[1]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/INCLUDE_DPHASE_TIMER.dpto_cnt[2]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/INCLUDE_DPHASE_TIMER.dpto_cnt[3]_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/INCLUDE_DPHASE_TIMER.dpto_cnt_reg[3:0],
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/I_DECODER/Bus_RNW_reg,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/I_DECODER/Bus_RNW_reg_i_1_n_0,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/I_DECODER/GEN_BKEND_CE_REGISTERS[0].ce_out_i_reg,
+top_i/RP1/axi_gpio_0/U0/AXI_LITE_IPIF_I/I_SLAVE_ATTACHMENT/I_DECODER/GEN_BKEND_CE_REGISTERS[1].ce_out_i_reg
+ (the first 15 of 1608 listed), GLOBAL_LOGIC0, GLOBAL_LOGIC1.
+Related violations: <none>
+
+RTSTAT-10#1 Warning
+No routable loads  
+10 net(s) have no routable loads. The problem bus(es) and/or net(s) are top_i/axis_ila_0/inst/axis_mem/inst/FF_MEM_PROBE0.shift_probe0_reg[1][3:0],
+top_i/axis_ila_0/inst/axis_mu0_0/inst/ALLX.u_allx_carry/match_out
+top_i/axis_vio_0/inst/probe_in_inst/data_int_sync1[4:0].
+Related violations: <none>
+
+

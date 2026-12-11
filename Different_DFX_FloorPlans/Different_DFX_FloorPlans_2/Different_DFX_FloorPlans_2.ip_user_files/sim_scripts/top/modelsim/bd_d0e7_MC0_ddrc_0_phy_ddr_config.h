@@ -1,0 +1,396 @@
+#ifndef _CAL_CONFIG_H_
+#define _CAL_CONFIG_H_
+
+#define LPDDR5
+#define SPEEDGRADE		LPDDR5X_8533
+#define DRAM_SIZE 		16U		// Size in Gb
+#define MEMORY_DENSITY		4096		// Size in MB
+#define ADDR_REGION0		0		//DDR_CH0_LEGACY
+#define ADDR_REGION1		32768		//DDR_CH0_MED  
+#define DRAM_WIDTH		16		// 8, 16
+#define LATENCY_MODE		16	
+#define DQ_WIDTH		32
+#define INLINE_ECC		DISABLE		// DISABLE, ENABLE
+#define ON_DIE_ECC		DISABLE		// DISABLE, ENABLE
+#define NUM_RANKS		1		// 1, 2
+#define NUM_CH			1		// 1, 2
+#define ROW_ADDR_WIDTH		16		// For x8, valid range is 14 to 18 and for x16 valid range is 13 to 17
+#define COL_ADDR_WIDTH 		6		// Always 6
+#define DM_EN			ENABLE		// DISABLE, ENABLE
+#define WL_SET			SET_A		// SET_A, SET_B
+#define WR_DBI			ENABLE		// DISABLE, ENABLE
+#define RD_DBI			ENABLE		// DISABLE, ENABLE
+#define REFRESH_TYPE		ALL_BANK	// ALL_BANK, PER_BANK
+#define FREQ_SWITCHING		DISABLE		// DISABLE, ENABLE
+#define MEM_FILL		DISABLE		// DISABLE, ENABLE
+#define BACKGROUND_SCRUB	DISABLE 	// DISABLE, ENABLE
+#define OTF_SCRUB		DISABLE 	// DISABLE, ENABLE
+#define PERIODIC_READ		ENABLE 		// DISABLE, ENABLE
+#define AUTO_PRECHARGE		ENABLE		// DISABLE, ENABLE
+#define USER_REFRESH		DISABLE		// DISABLE, ENABLE
+#define DQS_OSCI_EN		ENABLE		// DISABLE, ENABLE
+#define RX_H1P			0x70 
+#define RX_H1M			0x70
+#define AGC_RS_SEL		0x7
+#define CTLE_RS_SEL		0x3
+#define CTLE_CS_SEL		0x5
+#define DQ_VREF_DEFAULT		0x15 
+#define DFE_TAP1_DEFAULT 	0x33
+#define DQ_ODT_DEFAULT		0x6 
+#define CA_ODT_DEFAULT		0x3
+#define WCK_ODT_DEFAULT		0x6
+#define CS_ODT_DEFAULT		0x0
+#define TRAS_TAP_WRA_EN		0		// 0, 1
+#define ACTIVITY_BASED_SR	DISABLE		// DISABLE, ENABLE 
+#define ACTIVITY_BASED_PWRDOWN	DISABLE		// DISABLE, ENABLE 
+#define USED_BANKS		"None"		//Will show correct value with IXC generated file
+#define SI_REVISION		NA
+#define DC_REG_UPDATE		1		// 0, 1
+#define CRYPTO			NONE
+#define DEVICE			T50	// Wherever T50 is mentioned in code, those changes are meant for DDRMC5E and DDRMC5X
+#define CS_PER_RANK		2
+////////////////////////////////// F0 parameters /////////////////////////////////////
+
+
+//Unit of below Timing parameters is ps
+
+#define F0_TCK			938
+#define F0_TDQS			235
+#define F0_TFAW			15000
+#define F0_TRTP			7500
+#define F0_LP5_TRFCAB		280000
+#define F0_LP5_TRFCPB		140000
+#define F0_LP5_TPBR2PBR		90000
+#define F0_LP5_TRFMAB		280000
+#define F0_LP5_TRFMPB		190000
+#define F0_TREFI		3906000
+#define F0_LP5_TREFW		32000000000
+#define F0_TWR			34000
+#define F0_TWTR_S		6250
+#define F0_TWTR_L		12000
+#define F0_LP5_TWTR		0
+#define F0_TRCD			18000
+#define F0_TRCD_DERATE 		19875
+#define F0_TRCD_WR		14352
+#define F0_TRCD_WR_DERATE 	14352
+#define F0_LP5_TRPAB		21000
+#define F0_LP5_TRPPB		18000
+#define F0_LP5_TRRD		3750
+#define F0_LP5_TRPAB_DERATE	22875
+#define F0_LP5_TRPPB_DERATE	19875
+#define F0_LP5_TRRD_DERATE	5625
+#define F0_LP5_TWCK2DQI_HF_MIN	300
+#define F0_LP5_TWCK2DQI_HF_MAX	700
+#define F0_LP5_TWCK2DQI_LF_MIN	300
+#define F0_LP5_TWCK2DQI_LF_MAX	900
+#define F0_LP5_TWCK2DQO_HF_MIN	650
+#define F0_LP5_TWCK2DQO_HF_MAX	1600
+#define F0_LP5_TWCK2DQO_LF_MIN	650
+#define F0_LP5_TWCK2DQO_LF_MAX	1900
+#define F0_LP5_TWCK2DQI_HF_MAX_DERATE	715
+#define F0_LP5_TWCK2DQI_LF_MAX_DERATE	920
+#define F0_LP5_TWCK2DQO_HF_MAX_DERATE	1635
+#define F0_LP5_TWCK2DQO_LF_MAX_DERATE	1940
+#define F0_LP5_TMRD		14000
+#define F0_LP5_TMRW		10000
+#define F0_LP5_TPBR2ACT		7500
+#define F0_TRAS			42000
+#define F0_TRAS_DERATE		43875
+#define F0_LP5_TZQCAL4		1500000
+#define F0_LP5_TZQCAL8		3000000
+#define F0_LP5_TZQCAL16		6000000
+#define F0_LP5_TZQRESET		50000
+#define F0_LP5_TZQSTOP		30000
+#define F0_TZQLAT		30000
+#define F0_LP5_TSR		15000
+#define F0_LP5_TPDN		10938
+#define F0_LP5_TPDECSODTOFF	10938
+#define F0_LP5_TPDN_DSM		4000000000
+#define F0_LP5_TXSR_DSM		200000000
+#define F0_LP5_TXDSM_XP		190000000
+#define F0_LP5_TPDXCSODTON	20000
+#define F0_LP5_TCSPD		10938
+#define F0_LP5_TCSLCK		5000
+#define F0_LP5_TCACSH		1750
+#define F0_LP5_TCSH		3000
+#define F0_LP5_TCSCAL		1750
+#define F0_LP5_TMRWPD		14000
+#define F0_LP5_TOSCPD		40000
+#define F0_LP5_TODTON_MIN	1500
+#define F0_LP5_TODTON_MAX	3500
+#define F0_LP5_TODTOFF_MIN	1500
+#define F0_LP5_TODTOFF_MAX	3500
+#define F0_LP5_TCKPGM_MIN	1250
+#define F0_LP5_TCKPGM_MAX	200000
+#define F0_LP5_TPGM		2000000000000
+#define F0_TPGMPST		500000000
+#define F0_TPGM_EXIT		15000
+#define F0_LP5_TCBTWCKPRE_STATIC	20000
+#define F0_LP5_TDQ7HCK		5000
+#define F0_LP5_TDQ7FSP		20000
+#define F0_LP5_TDQ72DQ		250000
+#define F0_LP5_TCKPSTCS		7500
+#define F0_LP5_TVREFCA_LONG	250000
+#define F0_LP5_TVREFCA_SHORT	200000
+#define F0_LP5_TDSTRAIN		5000
+#define F0_LP5_TDHTRAIN		5000
+#define F0_LP5_TCAENT		250000
+#define F0_LP5_TADR		20000
+#define F0_LP5_TDQ7LCK		5000
+#define F0_LP5_TCA2DMIL		30000
+#define F0_LP5_TMRZ		1500
+#define F0_LP5_TDQ7LWCK		5000
+#define F0_LP5_TCBTWCKODTFIX	20000
+#define F0_LP5_TCBTODTOFF	20000
+#define F0_LP5_TCBTNTODTOFF	20000
+#define F0_LP5_TXCBT		250000
+#define F0_LP5_TRBTP		5624
+#define F0_LP5_TWLMRD		14000
+#define F0_LP5_TWLO_MIN		0
+#define F0_LP5_TWLO_MAX		20000
+#define F0_LP5_TWLWCKOFF	14000
+#define F0_LP5_TWLDQOFF		14000
+#define F0_LP5_TRDQSTFE		35000
+#define F0_LP5_TRDQSTFX		35000
+#define F0_TXP			7000
+#define F0_TCSL			4000
+#define F0_LP5_TMRRI		19876
+#define F0_LP5_TMRRI_DERATE	21751
+#define F0_LP5_TXSR		287500
+#define F0_LP5_TCKPRECS		8876
+#define TINIT0			20000000000
+#define TINIT1			200000000
+#define TINIT2			10000
+#define TINIT3			2000000000
+#define LP5_TINIT5		2000000
+#define F0_PERIODIC_ITVL_US	20
+#define F0_SCRUB_ITVL_US	20
+#define F0_TZQ_START_ITVL_US	1000
+#define F0_TOSCI_CMD_ITVL_US	10000
+#define F0_TOSCO_DQI		40000
+#define F0_TOSCO_DQO		40000
+//Below Timing parameters have wnck in max formula
+
+#define F0_LP5_TWCK2DQ7H	5000
+#define F0_LP5_TDQ7HWCK		5000
+#define F0_LP5_TDSTRAIN		5000
+#define F0_LP5_TDHTRAIN		5000
+#define F0_LP5_TCBTRTW		20000
+#define F0_LP5_TDQ7LWCK		5000
+#define F0_LP5_TWCK_INT		25000
+#define F0_LP5_TWCK2CK_MAX	118
+
+//Unit of below Timing parameters is nck
+
+#define F0_RL			25
+#define F0_RL_SET0		23		
+#define F0_RL_SET1		25
+#define F0_RL_SET2		26
+#define F0_WL			12
+#define F0_ODTLON		11
+#define F0_nRBTP		6
+#define F0_nWR			37
+#define F0_TWCKENL_WR		5
+#define F0_TWCKPRE_STATIC	6	
+#define F0_TWCKPRE_TOGGLE_WR	2	
+#define F0_TWCKPRE_TOGGLE_RD	10
+	
+#define F0_TWCKENL_FS		2		
+#define F0_TCCD_L		4
+#define F0_TCCD_S		2
+#define F0_LP5_TCCD		0
+#define F0_TMRR			4
+#define F0_TPPD			2
+#define F0_LP5_TESPD		2
+#define F0_LP5_TCMDPD		3
+#define F0_LP5_TCKCSH		2
+#define F0_LP5_TZQPD		3
+#define F0_LP5_TWLWCKON		2
+#define LP5_TINIT4		5
+#define F0_LP5_TCCDMW		16
+
+//Unit of below Timing parameters is wnck
+
+#define F0_LP5_TWCKTGGL		8
+
+//Below parameters have encoded values
+
+#define F0_RDQS_PST_MODE	0	// 0 for Toggle mode, 1 for  Static Mode
+#define F0_WCK_PST		0	// 0 for 2.5twck, 1 for 4.5 twck, 2 for 6.5 twck
+#define F0_RDQS_PRE		2
+#define F0_RDQS_PST		0	// 0 for 0.5wtck, 1 for 2.5twck amd 2 for 4.5twck
+#define F0_TWCK2DQI_ITVL_TIMER	63	// For MR37
+#define F0_TWCK2DQO_ITVL_TIMER 	63	// For MR40
+
+////////////////////////////////// F1 parameters /////////////////////////////////////
+ 
+
+//Unit of below Timing parameters is ps
+
+
+#define F1_TCK			938
+#define F1_TDQS			235
+#define F1_TFAW			15000
+#define F1_TRTP			7500
+#define F1_LP5_TRFCAB		280000
+#define F1_LP5_TRFCPB		140000
+#define F1_LP5_TPBR2PBR		90000
+#define F1_LP5_TRFMAB		280000
+#define F1_LP5_TRFMPB		190000
+#define F1_TREFI		3906000
+#define F1_LP5_TREFW		32000000000
+#define F1_TWR			34000
+#define F1_TWTR_S		6250
+#define F1_TWTR_L		12000
+#define F1_LP5_TWTR		0
+#define F1_TRCD			18000
+#define F1_TRCD_DERATE 		19875
+#define F1_TRCD_WR		14352
+#define F1_TRCD_WR_DERATE	14352
+#define F1_LP5_TRPAB		21000
+#define F1_LP5_TRPAB_DERATE	22875
+#define F1_LP5_TRPPB		18000
+#define F1_LP5_TRPPB_DERATE	19875
+#define F1_LP5_TRRD		3750
+#define F1_LP5_TRRD_DERATE	5625
+#define F1_LP5_TWCK2DQI_HF_MIN	300
+#define F1_LP5_TWCK2DQI_HF_MAX	700
+#define F1_LP5_TWCK2DQI_LF_MIN	300
+#define F1_LP5_TWCK2DQI_LF_MAX	900
+#define F1_LP5_TWCK2DQO_HF_MIN	650
+#define F1_LP5_TWCK2DQO_HF_MAX	1600
+#define F1_LP5_TWCK2DQO_LF_MIN	650
+#define F1_LP5_TWCK2DQO_LF_MAX	1900
+#define F1_LP5_TWCK2DQI_HF_MAX_DERATE	715
+#define F1_LP5_TWCK2DQI_LF_MAX_DERATE	920
+#define F1_LP5_TWCK2DQO_HF_MAX_DERATE	1635
+#define F1_LP5_TWCK2DQO_LF_MAX_DERATE	1940
+#define F1_LP5_TMRD		14000
+#define F1_LP5_TMRW		10000
+#define F1_LP5_TPBR2ACT		7500
+#define F1_TRAS			42000
+#define F1_TRAS_DERATE		43875
+#define F1_LP5_TZQCAL4		1500000
+#define F1_LP5_TZQCAL8		3000000
+#define F1_LP5_TZQCAL16		6000000
+#define F1_LP5_TZQRESET		50000
+#define F1_LP5_TZQSTOP		30000
+#define F1_TZQLAT		30000
+#define F1_LP5_TSR		15000
+#define F1_LP5_TPDN		10938
+#define F1_LP5_TPDECSODTOFF	10938
+#define F1_LP5_TPDN_DSM		4000000000
+#define F1_LP5_TXSR_DSM		200000000
+#define F1_LP5_TXDSM_XP		190000000
+#define F1_LP5_TPDXCSODTON	20000
+#define F1_LP5_TCSPD		10938
+#define F1_LP5_TCSLCK		5000
+#define F1_LP5_TCACSH		1750
+#define F1_LP5_TCSH		3000
+#define F1_LP5_TCSCAL		1750
+#define F1_LP5_TMRWPD		14000
+#define F1_LP5_TOSCPD		40000
+#define F1_LP5_TODTON_MIN	1500
+#define F1_LP5_TODTON_MAX	3500
+#define F1_LP5_TODTOFF_MIN	1500
+#define F1_LP5_TODTOFF_MAX	3500
+#define F1_LP5_TCKPGM_MIN	1250
+#define F1_LP5_TCKPGM_MAX	200000
+#define F1_LP5_TPGM		2000000000000
+#define F1_TPGMPST		500000000
+#define F1_TPGM_EXIT		15000
+#define F1_LP5_TCBTWCKPRE_STATIC	20000
+#define F1_LP5_TDQ7HCK		5000
+#define F1_LP5_TDQ7FSP		20000
+#define F1_LP5_TDQ72DQ		250000
+#define F1_LP5_TCKPSTCS		7500
+#define F1_LP5_TVREFCA_LONG	250000
+#define F1_LP5_TVREFCA_SHORT	200000
+#define F1_LP5_TDSTRAIN		5000
+#define F1_LP5_TDHTRAIN		5000
+#define F1_LP5_TCAENT		250000
+#define F1_LP5_TADR		20000
+#define F1_LP5_TDQ7LCK		5000
+#define F1_LP5_TCA2DMIL		30000
+#define F1_LP5_TMRZ		1500
+#define F1_LP5_TDQ7LWCK		5000
+#define F1_LP5_TCBTWCKODTFIX	20000
+#define F1_LP5_TCBTODTOFF	20000
+#define F1_LP5_TCBTNTODTOFF	20000
+#define F1_LP5_TXCBT		250000
+#define F1_LP5_TRBTP		5624
+#define F1_LP5_TWLMRD		14000
+#define F1_LP5_TWLO_MIN		0
+#define F1_LP5_TWLO_MAX		20000
+#define F1_LP5_TWLWCKOFF	14000
+#define F1_LP5_TWLDQOFF		14000
+#define F1_LP5_TRDQSTFE		35000
+#define F1_LP5_TRDQSTFX		35000
+#define F1_TXP			7000
+#define F1_TCSL			4000
+#define F1_LP5_TMRRI		19876
+#define F1_LP5_TMRRI_DERATE	21751
+#define F1_LP5_TXSR		287500
+#define F1_LP5_TCKPRECS		8876
+#define F1_PERIODIC_ITVL_US	20
+#define F1_SCRUB_ITVL_US	20
+#define F1_TZQ_START_ITVL_US	1000
+#define F1_TOSCI_CMD_ITVL_US	10000
+#define F1_TOSCO_DQI		40000
+#define F1_TOSCO_DQO		40000
+
+//Below Timing parameters have wnck in max formula
+
+#define F1_LP5_TWCK2DQ7H	5000
+#define F1_LP5_TDQ7HWCK		5000
+#define F1_LP5_TDSTRAIN		5000
+#define F1_LP5_TDHTRAIN		5000
+#define F1_LP5_TCBTRTW		20000
+#define F1_LP5_TDQ7LWCK		5000
+#define F1_LP5_TWCK_INT		25000
+#define F1_LP5_TWCK2CK_MAX	118
+
+//Unit of below Timing parameters is nck
+
+#define F1_RL			25
+#define F1_RL_SET0		23		
+#define F1_RL_SET1		25
+#define F1_RL_SET2		26
+#define F1_WL			12
+#define F1_ODTLON		11
+#define F1_nRBTP		6
+#define F1_nWR			37
+#define F1_TWCKENL_WR		5
+#define F1_TWCKPRE_STATIC	6	
+#define F1_TWCKPRE_TOGGLE_WR	2
+#define F1_TWCKPRE_TOGGLE_RD	10
+	
+#define F1_TWCKENL_FS		2		
+	
+#define F1_TCCD_L		4
+#define F1_TCCD_S		2
+#define F1_LP5_TCCD		0
+#define F1_TMRR			4
+#define F1_TPPD			2
+#define F1_LP5_TESPD		2
+#define F1_LP5_TCMDPD		3
+#define F1_LP5_TCKCSH		2
+#define F1_LP5_TZQPD		3
+#define F1_LP5_TWLWCKON		2
+#define F1_LP5_TCCDMW		16
+
+//Unit of below Timing parameters is wnck
+
+#define F1_LP5_TWCKTGGL		8
+
+//Below parameters have encoded values
+
+#define F1_RDQS_PST_MODE	0	// 0 for Toggle mode, 1 for  Static Mode
+#define F1_WCK_PST		0	// 0 for 2.5twck, 1 for 4.5 twck, 2 for 6.5 twck
+#define F1_RDQS_PRE		2
+#define F1_RDQS_PST		0	// 0 for 0.5wtck, 1 for 2.5twck amd 2 for 4.5twck
+#define F1_TWCK2DQI_ITVL_TIMER	63	// For MR37
+#define F1_TWCK2DQO_ITVL_TIMER 	63	// For MR40
+	
+
+#endif // _CAL_CONFIG_H_

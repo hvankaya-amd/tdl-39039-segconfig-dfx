@@ -1,0 +1,48 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.633113",
+   "Default View_TopLeft":"-294,3",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:24.0 TLS
+#  -string -flagsOSRD
+preplace port lpddr5_Controller_c0 -pg 1 -lvl 4 -x 1100 -y 300 -defaultsOSRD
+preplace port lpddr5_clk0_1 -pg 1 -lvl 0 -x 0 -y 580 -defaultsOSRD
+preplace inst ps_wizard_0 -pg 1 -lvl 1 -x 190 -y 270 -defaultsOSRD
+preplace inst axi_noc_0 -pg 1 -lvl 2 -x 650 -y 280 -defaultsOSRD
+preplace inst util_ds_buf_0 -pg 1 -lvl 1 -x 190 -y 580 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 2 -x 650 -y 660 -defaultsOSRD
+preplace inst ilconstant_0 -pg 1 -lvl 1 -x 190 -y 700 -defaultsOSRD
+preplace inst RP1 -pg 1 -lvl 3 -x 950 -y 560 -defaultsOSRD
+preplace netloc ilconstant_0_dout 1 1 1 NJ 700
+preplace netloc proc_sys_reset_0_peripheral_aresetn 1 2 1 820 580n
+preplace netloc ps_wizard_0_fpd_axi_noc0_clk 1 1 1 370 280n
+preplace netloc ps_wizard_0_fpd_axi_noc1_clk 1 1 1 380 300n
+preplace netloc ps_wizard_0_fpd_axi_noc2_clk 1 1 1 390 320n
+preplace netloc ps_wizard_0_fpd_axi_noc3_clk 1 1 1 400 340n
+preplace netloc ps_wizard_0_fpd_axi_noc4_clk 1 1 1 410 360n
+preplace netloc ps_wizard_0_fpd_axi_noc5_clk 1 1 1 420 380n
+preplace netloc ps_wizard_0_fpd_axi_noc6_clk 1 1 1 430 400n
+preplace netloc ps_wizard_0_fpd_axi_noc7_clk 1 1 1 440 420n
+preplace netloc ps_wizard_0_lpd_axi_noc0_clk 1 1 1 450 440n
+preplace netloc ps_wizard_0_pl0_ref_clk 1 1 2 470 560 N
+preplace netloc ps_wizard_0_pl0_resetn 1 1 1 360 280n
+preplace netloc ps_wizard_0_pmc_axi_noc0_clk 1 1 1 460 460n
+preplace netloc util_ds_buf_0_IBUF_OUT 1 1 1 480J 500n
+preplace netloc axi_noc_0_C0_CH0_LPDDR5 1 2 2 NJ 300 NJ
+preplace netloc axi_noc_0_M00_INI 1 2 1 820 280n
+preplace netloc lpddr5_clk0_1_1 1 0 1 NJ 580
+preplace netloc ps_wizard_0_FPD_AXI_NOC0 1 1 1 N 60
+preplace netloc ps_wizard_0_FPD_AXI_NOC1 1 1 1 N 80
+preplace netloc ps_wizard_0_FPD_AXI_NOC2 1 1 1 N 100
+preplace netloc ps_wizard_0_FPD_AXI_NOC3 1 1 1 N 120
+preplace netloc ps_wizard_0_FPD_AXI_NOC4 1 1 1 N 140
+preplace netloc ps_wizard_0_FPD_AXI_NOC5 1 1 1 N 160
+preplace netloc ps_wizard_0_FPD_AXI_NOC6 1 1 1 N 180
+preplace netloc ps_wizard_0_FPD_AXI_NOC7 1 1 1 N 200
+preplace netloc ps_wizard_0_LPD_AXI_NOC0 1 1 1 N 220
+preplace netloc ps_wizard_0_PMC_AXI_NOC0 1 1 1 N 240
+levelinfo -pg 1 0 190 650 950 1100
+pagesize -pg 1 -db -bbox -sgen -150 0 1300 760
+"
+}
+0

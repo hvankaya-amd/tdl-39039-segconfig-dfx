@@ -1,0 +1,298 @@
+<?xml version="1.0"?>
+<POWERDATA data="NOC Compiler" dataVersion="2019.1.0">
+<NOC_ROUTES>
+<CLK clk_freq ="1000" used_clk_buffers ="6" total_clk_buffers ="48" dfx_usage ="DFX"></CLK>
+<PATH type ="Read" name ="DDRMC5/MC0_ddrc/Port0/S00_AXI_nmu" master_name="axi_noc_0/inst/S00_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="100" read_transaction_size="64">
+<CHANNEL source_port="DDRMC5E_X0Y0/Port0_resp" sink_port="NOC2_XBR4X2_X0Y0/portSideA0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideB0_out" sink_port="NOC2_NPS5555_X3Y1/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X3Y1/port1_out" sink_port="NOC2_NMU128_X9Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="DDRMC5/MC0_ddrc/Port0/S00_AXI_nmu" master_name="axi_noc_0/inst/S00_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="125" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X9Y0/req_out" sink_port="NOC2_NPS5555_X3Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X3Y1/port3_out" sink_port="NOC2_XBR4X2_X0Y0/portSideB0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideA0_out" sink_port="DDRMC5E_X0Y0/Port0_req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="M00_AXI_nsu/S00_AXI_nmu" master_name="axi_noc_0/inst/S00_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="500" read_transaction_size="64">
+<CHANNEL source_port="NOC2_NSU512_X0Y0/resp" sink_port="NOC2_NPS5555_X13Y2/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port1_out" sink_port="NOC2_NPS5555_X13Y3/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y3/port2_out" sink_port="NOC2_NPS5555_X15Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X15Y0/port0_out" sink_port="NOC2_NPS5555_X11Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X11Y1/port0_out" sink_port="NOC2_NPS5555_X6Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X6Y1/port2_out" sink_port="NOC2_NPS5555_X3Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X3Y1/port1_out" sink_port="NOC2_NMU128_X9Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="M00_AXI_nsu/S00_AXI_nmu" master_name="axi_noc_0/inst/S00_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="625" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X9Y0/req_out" sink_port="NOC2_NPS5555_X3Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X3Y1/port2_out" sink_port="NOC2_NPS5555_X6Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X6Y1/port0_out" sink_port="NOC2_NPS5555_X11Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X11Y1/port2_out" sink_port="NOC2_NPS5555_X15Y0/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X15Y0/port1_out" sink_port="NOC2_NPS5555_X13Y3/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y3/port1_out" sink_port="NOC2_NPS5555_X13Y2/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port3_out" sink_port="NOC2_NSU512_X0Y0/req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="DDRMC5/MC0_ddrc/Port0/S01_AXI_nmu" master_name="axi_noc_0/inst/S01_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="100" read_transaction_size="64">
+<CHANNEL source_port="DDRMC5E_X0Y0/Port0_resp" sink_port="NOC2_XBR4X2_X0Y0/portSideA0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideB2_out" sink_port="NOC2_NPS5555_X2Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X2Y1/port3_out" sink_port="NOC2_NMU128_X10Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="DDRMC5/MC0_ddrc/Port0/S01_AXI_nmu" master_name="axi_noc_0/inst/S01_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="125" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X10Y0/req_out" sink_port="NOC2_NPS5555_X2Y1/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X2Y1/port1_out" sink_port="NOC2_XBR4X2_X0Y0/portSideB2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideA0_out" sink_port="DDRMC5E_X0Y0/Port0_req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="M00_AXI_nsu/S01_AXI_nmu" master_name="axi_noc_0/inst/S01_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="500" read_transaction_size="64">
+<CHANNEL source_port="NOC2_NSU512_X0Y0/resp" sink_port="NOC2_NPS5555_X13Y2/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port0_out" sink_port="NOC2_NPS5555_X16Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X16Y0/port3_out" sink_port="NOC2_NPS5555_X14Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X14Y0/port0_out" sink_port="NOC2_NPS5555_X10Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X10Y1/port0_out" sink_port="NOC2_NPS5555_X7Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X7Y1/port2_out" sink_port="NOC2_NPS5555_X2Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X2Y1/port3_out" sink_port="NOC2_NMU128_X10Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="M00_AXI_nsu/S01_AXI_nmu" master_name="axi_noc_0/inst/S01_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="625" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X10Y0/req_out" sink_port="NOC2_NPS5555_X2Y1/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X2Y1/port2_out" sink_port="NOC2_NPS5555_X7Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X7Y1/port0_out" sink_port="NOC2_NPS5555_X10Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X10Y1/port2_out" sink_port="NOC2_NPS5555_X14Y0/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X14Y0/port1_out" sink_port="NOC2_NPS5555_X16Y0/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X16Y0/port1_out" sink_port="NOC2_NPS5555_X13Y2/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port3_out" sink_port="NOC2_NSU512_X0Y0/req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="DDRMC5/MC0_ddrc/Port0/S02_AXI_nmu" master_name="axi_noc_0/inst/S02_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="100" read_transaction_size="64">
+<CHANNEL source_port="DDRMC5E_X0Y0/Port0_resp" sink_port="NOC2_XBR4X2_X0Y0/portSideA0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideB3_out" sink_port="NOC2_NPS5555_X1Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X1Y1/port3_out" sink_port="NOC2_NMU128_X11Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="DDRMC5/MC0_ddrc/Port0/S02_AXI_nmu" master_name="axi_noc_0/inst/S02_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="125" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X11Y0/req_out" sink_port="NOC2_NPS5555_X1Y1/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X1Y1/port1_out" sink_port="NOC2_XBR4X2_X0Y0/portSideB3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideA0_out" sink_port="DDRMC5E_X0Y0/Port0_req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="M00_AXI_nsu/S02_AXI_nmu" master_name="axi_noc_0/inst/S02_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="500" read_transaction_size="64">
+<CHANNEL source_port="NOC2_NSU512_X0Y0/resp" sink_port="NOC2_NPS5555_X13Y2/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port0_out" sink_port="NOC2_NPS5555_X16Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X16Y0/port3_out" sink_port="NOC2_NPS5555_X14Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X14Y0/port3_out" sink_port="NOC2_NPS5555_X13Y0/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y0/port0_out" sink_port="NOC2_NPS5555_X9Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X9Y1/port0_out" sink_port="NOC2_NPS5555_X8Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X8Y1/port2_out" sink_port="NOC2_NPS5555_X1Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X1Y1/port3_out" sink_port="NOC2_NMU128_X11Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="M00_AXI_nsu/S02_AXI_nmu" master_name="axi_noc_0/inst/S02_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="625" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X11Y0/req_out" sink_port="NOC2_NPS5555_X1Y1/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X1Y1/port2_out" sink_port="NOC2_NPS5555_X8Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X8Y1/port0_out" sink_port="NOC2_NPS5555_X9Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X9Y1/port2_out" sink_port="NOC2_NPS5555_X13Y0/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y0/port3_out" sink_port="NOC2_NPS5555_X14Y0/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X14Y0/port1_out" sink_port="NOC2_NPS5555_X16Y0/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X16Y0/port1_out" sink_port="NOC2_NPS5555_X13Y2/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port3_out" sink_port="NOC2_NSU512_X0Y0/req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="DDRMC5/MC0_ddrc/Port0/S03_AXI_nmu" master_name="axi_noc_0/inst/S03_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="100" read_transaction_size="64">
+<CHANNEL source_port="DDRMC5E_X0Y0/Port0_resp" sink_port="NOC2_XBR4X2_X0Y0/portSideA0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideB1_out" sink_port="NOC2_NPS5555_X4Y1/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X4Y1/port1_out" sink_port="NOC2_NMU128_X12Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="DDRMC5/MC0_ddrc/Port0/S03_AXI_nmu" master_name="axi_noc_0/inst/S03_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="125" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X12Y0/req_out" sink_port="NOC2_NPS5555_X4Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X4Y1/port3_out" sink_port="NOC2_XBR4X2_X0Y0/portSideB1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideA0_out" sink_port="DDRMC5E_X0Y0/Port0_req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="M00_AXI_nsu/S03_AXI_nmu" master_name="axi_noc_0/inst/S03_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="500" read_transaction_size="64">
+<CHANNEL source_port="NOC2_NSU512_X0Y0/resp" sink_port="NOC2_NPS5555_X13Y2/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port0_out" sink_port="NOC2_NPS5555_X16Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X16Y0/port0_out" sink_port="NOC2_NPS5555_X12Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X12Y1/port0_out" sink_port="NOC2_NPS5555_X5Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X5Y1/port2_out" sink_port="NOC2_NPS5555_X4Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X4Y1/port1_out" sink_port="NOC2_NMU128_X12Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="M00_AXI_nsu/S03_AXI_nmu" master_name="axi_noc_0/inst/S03_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="625" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X12Y0/req_out" sink_port="NOC2_NPS5555_X4Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X4Y1/port2_out" sink_port="NOC2_NPS5555_X5Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X5Y1/port0_out" sink_port="NOC2_NPS5555_X12Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X12Y1/port2_out" sink_port="NOC2_NPS5555_X16Y0/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X16Y0/port1_out" sink_port="NOC2_NPS5555_X13Y2/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port3_out" sink_port="NOC2_NSU512_X0Y0/req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="DDRMC5/MC0_ddrc/Port0/S04_AXI_nmu" master_name="axi_noc_0/inst/S04_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="100" read_transaction_size="64">
+<CHANNEL source_port="DDRMC5E_X0Y0/Port0_resp" sink_port="NOC2_XBR4X2_X0Y0/portSideA0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideB1_out" sink_port="NOC2_NPS5555_X4Y1/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X4Y1/port2_out" sink_port="NOC2_NPS5555_X5Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X5Y1/port1_out" sink_port="NOC2_NMU128_X17Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="DDRMC5/MC0_ddrc/Port0/S04_AXI_nmu" master_name="axi_noc_0/inst/S04_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="125" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X17Y0/req_out" sink_port="NOC2_NPS5555_X5Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X5Y1/port2_out" sink_port="NOC2_NPS5555_X4Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X4Y1/port3_out" sink_port="NOC2_XBR4X2_X0Y0/portSideB1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideA0_out" sink_port="DDRMC5E_X0Y0/Port0_req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="M00_AXI_nsu/S04_AXI_nmu" master_name="axi_noc_0/inst/S04_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="500" read_transaction_size="64">
+<CHANNEL source_port="NOC2_NSU512_X0Y0/resp" sink_port="NOC2_NPS5555_X13Y2/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port0_out" sink_port="NOC2_NPS5555_X16Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X16Y0/port0_out" sink_port="NOC2_NPS5555_X12Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X12Y1/port0_out" sink_port="NOC2_NPS5555_X5Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X5Y1/port1_out" sink_port="NOC2_NMU128_X17Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="M00_AXI_nsu/S04_AXI_nmu" master_name="axi_noc_0/inst/S04_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="625" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X17Y0/req_out" sink_port="NOC2_NPS5555_X5Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X5Y1/port0_out" sink_port="NOC2_NPS5555_X12Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X12Y1/port2_out" sink_port="NOC2_NPS5555_X16Y0/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X16Y0/port1_out" sink_port="NOC2_NPS5555_X13Y2/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port3_out" sink_port="NOC2_NSU512_X0Y0/req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="DDRMC5/MC0_ddrc/Port0/S05_AXI_nmu" master_name="axi_noc_0/inst/S05_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="100" read_transaction_size="64">
+<CHANNEL source_port="DDRMC5E_X0Y0/Port0_resp" sink_port="NOC2_XBR4X2_X0Y0/portSideA0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideB3_out" sink_port="NOC2_NPS5555_X1Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X1Y1/port2_out" sink_port="NOC2_NPS5555_X8Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X8Y1/port3_out" sink_port="NOC2_NMU128_X18Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="DDRMC5/MC0_ddrc/Port0/S05_AXI_nmu" master_name="axi_noc_0/inst/S05_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="125" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X18Y0/req_out" sink_port="NOC2_NPS5555_X8Y1/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X8Y1/port2_out" sink_port="NOC2_NPS5555_X1Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X1Y1/port1_out" sink_port="NOC2_XBR4X2_X0Y0/portSideB3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideA0_out" sink_port="DDRMC5E_X0Y0/Port0_req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="M00_AXI_nsu/S05_AXI_nmu" master_name="axi_noc_0/inst/S05_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="500" read_transaction_size="64">
+<CHANNEL source_port="NOC2_NSU512_X0Y0/resp" sink_port="NOC2_NPS5555_X13Y2/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port1_out" sink_port="NOC2_NPS5555_X13Y3/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y3/port2_out" sink_port="NOC2_NPS5555_X15Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X15Y0/port3_out" sink_port="NOC2_NPS5555_X13Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y0/port0_out" sink_port="NOC2_NPS5555_X9Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X9Y1/port0_out" sink_port="NOC2_NPS5555_X8Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X8Y1/port3_out" sink_port="NOC2_NMU128_X18Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="M00_AXI_nsu/S05_AXI_nmu" master_name="axi_noc_0/inst/S05_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="625" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X18Y0/req_out" sink_port="NOC2_NPS5555_X8Y1/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X8Y1/port0_out" sink_port="NOC2_NPS5555_X9Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X9Y1/port2_out" sink_port="NOC2_NPS5555_X13Y0/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y0/port3_out" sink_port="NOC2_NPS5555_X14Y0/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X14Y0/port1_out" sink_port="NOC2_NPS5555_X16Y0/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X16Y0/port1_out" sink_port="NOC2_NPS5555_X13Y2/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port3_out" sink_port="NOC2_NSU512_X0Y0/req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="DDRMC5/MC0_ddrc/Port0/S06_AXI_nmu" master_name="axi_noc_0/inst/S06_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="100" read_transaction_size="64">
+<CHANNEL source_port="DDRMC5E_X0Y0/Port0_resp" sink_port="NOC2_XBR4X2_X0Y0/portSideA0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideB2_out" sink_port="NOC2_NPS5555_X2Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X2Y1/port2_out" sink_port="NOC2_NPS5555_X7Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X7Y1/port3_out" sink_port="NOC2_NMU128_X19Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="DDRMC5/MC0_ddrc/Port0/S06_AXI_nmu" master_name="axi_noc_0/inst/S06_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="125" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X19Y0/req_out" sink_port="NOC2_NPS5555_X7Y1/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X7Y1/port2_out" sink_port="NOC2_NPS5555_X2Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X2Y1/port1_out" sink_port="NOC2_XBR4X2_X0Y0/portSideB2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideA0_out" sink_port="DDRMC5E_X0Y0/Port0_req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="M00_AXI_nsu/S06_AXI_nmu" master_name="axi_noc_0/inst/S06_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="500" read_transaction_size="64">
+<CHANNEL source_port="NOC2_NSU512_X0Y0/resp" sink_port="NOC2_NPS5555_X13Y2/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port0_out" sink_port="NOC2_NPS5555_X16Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X16Y0/port3_out" sink_port="NOC2_NPS5555_X14Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X14Y0/port0_out" sink_port="NOC2_NPS5555_X10Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X10Y1/port0_out" sink_port="NOC2_NPS5555_X7Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X7Y1/port3_out" sink_port="NOC2_NMU128_X19Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="M00_AXI_nsu/S06_AXI_nmu" master_name="axi_noc_0/inst/S06_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="625" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X19Y0/req_out" sink_port="NOC2_NPS5555_X7Y1/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X7Y1/port0_out" sink_port="NOC2_NPS5555_X10Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X10Y1/port2_out" sink_port="NOC2_NPS5555_X14Y0/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X14Y0/port1_out" sink_port="NOC2_NPS5555_X16Y0/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X16Y0/port1_out" sink_port="NOC2_NPS5555_X13Y2/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port3_out" sink_port="NOC2_NSU512_X0Y0/req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="DDRMC5/MC0_ddrc/Port0/S07_AXI_nmu" master_name="axi_noc_0/inst/S07_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="100" read_transaction_size="64">
+<CHANNEL source_port="DDRMC5E_X0Y0/Port0_resp" sink_port="NOC2_XBR4X2_X0Y0/portSideA0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideB0_out" sink_port="NOC2_NPS5555_X3Y1/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X3Y1/port2_out" sink_port="NOC2_NPS5555_X6Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X6Y1/port1_out" sink_port="NOC2_NMU128_X20Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="DDRMC5/MC0_ddrc/Port0/S07_AXI_nmu" master_name="axi_noc_0/inst/S07_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="125" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X20Y0/req_out" sink_port="NOC2_NPS5555_X6Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X6Y1/port2_out" sink_port="NOC2_NPS5555_X3Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X3Y1/port3_out" sink_port="NOC2_XBR4X2_X0Y0/portSideB0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideA0_out" sink_port="DDRMC5E_X0Y0/Port0_req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="M00_AXI_nsu/S07_AXI_nmu" master_name="axi_noc_0/inst/S07_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="500" read_transaction_size="64">
+<CHANNEL source_port="NOC2_NSU512_X0Y0/resp" sink_port="NOC2_NPS5555_X13Y2/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port1_out" sink_port="NOC2_NPS5555_X13Y3/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y3/port2_out" sink_port="NOC2_NPS5555_X15Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X15Y0/port0_out" sink_port="NOC2_NPS5555_X11Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X11Y1/port0_out" sink_port="NOC2_NPS5555_X6Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X6Y1/port1_out" sink_port="NOC2_NMU128_X20Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="M00_AXI_nsu/S07_AXI_nmu" master_name="axi_noc_0/inst/S07_AXI_nmu" master_type="PS_CCI_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="625" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X20Y0/req_out" sink_port="NOC2_NPS5555_X6Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X6Y1/port0_out" sink_port="NOC2_NPS5555_X11Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X11Y1/port2_out" sink_port="NOC2_NPS5555_X15Y0/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X15Y0/port1_out" sink_port="NOC2_NPS5555_X13Y3/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y3/port1_out" sink_port="NOC2_NPS5555_X13Y2/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port3_out" sink_port="NOC2_NSU512_X0Y0/req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="DDRMC5/MC0_ddrc/Port0/S08_AXI_rpu" master_name="axi_noc_0/inst/S08_AXI_rpu" master_type="RPU_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="100" read_transaction_size="64">
+<CHANNEL source_port="DDRMC5E_X0Y0/Port0_resp" sink_port="NOC2_XBR4X2_X0Y0/portSideA0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideB0_out" sink_port="NOC2_NPS5555_X3Y1/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X3Y1/port0_out" sink_port="NOC2_NMU128_X8Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="DDRMC5/MC0_ddrc/Port0/S08_AXI_rpu" master_name="axi_noc_0/inst/S08_AXI_rpu" master_type="RPU_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="125" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X8Y0/req_out" sink_port="NOC2_NPS5555_X3Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X3Y1/port3_out" sink_port="NOC2_XBR4X2_X0Y0/portSideB0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideA0_out" sink_port="DDRMC5E_X0Y0/Port0_req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="M00_AXI_nsu/S08_AXI_rpu" master_name="axi_noc_0/inst/S08_AXI_rpu" master_type="RPU_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="500" read_transaction_size="64">
+<CHANNEL source_port="NOC2_NSU512_X0Y0/resp" sink_port="NOC2_NPS5555_X13Y2/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port1_out" sink_port="NOC2_NPS5555_X13Y3/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y3/port2_out" sink_port="NOC2_NPS5555_X15Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X15Y0/port0_out" sink_port="NOC2_NPS5555_X11Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X11Y1/port0_out" sink_port="NOC2_NPS5555_X6Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X6Y1/port2_out" sink_port="NOC2_NPS5555_X3Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X3Y1/port0_out" sink_port="NOC2_NMU128_X8Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="M00_AXI_nsu/S08_AXI_rpu" master_name="axi_noc_0/inst/S08_AXI_rpu" master_type="RPU_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="625" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X8Y0/req_out" sink_port="NOC2_NPS5555_X3Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X3Y1/port2_out" sink_port="NOC2_NPS5555_X6Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X6Y1/port0_out" sink_port="NOC2_NPS5555_X11Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X11Y1/port2_out" sink_port="NOC2_NPS5555_X15Y0/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X15Y0/port1_out" sink_port="NOC2_NPS5555_X13Y3/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y3/port1_out" sink_port="NOC2_NPS5555_X13Y2/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port3_out" sink_port="NOC2_NSU512_X0Y0/req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="DDRMC5/MC0_ddrc/Port0/S09_AXI_nmu" master_name="axi_noc_0/inst/S09_AXI_nmu" master_type="PMC_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="100" read_transaction_size="64">
+<CHANNEL source_port="DDRMC5E_X0Y0/Port0_resp" sink_port="NOC2_XBR4X2_X0Y0/portSideA0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideB3_out" sink_port="NOC2_NPS5555_X1Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X1Y1/port0_out" sink_port="NOC2_NPS5555_X0Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X0Y1/port1_out" sink_port="NOC2_NMU128_X7Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="DDRMC5/MC0_ddrc/Port0/S09_AXI_nmu" master_name="axi_noc_0/inst/S09_AXI_nmu" master_type="PMC_NMU_2" slave_name="axi_noc_0/inst/MC0_ddrc" slave_type="DDR5E" bandwidth ="125" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X7Y0/req_out" sink_port="NOC2_NPS5555_X0Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X0Y1/port2_out" sink_port="NOC2_NPS5555_X1Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X1Y1/port1_out" sink_port="NOC2_XBR4X2_X0Y0/portSideB3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_XBR4X2_X0Y0/portSideA0_out" sink_port="DDRMC5E_X0Y0/Port0_req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" name ="M00_AXI_nsu/S09_AXI_nmu" master_name="axi_noc_0/inst/S09_AXI_nmu" master_type="PMC_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="500" read_transaction_size="64">
+<CHANNEL source_port="NOC2_NSU512_X0Y0/resp" sink_port="NOC2_NPS5555_X13Y2/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port0_out" sink_port="NOC2_NPS5555_X16Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X16Y0/port3_out" sink_port="NOC2_NPS5555_X14Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X14Y0/port3_out" sink_port="NOC2_NPS5555_X13Y0/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y0/port0_out" sink_port="NOC2_NPS5555_X9Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X9Y1/port0_out" sink_port="NOC2_NPS5555_X8Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X8Y1/port2_out" sink_port="NOC2_NPS5555_X1Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X1Y1/port0_out" sink_port="NOC2_NPS5555_X0Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X0Y1/port1_out" sink_port="NOC2_NMU128_X7Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" name ="M00_AXI_nsu/S09_AXI_nmu" master_name="axi_noc_0/inst/S09_AXI_nmu" master_type="PMC_NMU_2" slave_name="RP1/axi_noc2_0/inst/M00_AXI_nsu" slave_type="PL_NSU_2" bandwidth ="625" write_transaction_size="64">
+<CHANNEL source_port="NOC2_NMU128_X7Y0/req_out" sink_port="NOC2_NPS5555_X0Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X0Y1/port2_out" sink_port="NOC2_NPS5555_X1Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X1Y1/port2_out" sink_port="NOC2_NPS5555_X8Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X8Y1/port0_out" sink_port="NOC2_NPS5555_X9Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X9Y1/port2_out" sink_port="NOC2_NPS5555_X13Y0/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y0/port3_out" sink_port="NOC2_NPS5555_X14Y0/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X14Y0/port1_out" sink_port="NOC2_NPS5555_X16Y0/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X16Y0/port1_out" sink_port="NOC2_NPS5555_X13Y2/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC2_NPS5555_X13Y2/port3_out" sink_port="NOC2_NSU512_X0Y0/req" length="1.5"></CHANNEL>
+</PATH>
+</NOC_ROUTES>
+<BLOCKTYPE name="HMC">
+<HMC name="axi_noc_0/inst/MC0_ddrc" count="1" mode="LPDDR5_SDRAM" channels="1" datawidth="32" dataRate="8528" readBandWidth="1000" writeBandWidth="1250" config="1 channel" inputTermination="40" outputTermination="40" eccUsage="Disabled" commandBusOption="Highest Data Rate" cryptoselection="NOCRYPTO" countermeasure="DISCOUNTER" cryptoclkfreq="852" dramtype="Component_x16" outputLoad="1">
+</HMC>
+</BLOCKTYPE>
+<BLOCKTYPE name="HBM2E">
+</BLOCKTYPE>
+</POWERDATA>

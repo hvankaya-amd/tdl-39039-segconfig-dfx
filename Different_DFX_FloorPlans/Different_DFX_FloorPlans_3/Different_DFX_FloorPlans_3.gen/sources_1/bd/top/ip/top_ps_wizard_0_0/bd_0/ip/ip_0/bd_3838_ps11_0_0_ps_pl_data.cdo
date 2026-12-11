@@ -1,0 +1,10 @@
+version 2.0
+marker 0x64 "NPI_PRE_SHUTDOWN"
+marker 0 "Disable LPD clock monitors monitoring PL clocks before PL shutdown"
+marker 0x65 "NPI_PRE_SHUTDOWN"
+marker 0x64 "NPI_POST_STARTUP"
+marker 0 "Configure and enable LPD clock monitors for PL clocks after PL startup"
+marker 0x65 "NPI_POST_STARTUP"
+marker 0x64 "PS_PL_DATA"
+marker 0 "PS-PL SLAVE INTERFACE"
+marker 0x65 "PS_PL_DATA"

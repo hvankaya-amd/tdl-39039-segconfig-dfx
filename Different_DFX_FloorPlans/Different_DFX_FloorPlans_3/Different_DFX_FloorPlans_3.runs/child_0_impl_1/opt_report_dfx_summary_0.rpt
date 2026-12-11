@@ -1,0 +1,170 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Wed Dec  9 22:50:37 2026
+| Host         : xcoapps66 running 64-bit Ubuntu 20.04.6 LTS
+| Command      : report_dfx_summary -file opt_report_dfx_summary_0.rpt
+| Design       : top_wrapper
+| Device       : xc2ve3858
+| Design State : Optimized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DFX Summary
+
+Table of Contents
+-----------------
+1. Design Configuration
+2. Pblock by Hierarchy
+3. Design Utilization Summary
+4. Design Clock Utilization Summary
+5. PPLOC Summary
+6. RP Details
+
+1. Design Configuration
+-----------------------
+
++--------------+-----------+
+|   Component  |  Details  |
++--------------+-----------+
+| Static       |  Standard |
+| Design Stage |     Child |
+| RP1          | top_i/RP1 |
++--------------+-----------+
+
+
++-------+-----------+-------------+-----------------+--------------+------------------+---------------+-----------------+----------------------+--------------------+
+| RP ID | Cell Name | Pblock Name | Disjoint Pblock | Child Pblock | Sub-Child Pblock | Boundary Pins | Boundary Clocks | Placement Footprints | Routing Footprints |
++-------+-----------+-------------+-----------------+--------------+------------------+---------------+-----------------+----------------------+--------------------+
+| RP1   | top_i/RP1 | pblock_1    | No              |            0 |                0 |             3 |               1 |                 7217 |              10051 |
++-------+-----------+-------------+-----------------+--------------+------------------+---------------+-----------------+----------------------+--------------------+
+* RP ID is a unique ID assigned to Reconfiguration Partition which will be used consistently across all tables.
+** Footprints are the tile count of RM.
+
+
+2. Pblock by Hierarchy
+----------------------
+
++----------+---------+-----------------+-------------------+
+|  Pblock  | IS_SOFT | CONTAIN_ROUTING | EXCLUDE_PLACEMENT |
++----------+---------+-----------------+-------------------+
+| pblock_1 | FALSE   | TRUE            | TRUE              |
++----------+---------+-----------------+-------------------+
+
+
+3. Design Utilization Summary
+-----------------------------
+
+RP1 Utilization
++-----------------+------+--------+------------------+-------------------+
+|    Site Type    | Used | Util % | Pblock Available | Pblock as Device% |
++-----------------+------+--------+------------------+-------------------+
+| Registers       |  776 |   0.94 |            82432 |              7.59 |
+| CLB LUTs        |  787 |   1.91 |            41216 |              7.59 |
+| LOOKAHEAD       |   11 |   0.21 |             5152 |              7.59 |
+| Block RAM       |    0 |   0.00 |              138 |             10.28 |
+| URAM            |    0 |   0.00 |                0 |              0.00 |
+| DSP Slices      |    0 |   0.00 |              184 |              8.91 |
+| Global Buffers  |    0 |   0.00 |                0 |              0.00 |
+| DPLL            |    0 |   0.00 |                0 |              0.00 |
+| MMCM            |    0 |   0.00 |                0 |              0.00 |
+| NOC Master      |    0 |   0.00 |                2 |              2.27 |
+| NOC Slave       |    1 |  50.00 |                2 |              4.76 |
+| AI Engine       |    0 |   0.00 |                0 |              0.00 |
+| GTYP_QUAD       |    0 |   0.00 |                0 |              0.00 |
+| MRMAC           |    0 |   0.00 |                0 |              0.00 |
+| NPI_NIR         |    0 |   0.00 |                0 |              0.00 |
+| OBUFDS_GTE5     |    0 |   0.00 |                0 |              0.00 |
+| OBUFDS_GTE5_ADV |    0 |   0.00 |                0 |              0.00 |
+| OBUFTDS_COMP    |    0 |   0.00 |                0 |              0.00 |
+| PCIE50E5        |    0 |   0.00 |                0 |              0.00 |
+| ISP2            |    0 |   0.00 |                0 |              0.00 |
+| MMI             |    0 |   0.00 |                0 |              0.00 |
+| PS11            |    0 |   0.00 |                0 |              0.00 |
+| VCU2            |    0 |   0.00 |                0 |              0.00 |
+| DDRMC5E         |    0 |   0.00 |                0 |              0.00 |
++-----------------+------+--------+------------------+-------------------+
+
+
+Static Utilization
++-----------------+------+--------+------------------+--------------------+
+|    Site Type    | Used | Util % | Static Available | Static as Device%  |
++-----------------+------+--------+------------------+--------------------+
+| Registers       |  108 |   0.01 |          1003776 |              92.41 |
+| CLB LUTs        |   19 |   0.00 |           501888 |              92.41 |
+| LOOKAHEAD       |    0 |   0.00 |            62736 |              92.41 |
+| Block RAM       |    0 |   0.00 |             1204 |              89.72 |
+| URAM            |    0 |   0.00 |              118 |             100.00 |
+| DSP Slices      |    0 |   0.00 |             1880 |              91.09 |
+| Global Buffers  |    1 |   0.12 |              840 |             100.00 |
+| DPLL            |    0 |   0.00 |               20 |             100.00 |
+| MMCM            |    0 |   0.00 |                8 |             100.00 |
+| NOC Master      |   10 |  11.63 |               86 |              97.73 |
+| NOC Slave       |    1 |   2.50 |               40 |              95.24 |
+| AI Engine       |    0 |   0.00 |              144 |             100.00 |
+| GTYP_QUAD       |    0 |   0.00 |                6 |             100.00 |
+| MRMAC           |    0 |   0.00 |                3 |             100.00 |
+| NPI_NIR         |    0 |   0.00 |                1 |             100.00 |
+| OBUFDS_GTE5     |    0 |   0.00 |               12 |             100.00 |
+| OBUFDS_GTE5_ADV |    0 |   0.00 |               12 |             100.00 |
+| OBUFTDS_COMP    |    0 |   0.00 |              256 |             100.00 |
+| PCIE50E5        |    0 |   0.00 |                4 |             100.00 |
+| ISP2            |    0 |   0.00 |                3 |             100.00 |
+| MMI             |    1 | 100.00 |                1 |             100.00 |
+| PS11            |    1 | 100.00 |                1 |             100.00 |
+| VCU2            |    0 |   0.00 |                1 |             100.00 |
+| DDRMC5E         |    1 |  20.00 |                5 |             100.00 |
++-----------------+------+--------+------------------+--------------------+
+* NOTE: DFX inserted LUT1 = 0
+** Pblock as Device%  = (Pblock Available/ Total device available) * 100
+*** Static as Device% = (Static Available/ Total device available) * 100
+
+
+4. Design Clock Utilization Summary
+-----------------------------------
+
++--------------+------------------+---------------------+-------------+-----------------------------------+------------+--------------+---------------------+------------------+------------------------------------------------+
+| Clock Source | Driver Type/ Pin | Driver Clock Region | Clock Track |       Clock Expansion Window      | Clock Root | Clock Period | Static Load Numbers | RP1 Load Numbers |                    Net Name                    |
++--------------+------------------+---------------------+-------------+-----------------------------------+------------+--------------+---------------------+------------------+------------------------------------------------+
+| static       | BUFG_PS/O        |                X1Y1 |          11 | CLOCKREGION_X2Y1:CLOCKREGION_X5Y4 |       X3Y2 |        3.000 |                  37 |              789 | top_i/ps_wizard_0/inst/ps11_0/inst/pl0_ref_clk |
++--------------+------------------+---------------------+-------------+-----------------------------------+------------+--------------+---------------------+------------------+------------------------------------------------+
+
+
+5. PPLOC Summary
+----------------
+
++-----+--------------------+-------------------+-------------------+
+|  ID | Boundary Pin Count | Place PPLOC Count | Route PPLOC Count |
++-----+--------------------+-------------------+-------------------+
+| RP1 |                  3 |                 5 |                 5 |
++-----+--------------------+-------------------+-------------------+
+
+
+6. RP Details
+-------------
+
+RP1
++-------------------------------------------------+-----------+
+|                 Characteristics                 |   Value   |
++-------------------------------------------------+-----------+
+| RM Instance Name                                | top_i/RP1 |
+| Parent Pblock                                   |  pblock_1 |
+| Child Pblocks                                   |         0 |
+| Sub-Child Pblock                                |        No |
+| Prohibited Site Count                           |         0 |
+| Shared Tiles Count                              |         0 |
+| Overlap Tiles Count                             |         0 |
+| Inserted LUT1 Buffers                           |         0 |
+| PPLOC Count                                     |           |
+|   Post Place Count                              |         5 |
+|   Post Route Count                              |         5 |
+| PPLOC Change Reason                             |           |
+|   Removed PPLOCs                                |         0 |
+|     Static Driver in Expanded Routing Footprint |         0 |
+|   Modified PPLOCs                               |         0 |
+|     Two Pin Nets                                |         0 |
+|   Added PPLOCs                                  |         0 |
+|     Dedicated Nets                              |         0 |
+|     Clock Driver in RM                          |         0 |
++-------------------------------------------------+-----------+
+
+

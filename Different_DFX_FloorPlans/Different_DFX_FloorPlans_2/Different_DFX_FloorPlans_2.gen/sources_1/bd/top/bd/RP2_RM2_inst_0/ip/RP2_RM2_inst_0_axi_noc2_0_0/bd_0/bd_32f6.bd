@@ -1,0 +1,506 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x14470ADC7A667636",
+      "design_src": "SBD",
+      "device": "xc2ve3858-ssva2112-2MP-e-S",
+      "name": "bd_32f6",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "scoped": "true",
+      "synth_flow_mode": "None",
+      "tool_version": "2026.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "S00_AXI_nmu": ""
+    },
+    "interface_ports": {
+      "S00_AXI": {
+        "mode": "Slave",
+        "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+        "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+        "parameters": {
+          "ADDR_WIDTH": {
+            "value": "64",
+            "value_src": "constant"
+          },
+          "ARUSER_WIDTH": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "AWUSER_WIDTH": {
+            "value": "8",
+            "value_src": "default_prop"
+          },
+          "BUSER_WIDTH": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "CATEGORY": {
+            "value": "pl",
+            "value_src": "default"
+          },
+          "CLK_DOMAIN": {
+            "value": "bd_3838_ps11_0_0_pl0_ref_clk",
+            "value_src": "default_prop"
+          },
+          "CONNECTIONS": {
+            "value": "M00_INI {read_bw {500} write_bw {500} }"
+          },
+          "DATA_WIDTH": {
+            "value": "32"
+          },
+          "FREQ_HZ": {
+            "value": "333329987",
+            "value_src": "default_prop"
+          },
+          "HAS_BRESP": {
+            "value": "1",
+            "value_src": "constant"
+          },
+          "HAS_BURST": {
+            "value": "1",
+            "value_src": "constant"
+          },
+          "HAS_CACHE": {
+            "value": "1",
+            "value_src": "constant"
+          },
+          "HAS_LOCK": {
+            "value": "1",
+            "value_src": "constant"
+          },
+          "HAS_PROT": {
+            "value": "1",
+            "value_src": "constant"
+          },
+          "HAS_QOS": {
+            "value": "1",
+            "value_src": "ip"
+          },
+          "HAS_REGION": {
+            "value": "1",
+            "value_src": "ip"
+          },
+          "HAS_RRESP": {
+            "value": "1",
+            "value_src": "constant"
+          },
+          "HAS_WSTRB": {
+            "value": "1",
+            "value_src": "constant"
+          },
+          "ID_WIDTH": {
+            "value": "1",
+            "value_src": "default_prop"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "MAX_BURST_LENGTH": {
+            "value": "256",
+            "value_src": "ip"
+          },
+          "MY_CATEGORY": {
+            "value": "noc",
+            "value_src": "constant"
+          },
+          "NUM_READ_OUTSTANDING": {
+            "value": "64",
+            "value_src": "ip"
+          },
+          "NUM_READ_THREADS": {
+            "value": "1",
+            "value_src": "default"
+          },
+          "NUM_WRITE_OUTSTANDING": {
+            "value": "64",
+            "value_src": "ip"
+          },
+          "NUM_WRITE_THREADS": {
+            "value": "1",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          },
+          "PROTOCOL": {
+            "value": "AXI4",
+            "value_src": "constant"
+          },
+          "READ_WRITE_MODE": {
+            "value": "READ_WRITE",
+            "value_src": "constant"
+          },
+          "RUSER_BITS_PER_BYTE": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "RUSER_WIDTH": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "R_LATENCY": {
+            "value": "300",
+            "value_src": "default"
+          },
+          "R_MAX_BURST_LENGTH": {
+            "value": "256",
+            "value_src": "default"
+          },
+          "R_RATE_LIMITER": {
+            "value": "10",
+            "value_src": "default"
+          },
+          "R_TRAFFIC_CLASS": {
+            "value": "BEST_EFFORT",
+            "value_src": "default"
+          },
+          "SUPPORTS_NARROW_BURST": {
+            "value": "1",
+            "value_src": "ip"
+          },
+          "WRITE_BUFFER_SIZE": {
+            "value": "80",
+            "value_src": "default"
+          },
+          "WUSER_BITS_PER_BYTE": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "WUSER_WIDTH": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "W_MAX_BURST_LENGTH": {
+            "value": "256",
+            "value_src": "default"
+          },
+          "W_RATE_LIMITER": {
+            "value": "10",
+            "value_src": "default"
+          },
+          "W_TRAFFIC_CLASS": {
+            "value": "BEST_EFFORT",
+            "value_src": "default"
+          }
+        },
+        "address_space_ref": "S00_AXI",
+        "base_address": {
+          "minimum": "0x00000000",
+          "maximum": "0xFFFFFFFFFFFFFFFF",
+          "width": "64"
+        },
+        "bd_attributes": {
+          "TYPE": {
+            "value": "END_POINT",
+            "value_src": "auto"
+          }
+        },
+        "hdl_attributes": {
+          "LOCKED": {
+            "value": "FALSE",
+            "value_src": "default"
+          }
+        }
+      },
+      "M00_INI": {
+        "mode": "Master",
+        "vlnv_bus_definition": "xilinx.com:interface:inimm:1.0",
+        "vlnv": "xilinx.com:interface:inimm_rtl:1.0",
+        "parameters": {
+          "ADDR_WIDTH": {
+            "value": "64",
+            "value_src": "default"
+          },
+          "COMPUTED_STRATEGY": {
+            "value": "driver",
+            "value_src": "default"
+          },
+          "INI_STRATEGY": {
+            "value": "driver"
+          },
+          "MY_CATEGORY": {
+            "value": "pl",
+            "value_src": "default"
+          },
+          "NOC_ID": {
+            "value": "-1",
+            "value_src": "default"
+          },
+          "WRITE_BUFFER_SIZE": {
+            "value": "80",
+            "value_src": "default"
+          }
+        },
+        "memory_map_ref": "M00_INI",
+        "hdl_attributes": {
+          "LOCKED": {
+            "value": "FALSE",
+            "value_src": "default"
+          }
+        }
+      }
+    },
+    "ports": {
+      "aclk0": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "ASSOCIATED_BUSIF": {
+            "value": "S00_AXI"
+          },
+          "CLK_DOMAIN": {
+            "value": "bd_3838_ps11_0_0_pl0_ref_clk",
+            "value_src": "default_prop"
+          },
+          "FREQ_HZ": {
+            "value": "333329987",
+            "value_src": "default_prop"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      }
+    },
+    "components": {
+      "S00_AXI_nmu": {
+        "vlnv": "xilinx.com:ip:noc2_nmu:1.0",
+        "ip_revision": "4",
+        "xci_name": "bd_32f6_S00_AXI_nmu_0",
+        "xci_path": "ip/ip_0/bd_32f6_S00_AXI_nmu_0.xci",
+        "inst_hier_path": "S00_AXI_nmu",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "ATTR_FILE": {
+            "value": "nocattrs.dat"
+          },
+          "CONN_SLV_BASE_ADDR": {
+            "value": "0x80000000000"
+          },
+          "CONN_SLV_HIGH_ADDR": {
+            "value": "0x80000001FFF"
+          },
+          "USER_NOC2_NMU_WIDTH": {
+            "value": "512"
+          },
+          "USER_NOC_CATEGORY": {
+            "value": "PL"
+          },
+          "USER_NOC_DATA512_WIDTH": {
+            "value": "32"
+          }
+        },
+        "interface_ports": {
+          "SAXI4": {
+            "bd_attributes": {
+              "TYPE": {
+                "value": "interior",
+                "value_src": "default"
+              }
+            }
+          },
+          "SNPP": {
+            "bd_attributes": {
+              "TYPE": {
+                "value": "interior",
+                "value_src": "default"
+              }
+            }
+          },
+          "MNPP": {
+            "bd_attributes": {
+              "TYPE": {
+                "value": "interior",
+                "value_src": "default"
+              }
+            }
+          }
+        },
+        "hdl_attributes": {
+          "DONT_TOUCH": {
+            "value": "true"
+          }
+        }
+      }
+    },
+    "interface_nets": {
+      "S00_AXI_1": {
+        "interface_ports": [
+          "S00_AXI",
+          "S00_AXI_nmu/SAXI4"
+        ]
+      }
+    },
+    "nets": {
+      "aclk0_1": {
+        "ports": [
+          "aclk0",
+          "S00_AXI_nmu/aclk"
+        ]
+      },
+      "s00_axi_nmu_if_noc_npp_in_noc_credit_rdy": {
+        "ports": [
+          "S00_AXI_nmu/IF_NOC_NPP_IN_NOC_CREDIT_RDY"
+        ],
+        "hdl_attributes": {
+          "EXT_CONN": {
+            "value": "TRUE"
+          },
+          "HIDDEN": {
+            "value": "TRUE"
+          },
+          "SIM_ONLY": {
+            "value": "TRUE"
+          }
+        }
+      },
+      "s00_axi_nmu_if_noc_npp_in_noc_credit_return": {
+        "ports": [
+          "S00_AXI_nmu/IF_NOC_NPP_IN_NOC_CREDIT_RETURN"
+        ],
+        "hdl_attributes": {
+          "EXT_CONN": {
+            "value": "TRUE"
+          },
+          "HIDDEN": {
+            "value": "TRUE"
+          },
+          "SIM_ONLY": {
+            "value": "TRUE"
+          }
+        }
+      },
+      "s00_axi_nmu_if_noc_npp_in_noc_flit": {
+        "ports": [
+          "S00_AXI_nmu/IF_NOC_NPP_IN_NOC_FLIT"
+        ],
+        "hdl_attributes": {
+          "EXT_CONN": {
+            "value": "TRUE"
+          },
+          "HIDDEN": {
+            "value": "TRUE"
+          },
+          "SIM_ONLY": {
+            "value": "TRUE"
+          }
+        }
+      },
+      "s00_axi_nmu_if_noc_npp_in_noc_valid": {
+        "ports": [
+          "S00_AXI_nmu/IF_NOC_NPP_IN_NOC_VALID"
+        ],
+        "hdl_attributes": {
+          "EXT_CONN": {
+            "value": "TRUE"
+          },
+          "HIDDEN": {
+            "value": "TRUE"
+          },
+          "SIM_ONLY": {
+            "value": "TRUE"
+          }
+        }
+      },
+      "s00_axi_nmu_if_noc_npp_out_noc_credit_rdy": {
+        "ports": [
+          "S00_AXI_nmu/IF_NOC_NPP_OUT_NOC_CREDIT_RDY"
+        ],
+        "hdl_attributes": {
+          "EXT_CONN": {
+            "value": "TRUE"
+          },
+          "HIDDEN": {
+            "value": "TRUE"
+          },
+          "SIM_ONLY": {
+            "value": "TRUE"
+          }
+        }
+      },
+      "s00_axi_nmu_if_noc_npp_out_noc_credit_return": {
+        "ports": [
+          "S00_AXI_nmu/IF_NOC_NPP_OUT_NOC_CREDIT_RETURN"
+        ],
+        "hdl_attributes": {
+          "EXT_CONN": {
+            "value": "TRUE"
+          },
+          "HIDDEN": {
+            "value": "TRUE"
+          },
+          "SIM_ONLY": {
+            "value": "TRUE"
+          }
+        }
+      },
+      "s00_axi_nmu_if_noc_npp_out_noc_flit": {
+        "ports": [
+          "S00_AXI_nmu/IF_NOC_NPP_OUT_NOC_FLIT"
+        ],
+        "hdl_attributes": {
+          "EXT_CONN": {
+            "value": "TRUE"
+          },
+          "HIDDEN": {
+            "value": "TRUE"
+          },
+          "SIM_ONLY": {
+            "value": "TRUE"
+          }
+        }
+      },
+      "s00_axi_nmu_if_noc_npp_out_noc_valid": {
+        "ports": [
+          "S00_AXI_nmu/IF_NOC_NPP_OUT_NOC_VALID"
+        ],
+        "hdl_attributes": {
+          "EXT_CONN": {
+            "value": "TRUE"
+          },
+          "HIDDEN": {
+            "value": "TRUE"
+          },
+          "SIM_ONLY": {
+            "value": "TRUE"
+          }
+        }
+      }
+    },
+    "addressing": {
+      "/": {
+        "address_spaces": {
+          "S00_AXI": {
+            "range": "16E",
+            "width": "64"
+          }
+        },
+        "memory_maps": {
+          "M00_INI": {
+            "address_blocks": {
+              "Reg": {
+                "base_address": "0",
+                "range": "64K",
+                "width": "16",
+                "usage": "register"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

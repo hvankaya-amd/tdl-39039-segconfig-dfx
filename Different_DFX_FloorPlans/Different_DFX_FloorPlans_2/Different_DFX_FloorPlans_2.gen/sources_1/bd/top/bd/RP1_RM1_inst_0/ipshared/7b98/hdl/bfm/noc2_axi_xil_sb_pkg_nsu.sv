@@ -1,0 +1,134 @@
+`pragma protect begin_protected
+`pragma protect version = 1
+`pragma protect encrypt_agent = "XILINX"
+`pragma protect encrypt_agent_info = "Xilinx Encryption Tool 2026.1"
+`pragma protect key_keyowner = "Synopsys", key_keyname = "SNPS-VCS-RSA-2", key_method = "rsa"
+`pragma protect encoding = (enctype = "BASE64", line_length = 76, bytes = 128)
+`pragma protect key_block
+j/T+NsTbE6kIX/Ilr0h5nPJocThnix5QkqOo0QFLZAL61DMXX4E0izcBo0b8kBe9RlVs9Izayk20
+RCY1EYc+1pQukFjlWFbhFkXGevnwxdHpPApd4fwaWjgX5fimxGgB5Fpmd0TuPjux6KRrU2C0wmfI
+jBk7nv1pHJiutSudnho=
+
+`pragma protect key_keyowner = "Aldec", key_keyname = "ALDEC15_001", key_method = "rsa"
+`pragma protect encoding = (enctype = "BASE64", line_length = 76, bytes = 256)
+`pragma protect key_block
+1hXkOkEMiGsaC7t+wbfU5TWs9aURzCcNKDSnabZQ277fbhqnO/Wr4D8aXJrjT7OE/ZdEWkjV85+c
+lb7hU2kmt+7uUX5uW3fgtGr5EvyicmbQtgHE+bU/cxb5fVasJaTBb0vOrjCKz9sv1PcJDeUZdw36
+1dhoG6sOVv42tTOSWFp0IvRr+vYVjyaLzqykXhk5NvOpQw10Jy+ZcLD7wIALMq2F4RU/Rc/DbRMt
+qMEn9foK4h9cwEaGQtX+UNbbVWi1Po204HuB5t3G0QDmVAj0uK/BwUur85+Hc9K1p855KgoCaHNn
+hN47rhcwqj/c0fI9iWsueQdOz4Ig/FsxeFydvA==
+
+`pragma protect key_keyowner = "Mentor Graphics Corporation", key_keyname = "MGC-VELOCE-RSA", key_method = "rsa"
+`pragma protect encoding = (enctype = "BASE64", line_length = 76, bytes = 128)
+`pragma protect key_block
+h1T0EdUSKkogID9+H13ZHuJUk19gKYsHGKsaVBLf8huhsTBTtSJvpsX8UKj615/9A/+WYEOy0z21
+ofriouKfyJAgI4em04lkPQ5mVW2bT8b4ir+9QXEdcxiozb3LRsuvzDfZOC1knBbJv36MleiSge7E
+xPxki9JW81VP+PBaAbY=
+
+`pragma protect key_keyowner = "Mentor Graphics Corporation", key_keyname = "MGC-VERIF-SIM-RSA-2", key_method = "rsa"
+`pragma protect encoding = (enctype = "BASE64", line_length = 76, bytes = 256)
+`pragma protect key_block
+sRdFQ5SxxqcwbrMtI3beArYo/RgWlRl1JRu+IPzxrnoCMPpJI1GnBd1sgBRITlkTZIhSGA8Uj7hn
+QzvLnhfyMrmTH/eY6/ie7MVFNTmOHFfNc1xBQ9EooSU4vbRQz3RxHlRmdJuUDjUjoW24p2na1t3i
+XbAnjJfDp9pcYi3cQbyEc9haLtqBlLMFscN87JaSh43pwL9ezVrt9ysIO2qU+JYL9oTJ8BV8NjGN
+Mhfqv/Z+Ssn7jRQbTO+j0Dczc5qqc9dSyxG/WGpS2BTRZjPQe/t7TwKP6TgamC9wFszfja71HlMk
+cg5qJPvD4XE1LXc8ngQiLI+/bG+t2XFqQzIbXg==
+
+`pragma protect key_keyowner = "Real Intent", key_keyname = "RI-RSA-KEY-1", key_method = "rsa"
+`pragma protect encoding = (enctype = "BASE64", line_length = 76, bytes = 256)
+`pragma protect key_block
+rFcEQ49NakHn98dcg5FfoAqdwBS5wZvWu4pwAP8S5cVKwK5S1Z3RDQDgSanbhJ6NME3IJz4/rSLo
+Z3dC/bsCsWiTiY21NKcwNYetiKOTb9WkcpxOWw4P1+0HrWKHuYTQqeuA2P1liNmdaHVomek6ivTu
+AUuFdRww6Ly0ETB4DxugaDZezQng5QLYe4n4LvQzB0V9gq323S2riZPo/n92HfzHgzLttSQmtt7R
+Klc0hDR5D8wIy7dW1rXquPCjYcSaOD4/X+6YHVnyg+aLfJyzsymC7z2GHRgteploaG22ROby00vC
+YGGGrF69UbYVVSQIcv4AfOFLJbab1NN0ud0O0w==
+
+`pragma protect key_keyowner = "Metrics Technologies Inc.", key_keyname = "DSim", key_method = "rsa"
+`pragma protect encoding = (enctype = "BASE64", line_length = 76, bytes = 256)
+`pragma protect key_block
+K2aXOk6wstH8Ck3KFlXrnY+N7pme4A8ynZrl808H4qCZPWHpmLy+fgjtDOezd7OVUkWea26TZd3H
+sQG7XzMbXPVYcDK3atFulG2G/wRYKqfso/9Igfw3pbcDZTeh6oQPJOl+EZ9IJf1dNFpmZZHW1iVT
+B5HQUsJVHQulncA8B2bMddfDviRd155PbVA4So/6dpI51QMUSIgQoLg7hpKW44t4obxAmKHN+iew
+k3vVPI060e3Tlz/n1jtYzXCZTOLBWkj7NahlqzDRcg5MxuNmfUIw6J8T75uL8D2MK6nZcoFZArls
+I30mTn9QucDJVnN5k0iOwWSTh2OIsbXRG6wGLA==
+
+`pragma protect key_keyowner = "Xilinx", key_keyname = "xilinxt_2026.1-2030.x", key_method = "rsa"
+`pragma protect encoding = (enctype = "BASE64", line_length = 76, bytes = 256)
+`pragma protect key_block
+AdmoQI0SneJBzN3YnA+a+5khPwO4KXCuXKnvoefmrNZWeMYxugh1ukFamXLh1ea1ITIK1j7WJteG
+9XC6jQ6aUjtpOGz7+yp+4ucyNrkCReyZFsVDyk09cLhtXdgTz4y/paocRVWmk+a5DvKDaeb/Oc/U
+8iy1YHJYpX9MdgKI5r4VJTY8kdHOnX0DCWktfU8AzwwQ6TmRh0NCpgr7hwzdbPH1DcEhWePIbCjD
+NOue+fS/dqilSdBMbhSGFZfCfgIBAAWKd87RVwtsgPNsjMsylVhi6SSAr7/DG5oAIstILRtmmTl2
+WHSEOanKApiBDYgWjnQMmPt6eNfvGFn929Oa4w==
+
+`pragma protect key_keyowner = "Atrenta", key_keyname = "ATR-SG-RSA-1", key_method = "rsa"
+`pragma protect encoding = (enctype = "BASE64", line_length = 76, bytes = 384)
+`pragma protect key_block
+jLPaD1pLkVmTJs2oJSoaVVcfmsug82wQQP2VBPrr2fiJYRMDXXk7V4y2/9ZwWvYlFhsYPnd9+lhG
+xEDpPaRLh9L9mpi4sAuOrIXbkIqOGa7d0Mzyohq8vzbKB7UtW1KBw+wOgUq6+jkGjwFsQ2Jhek3W
+OqNM5lJ3+MKfC0OgpJn5aGk2fsl1w34WGhl4p5rD8gsqmdBuG+QI/KaFBNTpQv5Y2P8SX+yqo9AR
+uetOL3D/DfdSdEpJlIJ01dNSX5cdAOip/yVvWhdkPTOVyaqFuigFOxGOHTDUGJgHkEHamYqDQSnG
+vHu1CgH9ZPTrN1X2PjxM8BzJd1GmcC89p0IXXcg3a3WWG1DuJDdTd4zz6D3XiuPdLBKWhuAmAeKz
+zJrwweMUC2Usa/KP6aqIeMSNr/DpldxaM+ljCEgBw8sGy7KXhuxqvPQADkOc+lELxdfSV1hqso1i
+xl/FmEetY7k/yJDPxn3EpzsY6TtoJnQ+3AqVy7MlymuQv/Es6PcYsb/I
+
+`pragma protect key_keyowner = "Cadence Design Systems.", key_keyname = "CDS_RSA_KEY_VER_1", key_method = "rsa"
+`pragma protect encoding = (enctype = "BASE64", line_length = 76, bytes = 256)
+`pragma protect key_block
+QtookuRp4ShD4RlSu1ZRNsl14jT80tnoZb+VRBF6LiELdEwZ6dnn8LWuRXxkLxKI62tA9BAH1aIh
+b7J5SOyFjjA+smmhJCEKCnBRGPWZPVIACbX3fxlO2lSPi+rfIvmii2C/YDegwHarjlaWDczosiD7
+HLTBdLzw/5TEaHTCR1UiNBWQBLOcxlxKzsB6fdMDDeOnTAxDppT7mz3NC4a3aoXeelG9KZQJGT+O
+njolqwxo9mlHbi+2u77iT8s7a12O0ovgsqlobG6tBmMlrPlxl6a55uxSdOF7ueYDFOxq4jAS6uEE
+8eThTGAvtN5EY3v5n6/yQu00szbwu4qVnwZQDQ==
+
+`pragma protect data_method = "AES128-CBC"
+`pragma protect encoding = (enctype = "BASE64", line_length = 76, bytes = 2656)
+`pragma protect data_block
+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
+`pragma protect end_protected

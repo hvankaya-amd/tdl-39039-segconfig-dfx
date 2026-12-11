@@ -1,0 +1,26 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.0",
+   "Default View_TopLeft":"-186,-61",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:24.0 TLS
+#  -string -flagsOSRD
+preplace port S00_INI_0 -pg 1 -lvl 0 -x 0 -y 130 -defaultsOSRD
+preplace port port-id_aclk0_0 -pg 1 -lvl 0 -x 0 -y 160 -defaultsOSRD
+preplace port port-id_s_axi_aresetn_0 -pg 1 -lvl 0 -x 0 -y 20 -defaultsOSRD
+preplace portBus Q_0 -pg 1 -lvl 4 -x 850 -y 0 -defaultsOSRD
+preplace inst axi_noc2_0 -pg 1 -lvl 1 -x 170 -y 140 -defaultsOSRD
+preplace inst axi_bram_ctrl_0 -pg 1 -lvl 2 -x 460 -y 160 -defaultsOSRD
+preplace inst emb_mem_gen_0 -pg 1 -lvl 3 -x 710 -y 170 -defaultsOSRD
+preplace inst ilconstant_0 -pg 1 -lvl 2 -x 460 -y 280 -defaultsOSRD
+preplace netloc ilconstant_0_dout 1 2 1 590 180n
+preplace netloc aclk0_0_1 1 0 2 20 250 330
+preplace netloc s_axi_aresetn_0_1 1 0 2 NJ 20 320J
+preplace netloc axi_bram_ctrl_0_BRAM_PORTA 1 2 1 N 160
+preplace netloc S00_INI_0_1 1 0 1 NJ 130
+preplace netloc axi_noc2_0_M00_AXI 1 1 1 N 140
+levelinfo -pg 1 0 170 460 710 850
+pagesize -pg 1 -db -bbox -sgen -160 -20 970 340
+"
+}
+

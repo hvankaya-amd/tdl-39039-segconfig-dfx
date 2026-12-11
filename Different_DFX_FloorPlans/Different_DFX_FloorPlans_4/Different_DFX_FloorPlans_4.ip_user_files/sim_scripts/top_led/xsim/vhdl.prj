@@ -1,0 +1,8 @@
+vhdl xil_defaultlib  \
+"../../../bd/top_led/ip/top_led_c_counter_binary_0_0/sim/top_led_c_counter_binary_0_0.vhd" \
+"../../../bd/top_led/ip/top_led_proc_sys_reset_0_1/sim/top_led_proc_sys_reset_0_1.vhd" \
+"../../../bd/top_led/ip/top_led_util_ds_buf_0_0/util_ds_buf.vhd" \
+"../../../bd/top_led/ip/top_led_util_ds_buf_0_0/sim/top_led_util_ds_buf_0_0.vhd" \
+
+# Do not sort compile order
+nosort

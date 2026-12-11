@@ -1,0 +1,283 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite GOLD license has been detected. Your current license is active and will expire on 01-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec  8 21:53:17 2026
+# Process ID         : 1078143
+# Current directory  : /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/RP1_RM1_inst_1_synth_1
+# Command line       : vivado -log RP1_RM1_inst_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source RP1_RM1_inst_1.tcl
+# Log file           : /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/RP1_RM1_inst_1_synth_1/RP1_RM1_inst_1.vds
+# Journal file       : /group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/RP1_RM1_inst_1_synth_1/vivado.jou
+# Running On         : xcoapps66
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 20.04.6 LTS
+# Processor Detail   : Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz
+# CPU Frequency      : 1805.740 MHz
+# CPU Physical cores : 24
+# CPU Logical cores  : 48
+# Host memory        : 540936 MB
+# Swap memory        : 107374 MB
+# Total Virtual      : 648310 MB
+# Available Virtual  : 325177 MB
+#-----------------------------------------------------------
+source RP1_RM1_inst_1.tcl -notrace
+create_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:05 . Memory (MB): peak = 1891.871 ; gain = 268.055 ; free physical = 15012 ; free virtual = 308958
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/proj/gsd/vivado/2026.1/data/ip'.
+Command: synth_design -top RP1_RM1_inst_1 -part xc2ve3858-ssva2112-2MP-e-S -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc2ve3858'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc2ve3858'
+INFO: [Device 21-403] Loading part xc2ve3858-ssva2112-2MP-e-S
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1083348
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 3004.863 ; gain = 42.875 ; free physical = 12427 ; free virtual = 306373
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'RP1_RM1_inst_1' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/synth/RP1_RM1_inst_1.v:13]
+INFO: [Synth 8-6157] synthesizing module 'RP1_RM1_inst_1_axi_gpio_0_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/RP1_RM1_inst_1_synth_1/.Xil/Vivado-1078143-xcoapps66/realtime/RP1_RM1_inst_1_axi_gpio_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RP1_RM1_inst_1_axi_gpio_0_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/RP1_RM1_inst_1_synth_1/.Xil/Vivado-1078143-xcoapps66/realtime/RP1_RM1_inst_1_axi_gpio_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RP1_RM1_inst_1_axi_noc2_0_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/RP1_RM1_inst_1_synth_1/.Xil/Vivado-1078143-xcoapps66/realtime/RP1_RM1_inst_1_axi_noc2_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RP1_RM1_inst_1_axi_noc2_0_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/RP1_RM1_inst_1_synth_1/.Xil/Vivado-1078143-xcoapps66/realtime/RP1_RM1_inst_1_axi_noc2_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'M00_AXI_awregion' of module 'RP1_RM1_inst_1_axi_noc2_0_0' is unconnected for instance 'axi_noc2_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/synth/RP1_RM1_inst_1.v:109]
+WARNING: [Synth 8-7071] port 'M00_AXI_arregion' of module 'RP1_RM1_inst_1_axi_noc2_0_0' is unconnected for instance 'axi_noc2_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/synth/RP1_RM1_inst_1.v:109]
+WARNING: [Synth 8-7023] instance 'axi_noc2_0' of module 'RP1_RM1_inst_1_axi_noc2_0_0' has 43 connections declared, but only 41 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/synth/RP1_RM1_inst_1.v:109]
+INFO: [Synth 8-6157] synthesizing module 'RP1_RM1_inst_1_c_counter_binary_0_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/RP1_RM1_inst_1_synth_1/.Xil/Vivado-1078143-xcoapps66/realtime/RP1_RM1_inst_1_c_counter_binary_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RP1_RM1_inst_1_c_counter_binary_0_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/RP1_RM1_inst_1_synth_1/.Xil/Vivado-1078143-xcoapps66/realtime/RP1_RM1_inst_1_c_counter_binary_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RP1_RM1_inst_1_smartconnect_0_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/RP1_RM1_inst_1_synth_1/.Xil/Vivado-1078143-xcoapps66/realtime/RP1_RM1_inst_1_smartconnect_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RP1_RM1_inst_1_smartconnect_0_0' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/RP1_RM1_inst_1_synth_1/.Xil/Vivado-1078143-xcoapps66/realtime/RP1_RM1_inst_1_smartconnect_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'M00_AXI_awprot' of module 'RP1_RM1_inst_1_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/synth/RP1_RM1_inst_1.v:158]
+WARNING: [Synth 8-7071] port 'M00_AXI_arprot' of module 'RP1_RM1_inst_1_smartconnect_0_0' is unconnected for instance 'smartconnect_0' [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/synth/RP1_RM1_inst_1.v:158]
+WARNING: [Synth 8-7023] instance 'smartconnect_0' of module 'RP1_RM1_inst_1_smartconnect_0_0' has 60 connections declared, but only 58 given [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/synth/RP1_RM1_inst_1.v:158]
+INFO: [Synth 8-6155] done synthesizing module 'RP1_RM1_inst_1' (0#1) [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/synth/RP1_RM1_inst_1.v:13]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 3097.832 ; gain = 135.844 ; free physical = 12190 ; free virtual = 306136
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 3097.832 ; gain = 135.844 ; free physical = 12188 ; free virtual = 306135
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 3097.832 ; gain = 135.844 ; free physical = 12188 ; free virtual = 306135
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3097.832 ; gain = 0.000 ; free physical = 12185 ; free virtual = 306131
+INFO: [Constraints 18-6358] GCLK_DESKEW_DEFAULT not specified in Clock Expansion Window constraints config file for device xc2ve3858.  GCLK Deskew mode will be Off and cannot be enabled via GCLK_DESKEW override.
+INFO: [Constraints 18-5720] The default GCLK Deskew mode is Off.
+INFO: [Device 21-9335] Optimized delay calculation is enabled for this device.
+INFO: [Constraints 18-13227] Created floorplan with Advanced Flow Feature Set
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/ip/RP1_RM1_inst_1_axi_noc2_0_0/RP1_RM1_inst_1_axi_noc2_0_0/RP1_RM1_inst_1_axi_noc2_0_0_in_context.xdc] for cell 'axi_noc2_0'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/ip/RP1_RM1_inst_1_axi_noc2_0_0/RP1_RM1_inst_1_axi_noc2_0_0/RP1_RM1_inst_1_axi_noc2_0_0_in_context.xdc] for cell 'axi_noc2_0'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/ip/RP1_RM1_inst_1_smartconnect_0_0/RP1_RM1_inst_1_smartconnect_0_0/RP1_RM1_inst_1_smartconnect_0_0_in_context.xdc] for cell 'smartconnect_0'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/ip/RP1_RM1_inst_1_smartconnect_0_0/RP1_RM1_inst_1_smartconnect_0_0/RP1_RM1_inst_1_smartconnect_0_0_in_context.xdc] for cell 'smartconnect_0'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/ip/RP1_RM1_inst_1_axi_gpio_0_0/RP1_RM1_inst_1_axi_gpio_0_0/RP1_RM1_inst_1_axi_gpio_0_0_in_context.xdc] for cell 'axi_gpio_0'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/ip/RP1_RM1_inst_1_axi_gpio_0_0/RP1_RM1_inst_1_axi_gpio_0_0/RP1_RM1_inst_1_axi_gpio_0_0_in_context.xdc] for cell 'axi_gpio_0'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/ip/RP1_RM1_inst_1_c_counter_binary_0_0/RP1_RM1_inst_1_c_counter_binary_0_0/RP1_RM1_inst_1_c_counter_binary_0_0_in_context.xdc] for cell 'c_counter_binary_0'
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/ip/RP1_RM1_inst_1_c_counter_binary_0_0/RP1_RM1_inst_1_c_counter_binary_0_0/RP1_RM1_inst_1_c_counter_binary_0_0_in_context.xdc] for cell 'c_counter_binary_0'
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/RP1_RM1_inst_1_ooc.xdc]
+create_clock: Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 3259.508 ; gain = 50.227 ; free physical = 11992 ; free virtual = 305939
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.gen/sources_1/bd/top/bd/RP1_RM1_inst_1/RP1_RM1_inst_1_ooc.xdc]
+Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/RP1_RM1_inst_1_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/RP1_RM1_inst_1_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3259.508 ; gain = 0.000 ; free physical = 11992 ; free virtual = 305938
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+validate_noc  -part xc2ve3858-ssva2112-2MP-e-S -no_compile 
+INFO: [Vivado 12-29079] Run validate_noc command, to invoke NoC compiler, catch the DRC at design entry & populate the project level NoC view
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3270.414 ; gain = 0.000 ; free physical = 11978 ; free virtual = 305924
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 3270.414 ; gain = 308.426 ; free physical = 11972 ; free virtual = 305919
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc2ve3858-ssva2112-2MP-e-S
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 3278.418 ; gain = 316.430 ; free physical = 11972 ; free virtual = 305919
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 3278.418 ; gain = 316.430 ; free physical = 11972 ; free virtual = 305920
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:33 ; elapsed = 00:00:36 . Memory (MB): peak = 3278.418 ; gain = 316.430 ; free physical = 11971 ; free virtual = 305919
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 2064 (col length:188)
+BRAMs: 2684 (col length: RAMB18 190 RAMB36 95)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:35 ; elapsed = 00:00:38 . Memory (MB): peak = 3278.418 ; gain = 316.430 ; free physical = 11973 ; free virtual = 305922
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:25 ; elapsed = 00:01:29 . Memory (MB): peak = 4176.941 ; gain = 1214.953 ; free physical = 9450 ; free virtual = 303400
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:25 ; elapsed = 00:01:29 . Memory (MB): peak = 4176.941 ; gain = 1214.953 ; free physical = 9449 ; free virtual = 303399
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11328] No retiming is needed, due to no register satisfying retiming conditions
+INFO: [Synth 8-5816] Retiming module `RP1_RM1_inst_1`
+   Worst Slack before retiming is invalid and worst slack after retiming is invalid
+   Numbers of local forward move = 0, and local backward move = 0
+
+
+INFO: [Synth 8-5816] Retiming module `RP1_RM1_inst_1' done
+
+
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:25 ; elapsed = 00:01:30 . Memory (MB): peak = 4186.957 ; gain = 1224.969 ; free physical = 9433 ; free virtual = 303382
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5816] Retiming module `RP1_RM1_inst_1`
+   Worst Slack before retiming is invalid and worst slack after retiming is invalid
+   Numbers of local forward move = 0, and local backward move = 0
+
+
+INFO: [Synth 8-5816] Retiming module `RP1_RM1_inst_1' done
+
+
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:30 ; elapsed = 00:01:35 . Memory (MB): peak = 4392.770 ; gain = 1430.781 ; free physical = 8977 ; free virtual = 302924
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:30 ; elapsed = 00:01:35 . Memory (MB): peak = 4392.770 ; gain = 1430.781 ; free physical = 8977 ; free virtual = 302924
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:31 ; elapsed = 00:01:35 . Memory (MB): peak = 4392.770 ; gain = 1430.781 ; free physical = 8977 ; free virtual = 302924
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:31 ; elapsed = 00:01:35 . Memory (MB): peak = 4392.770 ; gain = 1430.781 ; free physical = 8977 ; free virtual = 302925
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:31 ; elapsed = 00:01:35 . Memory (MB): peak = 4392.770 ; gain = 1430.781 ; free physical = 8977 ; free virtual = 302925
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:31 ; elapsed = 00:01:35 . Memory (MB): peak = 4392.770 ; gain = 1430.781 ; free physical = 8976 ; free virtual = 302924
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+------------------------------------+----------+
+|      |BlackBox name                       |Instances |
++------+------------------------------------+----------+
+|1     |RP1_RM1_inst_1_axi_gpio_0_0         |         1|
+|2     |RP1_RM1_inst_1_axi_noc2_0_0         |         1|
+|3     |RP1_RM1_inst_1_c_counter_binary_0_0 |         1|
+|4     |RP1_RM1_inst_1_smartconnect_0_0     |         1|
++------+------------------------------------+----------+
+
+Report Cell Usage: 
++------+----------------------------------+------+
+|      |Cell                              |Count |
++------+----------------------------------+------+
+|1     |RP1_RM1_inst_1_axi_gpio_0         |     1|
+|2     |RP1_RM1_inst_1_axi_noc2_0         |     1|
+|3     |RP1_RM1_inst_1_c_counter_binary_0 |     1|
+|4     |RP1_RM1_inst_1_smartconnect_0     |     1|
++------+----------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:31 ; elapsed = 00:01:35 . Memory (MB): peak = 4392.770 ; gain = 1430.781 ; free physical = 8976 ; free virtual = 302924
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:13 ; elapsed = 00:01:17 . Memory (MB): peak = 4392.770 ; gain = 1258.199 ; free physical = 9122 ; free virtual = 303070
+Synthesis Optimization Complete : Time (s): cpu = 00:01:31 ; elapsed = 00:01:36 . Memory (MB): peak = 4392.770 ; gain = 1430.781 ; free physical = 9130 ; free virtual = 303078
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4392.770 ; gain = 0.000 ; free physical = 9131 ; free virtual = 303078
+INFO: [Constraints 18-6358] GCLK_DESKEW_DEFAULT not specified in Clock Expansion Window constraints config file for device xc2ve3858.  GCLK Deskew mode will be Off and cannot be enabled via GCLK_DESKEW override.
+INFO: [Constraints 18-5720] The default GCLK Deskew mode is Off.
+INFO: [Device 21-9335] Optimized delay calculation is enabled for this device.
+INFO: [Constraints 18-13227] Created floorplan with Advanced Flow Feature Set
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4392.770 ; gain = 0.000 ; free physical = 9275 ; free virtual = 303222
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 2203290c
+INFO: [Common 17-83] Releasing license: Synthesis
+17 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:00 ; elapsed = 00:02:12 . Memory (MB): peak = 4392.770 ; gain = 2500.898 ; free physical = 9298 ; free virtual = 303246
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 3148.259; main = 3114.927; forked = 174.195
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 5261.953; main = 4375.312; forked = 1035.992
+INFO: [Common 17-1381] The checkpoint '/group/bcapps/hvankaya/TDL-39039/Different_QoS/Different_QoS_1/Different_QoS_1.runs/RP1_RM1_inst_1_synth_1/RP1_RM1_inst_1.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file RP1_RM1_inst_1_utilization_synth.rpt -pb RP1_RM1_inst_1_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  8 21:55:48 2026...

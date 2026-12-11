@@ -1,0 +1,164 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Tue Dec  8 23:04:12 2026
+| Host         : xcoapps66 running 64-bit Ubuntu 20.04.6 LTS
+| Command      : report_drc -file route_report_drc_0.rpt -pb route_report_drc_0.pb -rpx route_report_drc_0.rpx
+| Design       : top_wrapper
+| Device       : xc2ve3858-ssva2112-2MP-e-S
+| Speed File   : -2MP
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 21
++------------+----------+-------------------------------+--------+
+| Rule       | Severity | Description                   | Checks |
++------------+----------+-------------------------------+--------+
+| AVALXA-267 | Warning  | CLK_DOM_COM_NC                | 1      |
+| AVALXA-271 | Warning  | CLK_DOM_COM_NC                | 2      |
+| AVALXA-272 | Warning  | CLK_DOM_COM_WF                | 6      |
+| DPIP-3     | Warning  | Input pipelining              | 1      |
+| DPOP-6     | Warning  | MREG Output pipelining        | 1      |
+| PDCNXA-2   | Warning  | RAMB36_X9_DINPA_RAMB36        | 7      |
+| REQPXA-43  | Warning  | RSTREG_REGCE_LAT_MODE_B_RAM36 | 1      |
+| REQPXA-65  | Warning  | RSTREG_REGCE_LAT_MODE_A_RAM36 | 1      |
+| RTSTAT-10  | Warning  | No routable loads             | 1      |
++------------+----------+-------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+AVALXA-267#1 Warning
+CLK_DOM_COM_NC  
+Cell top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_di_cnst_id.u_di_check_cnst_id/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_bram_1: When cell attribute CLOCK_DOMAINS=COMMON, if cell attribute WRITE_MODE_A and WRITE_MODE_B are not READ_FIRST, there may be address collision if the same address appears on both read and write ports resulting in unknown or corrupted data. It is suggested to confirm via unisim simulation with SIM_COLLISION_CHECK != NONE that an address collision never occurs and if so try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. See the FPGA Memory Resources User Guide for additional information.
+Related violations: <none>
+
+AVALXA-271#1 Warning
+CLK_DOM_COM_NC  
+Cell top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_di_cnst_id.u_di_check_cnst_id/xpm_fifo_sync_bresp_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_bram_0: When cell attribute CLOCK_DOMAINS=COMMON, if cell attribute WRITE_MODE_A and WRITE_MODE_B are not READ_FIRST, there may be address collision if the same address appears on both read and write ports resulting in unknown or corrupted data. It is suggested to confirm via unisim simulation with SIM_COLLISION_CHECK != NONE that an address collision never occurs and if so try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. See the FPGA Memory Resources User Guide for additional information.
+Related violations: <none>
+
+AVALXA-271#2 Warning
+CLK_DOM_COM_NC  
+Cell top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_di_cnst_id.u_di_check_cnst_id/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_bram_0: When cell attribute CLOCK_DOMAINS=COMMON, if cell attribute WRITE_MODE_A and WRITE_MODE_B are not READ_FIRST, there may be address collision if the same address appears on both read and write ports resulting in unknown or corrupted data. It is suggested to confirm via unisim simulation with SIM_COLLISION_CHECK != NONE that an address collision never occurs and if so try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. See the FPGA Memory Resources User Guide for additional information.
+Related violations: <none>
+
+AVALXA-272#1 Warning
+CLK_DOM_COM_WF  
+Cell top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/u_axi_inst_core/xpm_memory_sdpram_inst/xpm_memory_base_inst/gen_wr_a.gen_byte_narrow.for_mem_cols[1].mem_reg_bram_0: When cell attribute CLOCK_DOMAINS=COMMON, if cell attribute WRITE_MODE_A and WRITE_MODE_B are not READ_FIRST, there may be address collision if the same address appears on both read and write ports resulting in unknown or corrupted data. It is suggested to confirm via unisim simulation with SIM_COLLISION_CHECK != NONE that an address collision never occurs and if so try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. If address collision can be avoided, it is strongly suggested to change this mode to NO_CHANGE for better power characteristics. See the FPGA Memory Resources User Guide for additional information.
+Related violations: <none>
+
+AVALXA-272#2 Warning
+CLK_DOM_COM_WF  
+Cell top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/u_axi_inst_core/xpm_memory_sdpram_inst/xpm_memory_base_inst/gen_wr_a.gen_byte_narrow.for_mem_cols[1].mem_reg_bram_1: When cell attribute CLOCK_DOMAINS=COMMON, if cell attribute WRITE_MODE_A and WRITE_MODE_B are not READ_FIRST, there may be address collision if the same address appears on both read and write ports resulting in unknown or corrupted data. It is suggested to confirm via unisim simulation with SIM_COLLISION_CHECK != NONE that an address collision never occurs and if so try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. If address collision can be avoided, it is strongly suggested to change this mode to NO_CHANGE for better power characteristics. See the FPGA Memory Resources User Guide for additional information.
+Related violations: <none>
+
+AVALXA-272#3 Warning
+CLK_DOM_COM_WF  
+Cell top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/u_axi_inst_core/xpm_memory_sdpram_inst/xpm_memory_base_inst/gen_wr_a.gen_byte_narrow.for_mem_cols[1].mem_reg_bram_2: When cell attribute CLOCK_DOMAINS=COMMON, if cell attribute WRITE_MODE_A and WRITE_MODE_B are not READ_FIRST, there may be address collision if the same address appears on both read and write ports resulting in unknown or corrupted data. It is suggested to confirm via unisim simulation with SIM_COLLISION_CHECK != NONE that an address collision never occurs and if so try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. If address collision can be avoided, it is strongly suggested to change this mode to NO_CHANGE for better power characteristics. See the FPGA Memory Resources User Guide for additional information.
+Related violations: <none>
+
+AVALXA-272#4 Warning
+CLK_DOM_COM_WF  
+Cell top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/u_axi_inst_core/xpm_memory_sdpram_inst/xpm_memory_base_inst/gen_wr_a.gen_byte_narrow.for_mem_cols[1].mem_reg_bram_3: When cell attribute CLOCK_DOMAINS=COMMON, if cell attribute WRITE_MODE_A and WRITE_MODE_B are not READ_FIRST, there may be address collision if the same address appears on both read and write ports resulting in unknown or corrupted data. It is suggested to confirm via unisim simulation with SIM_COLLISION_CHECK != NONE that an address collision never occurs and if so try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. If address collision can be avoided, it is strongly suggested to change this mode to NO_CHANGE for better power characteristics. See the FPGA Memory Resources User Guide for additional information.
+Related violations: <none>
+
+AVALXA-272#5 Warning
+CLK_DOM_COM_WF  
+Cell top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/u_axi_inst_core/xpm_memory_sdpram_inst/xpm_memory_base_inst/gen_wr_a.gen_byte_narrow.for_mem_cols[1].mem_reg_bram_4: When cell attribute CLOCK_DOMAINS=COMMON, if cell attribute WRITE_MODE_A and WRITE_MODE_B are not READ_FIRST, there may be address collision if the same address appears on both read and write ports resulting in unknown or corrupted data. It is suggested to confirm via unisim simulation with SIM_COLLISION_CHECK != NONE that an address collision never occurs and if so try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. If address collision can be avoided, it is strongly suggested to change this mode to NO_CHANGE for better power characteristics. See the FPGA Memory Resources User Guide for additional information.
+Related violations: <none>
+
+AVALXA-272#6 Warning
+CLK_DOM_COM_WF  
+Cell top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/u_axi_inst_core/xpm_memory_sdpram_inst/xpm_memory_base_inst/gen_wr_a.gen_byte_narrow.for_mem_cols[1].mem_reg_bram_5: When cell attribute CLOCK_DOMAINS=COMMON, if cell attribute WRITE_MODE_A and WRITE_MODE_B are not READ_FIRST, there may be address collision if the same address appears on both read and write ports resulting in unknown or corrupted data. It is suggested to confirm via unisim simulation with SIM_COLLISION_CHECK != NONE that an address collision never occurs and if so try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. If address collision can be avoided, it is strongly suggested to change this mode to NO_CHANGE for better power characteristics. See the FPGA Memory Resources User Guide for additional information.
+Related violations: <none>
+
+DPIP-3#1 Warning
+Input pipelining  
+DSP top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/u_axi_inst_core/fifo_din0 input top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/u_axi_inst_core/fifo_din0/B[23:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPOP-6#1 Warning
+MREG Output pipelining  
+DSP top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/u_axi_inst_core/fifo_din0 multiplier stage top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/u_axi_inst_core/fifo_din0/P[57:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+PDCNXA-2#1 Warning
+RAMB36_X9_DINPA_RAMB36  
+Site RAMB36_X6Y74: For cell attribute RAMB36.WRITE_WIDTH_A=9, the DINPA[0] pin of the upper and lower BRAM sections must be connected together.
+Related violations: <none>
+
+PDCNXA-2#2 Warning
+RAMB36_X9_DINPA_RAMB36  
+Site RAMB36_X7Y78: For cell attribute RAMB36.WRITE_WIDTH_A=9, the DINPA[0] pin of the upper and lower BRAM sections must be connected together.
+Related violations: <none>
+
+PDCNXA-2#3 Warning
+RAMB36_X9_DINPA_RAMB36  
+Site RAMB36_X7Y79: For cell attribute RAMB36.WRITE_WIDTH_A=9, the DINPA[0] pin of the upper and lower BRAM sections must be connected together.
+Related violations: <none>
+
+PDCNXA-2#4 Warning
+RAMB36_X9_DINPA_RAMB36  
+Site RAMB36_X7Y82: For cell attribute RAMB36.WRITE_WIDTH_A=9, the DINPA[0] pin of the upper and lower BRAM sections must be connected together.
+Related violations: <none>
+
+PDCNXA-2#5 Warning
+RAMB36_X9_DINPA_RAMB36  
+Site RAMB36_X8Y77: For cell attribute RAMB36.WRITE_WIDTH_A=9, the DINPA[0] pin of the upper and lower BRAM sections must be connected together.
+Related violations: <none>
+
+PDCNXA-2#6 Warning
+RAMB36_X9_DINPA_RAMB36  
+Site RAMB36_X8Y78: For cell attribute RAMB36.WRITE_WIDTH_A=9, the DINPA[0] pin of the upper and lower BRAM sections must be connected together.
+Related violations: <none>
+
+PDCNXA-2#7 Warning
+RAMB36_X9_DINPA_RAMB36  
+Site RAMB36_X8Y79: For cell attribute RAMB36.WRITE_WIDTH_A=9, the DINPA[0] pin of the upper and lower BRAM sections must be connected together.
+Related violations: <none>
+
+REQPXA-43#1 Warning
+RSTREG_REGCE_LAT_MODE_B_RAM36  
+Cell top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_di_cnst_id.u_di_check_cnst_id/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_bram_0: When cell attribute DOB_REG=0, the REGCEBL/U and RSTREGBL/U pins in the RAMB36E5_INT (equivalent to REGCEB and RSTREGB in RAMB36E5) should either not be connected to an active signal or connected to the VCC and GND respectively.
+Related violations: <none>
+
+REQPXA-65#1 Warning
+RSTREG_REGCE_LAT_MODE_A_RAM36  
+Cell top_i/perf_axi_tg_0/inst/u_top_axi_mst/u_tg_top/gen_di_cnst_id.u_di_check_cnst_id/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_bram_0: When cell attribute DOA_REG=0, the REGCEAREGCEL/U and RSTREGARSTREGL/U pins in the RAMB36E5_INT (equivalent to REGCEAREGCE and RSTREGARSTREG in RAMB36E5) should either not be connected to an active signal or connected to VCC and GND respectively.
+Related violations: <none>
+
+RTSTAT-10#1 Warning
+No routable loads  
+4841 net(s) have no routable loads. The problem bus(es) and/or net(s) are axi_noc2/inst/M00_AXI_nsu/bd_54fd_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[21],
+axi_noc2/inst/M00_AXI_nsu/bd_54fd_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[22],
+axi_noc2/inst/M00_AXI_nsu/bd_54fd_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[23],
+axi_noc2/inst/M00_AXI_nsu/bd_54fd_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[24],
+axi_noc2/inst/M00_AXI_nsu/bd_54fd_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[25],
+axi_noc2/inst/M00_AXI_nsu/bd_54fd_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[26],
+axi_noc2/inst/M00_AXI_nsu/bd_54fd_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[27],
+axi_noc2/inst/M00_AXI_nsu/bd_54fd_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[28],
+axi_noc2/inst/M00_AXI_nsu/bd_54fd_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[29],
+axi_noc2/inst/M00_AXI_nsu/bd_54fd_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[30],
+axi_noc2/inst/M00_AXI_nsu/bd_54fd_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[31],
+axi_noc2/inst/M00_AXI_nsu/bd_54fd_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[32],
+axi_noc2/inst/M00_AXI_nsu/bd_54fd_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[33],
+axi_noc2/inst/M00_AXI_nsu/bd_54fd_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[34],
+axi_noc2/inst/M00_AXI_nsu/bd_54fd_M00_AXI_nsu_0_top_INST/IF_NOC_AXI_ARADDR[35]
+ (the first 15 of 971 listed).
+Related violations: <none>
+
+

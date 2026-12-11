@@ -1,0 +1,83 @@
+{
+	"version": "1.0",
+	"modules": {
+		"RP2_RM2_inst_0": {
+			"proto_instances": {
+				"/axi_noc2_0/S00_AXI": {
+					"interface": "xilinx.com:interface:aximm:1.0",
+					"ports": {
+						"ACLK": { "actual": "aclk0"},
+						"ARADDR": { "actual": "S00_AXI_araddr[63:0]"},
+						"ARBURST": { "actual": "S00_AXI_arburst[1:0]"},
+						"ARCACHE": { "actual": "S00_AXI_arcache[3:0]"},
+						"ARID": { "actual": "S00_AXI_arid[0:0]"},
+						"ARLEN": { "actual": "S00_AXI_arlen[7:0]"},
+						"ARLOCK": { "actual": "S00_AXI_arlock[0:0]"},
+						"ARPROT": { "actual": "S00_AXI_arprot[2:0]"},
+						"ARQOS": { "actual": "S00_AXI_arqos[3:0]"},
+						"ARREADY": { "actual": "S00_AXI_arready[0:0]"},
+						"ARREGION": { "actual": "S00_AXI_arregion[3:0]"},
+						"ARSIZE": { "actual": "S00_AXI_arsize[2:0]"},
+						"ARVALID": { "actual": "S00_AXI_arvalid[0:0]"},
+						"AWADDR": { "actual": "S00_AXI_awaddr[63:0]"},
+						"AWBURST": { "actual": "S00_AXI_awburst[1:0]"},
+						"AWCACHE": { "actual": "S00_AXI_awcache[3:0]"},
+						"AWID": { "actual": "S00_AXI_awid[0:0]"},
+						"AWLEN": { "actual": "S00_AXI_awlen[7:0]"},
+						"AWLOCK": { "actual": "S00_AXI_awlock[0:0]"},
+						"AWPROT": { "actual": "S00_AXI_awprot[2:0]"},
+						"AWQOS": { "actual": "S00_AXI_awqos[3:0]"},
+						"AWREADY": { "actual": "S00_AXI_awready[0:0]"},
+						"AWREGION": { "actual": "S00_AXI_awregion[3:0]"},
+						"AWSIZE": { "actual": "S00_AXI_awsize[2:0]"},
+						"AWUSER": { "actual": "S00_AXI_awuser[7:0]"},
+						"AWVALID": { "actual": "S00_AXI_awvalid[0:0]"},
+						"BID": { "actual": "S00_AXI_bid[0:0]"},
+						"BREADY": { "actual": "S00_AXI_bready[0:0]"},
+						"BRESP": { "actual": "S00_AXI_bresp[1:0]"},
+						"BVALID": { "actual": "S00_AXI_bvalid[0:0]"},
+						"RDATA": { "actual": "S00_AXI_rdata[31:0]"},
+						"RID": { "actual": "S00_AXI_rid[0:0]"},
+						"RLAST": { "actual": "S00_AXI_rlast[0:0]"},
+						"RREADY": { "actual": "S00_AXI_rready[0:0]"},
+						"RRESP": { "actual": "S00_AXI_rresp[1:0]"},
+						"RVALID": { "actual": "S00_AXI_rvalid[0:0]"},
+						"WDATA": { "actual": "S00_AXI_wdata[31:0]"},
+						"WLAST": { "actual": "S00_AXI_wlast[0:0]"},
+						"WREADY": { "actual": "S00_AXI_wready[0:0]"},
+						"WSTRB": { "actual": "S00_AXI_wstrb[3:0]"},
+						"WVALID": { "actual": "S00_AXI_wvalid[0:0]"}
+					}
+				},
+				"/axi_traffic_gen_0/M_AXI": {
+					"interface": "xilinx.com:interface:aximm:1.0",
+					"ports": {
+						"ACLK": { "actual": "s_axi_aclk"},
+						"ARESETN": { "actual": "s_axi_aresetn"},
+						"AWADDR": { "actual": "m_axi_awaddr[63:0]"},
+						"AWBURST": { "actual": "m_axi_awburst[1:0]"},
+						"AWCACHE": { "actual": "m_axi_awcache[3:0]"},
+						"AWID": { "actual": "m_axi_awid[0:0]"},
+						"AWLEN": { "actual": "m_axi_awlen[7:0]"},
+						"AWLOCK": { "actual": "m_axi_awlock[0:0]"},
+						"AWPROT": { "actual": "m_axi_awprot[2:0]"},
+						"AWQOS": { "actual": "m_axi_awqos[3:0]"},
+						"AWREADY": { "actual": "m_axi_awready"},
+						"AWSIZE": { "actual": "m_axi_awsize[2:0]"},
+						"AWUSER": { "actual": "m_axi_awuser[7:0]"},
+						"AWVALID": { "actual": "m_axi_awvalid"},
+						"BID": { "actual": "m_axi_bid[0:0]"},
+						"BREADY": { "actual": "m_axi_bready"},
+						"BRESP": { "actual": "m_axi_bresp[1:0]"},
+						"BVALID": { "actual": "m_axi_bvalid"},
+						"WDATA": { "actual": "m_axi_wdata[31:0]"},
+						"WLAST": { "actual": "m_axi_wlast"},
+						"WREADY": { "actual": "m_axi_wready"},
+						"WSTRB": { "actual": "m_axi_wstrb[3:0]"},
+						"WVALID": { "actual": "m_axi_wvalid"}
+					}
+				}
+			}
+		}
+	}
+}

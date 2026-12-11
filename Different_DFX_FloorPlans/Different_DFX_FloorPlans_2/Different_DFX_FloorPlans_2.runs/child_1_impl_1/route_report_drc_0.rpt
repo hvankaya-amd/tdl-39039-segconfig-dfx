@@ -1,0 +1,159 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Wed Dec  9 00:23:28 2026
+| Host         : xcoapps66 running 64-bit Ubuntu 20.04.6 LTS
+| Command      : report_drc -file route_report_drc_0.rpt -pb route_report_drc_0.pb -rpx route_report_drc_0.rpx
+| Design       : top_wrapper
+| Device       : xc2ve3858-ssva2112-2MP-e-S
+| Speed File   : -2MP
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 23
++-----------+----------+-------------------------+--------+
+| Rule      | Severity | Description             | Checks |
++-----------+----------+-------------------------+--------+
+| PDCN-1569 | Warning  | LUT equation term check | 22     |
+| RTSTAT-10 | Warning  | No routable loads       | 1      |
++-----------+----------+-------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+PDCN-1569#1 Warning
+LUT equation term check  
+Used physical LUT pin 'A1' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/Mar_fifo0/ATG_FF_0.addr_base_ff_reg[8]_i_1__3/LUTCY1_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/Mar_fifo0/ATG_FF_0.addr_base_ff_reg[8]_i_1__3 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/Mar_fifo0/ATG_FF_0.addr_base_ff_reg[8]_i_1__3/LUTCY1_INST/I2) in site SLICE_X171Y187 is not included in the LUT equation: 'O5=(A3*A2*A4*(~A5))+(A3*A2*(~A4)*A5)+(A3*(~A2)*A4*A5)+(A3*(~A2)*(~A4)*(~A5))+((~A3)*A2*A4*A5)+((~A3)*A2*(~A4)*(~A5))+((~A3)*(~A2)*A4*(~A5))+((~A3)*(~A2)*(~A4)*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#2 Warning
+LUT equation term check  
+Used physical LUT pin 'A1' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/Mar_fifo0/ATG_FF_0.addr_base_ff_reg[8]_i_1__3/LUTCY2_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/Mar_fifo0/ATG_FF_0.addr_base_ff_reg[8]_i_1__3 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/Mar_fifo0/ATG_FF_0.addr_base_ff_reg[8]_i_1__3/LUTCY2_INST/I2) in site SLICE_X171Y187 is not included in the LUT equation: 'O6=(A3*A2*A4*A5)+(A3*A2*(~A4))+(A3*(~A2)*A4)+(A3*(~A2)*(~A4)*A5)+((~A3)*A2*(~A4)*A5)+((~A3)*(~A2)*A4*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#3 Warning
+LUT equation term check  
+Used physical LUT pin 'A1' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/Mar_fifo0/ATG_FF_0.addr_base_ff_reg[9]_i_1__3/LUTCY1_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/Mar_fifo0/ATG_FF_0.addr_base_ff_reg[9]_i_1__3 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/Mar_fifo0/ATG_FF_0.addr_base_ff_reg[9]_i_1__3/LUTCY1_INST/I0) in site SLICE_X171Y187 is not included in the LUT equation: 'O5=(A3*A2*(~A5))+(A3*(~A2)*A5)+((~A3)*A4*A2*A5)+((~A3)*A4*(~A2)*(~A5))+((~A3)*(~A4)*A2*(~A5))+((~A3)*(~A4)*(~A2)*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#4 Warning
+LUT equation term check  
+Used physical LUT pin 'A1' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/Mar_fifo0/ATG_FF_0.addr_base_ff_reg[9]_i_1__3/LUTCY2_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/Mar_fifo0/ATG_FF_0.addr_base_ff_reg[9]_i_1__3 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/Mar_fifo0/ATG_FF_0.addr_base_ff_reg[9]_i_1__3/LUTCY2_INST/I0) in site SLICE_X171Y187 is not included in the LUT equation: 'O6=(A3*A4*A2*A5)+(A3*A4*(~A2))+(A3*(~A4)*A2*A5)+((~A3)*A4*(~A2)*A5)+((~A3)*(~A4)*A2*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#5 Warning
+LUT equation term check  
+Used physical LUT pin 'A2' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[7]_i_1/LUTCY1_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[7]_i_1 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[7]_i_1/LUTCY1_INST/I2) in site SLICE_X163Y184 is not included in the LUT equation: 'O5=(A4*A3*A1*(~A5))+(A4*A3*(~A1)*A5)+(A4*(~A3)*A1*A5)+(A4*(~A3)*(~A1)*(~A5))+((~A4)*A3*A1*A5)+((~A4)*A3*(~A1)*(~A5))+((~A4)*(~A3)*A1*(~A5))+((~A4)*(~A3)*(~A1)*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#6 Warning
+LUT equation term check  
+Used physical LUT pin 'A2' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[7]_i_1/LUTCY2_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[7]_i_1 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[7]_i_1/LUTCY2_INST/I2) in site SLICE_X163Y184 is not included in the LUT equation: 'O6=(A4*A3*A1*A5)+(A4*A3*(~A1))+(A4*(~A3)*A1)+(A4*(~A3)*(~A1)*A5)+((~A4)*A3*(~A1)*A5)+((~A4)*(~A3)*A1*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#7 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo1/ATG_FF_0.addr_base_ff_reg[8]_i_1__0/LUTCY1_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo1/ATG_FF_0.addr_base_ff_reg[8]_i_1__0 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo1/ATG_FF_0.addr_base_ff_reg[8]_i_1__0/LUTCY1_INST/I2) in site SLICE_X167Y184 is not included in the LUT equation: 'O5=(A1*A2*A4*(~A5))+(A1*A2*(~A4)*A5)+(A1*(~A2)*A4*A5)+(A1*(~A2)*(~A4)*(~A5))+((~A1)*A2*A4*A5)+((~A1)*A2*(~A4)*(~A5))+((~A1)*(~A2)*A4*(~A5))+((~A1)*(~A2)*(~A4)*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#8 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo1/ATG_FF_0.addr_base_ff_reg[8]_i_1__0/LUTCY2_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo1/ATG_FF_0.addr_base_ff_reg[8]_i_1__0 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo1/ATG_FF_0.addr_base_ff_reg[8]_i_1__0/LUTCY2_INST/I2) in site SLICE_X167Y184 is not included in the LUT equation: 'O6=(A1*A2*A4*A5)+(A1*A2*(~A4))+(A1*(~A2)*A4)+(A1*(~A2)*(~A4)*A5)+((~A1)*A2*(~A4)*A5)+((~A1)*(~A2)*A4*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#9 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo1/ATG_FF_0.addr_base_ff_reg[9]_i_1__0/LUTCY1_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo1/ATG_FF_0.addr_base_ff_reg[9]_i_1__0 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo1/ATG_FF_0.addr_base_ff_reg[9]_i_1__0/LUTCY1_INST/I0) in site SLICE_X167Y184 is not included in the LUT equation: 'O5=(A1*A2*(~A5))+(A1*(~A2)*A5)+((~A1)*A4*A2*A5)+((~A1)*A4*(~A2)*(~A5))+((~A1)*(~A4)*A2*(~A5))+((~A1)*(~A4)*(~A2)*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#10 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo1/ATG_FF_0.addr_base_ff_reg[9]_i_1__0/LUTCY2_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo1/ATG_FF_0.addr_base_ff_reg[9]_i_1__0 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo1/ATG_FF_0.addr_base_ff_reg[9]_i_1__0/LUTCY2_INST/I0) in site SLICE_X167Y184 is not included in the LUT equation: 'O6=(A1*A4*A2*A5)+(A1*A4*(~A2))+(A1*(~A4)*A2*A5)+((~A1)*A4*(~A2)*A5)+((~A1)*(~A4)*A2*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#11 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo3/ATG_FF_0.addr_base_ff_reg[9]_i_1__2/LUTCY1_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo3/ATG_FF_0.addr_base_ff_reg[9]_i_1__2 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo3/ATG_FF_0.addr_base_ff_reg[9]_i_1__2/LUTCY1_INST/I0) in site SLICE_X171Y185 is not included in the LUT equation: 'O5=(A1*A4*(~A5))+(A1*(~A4)*A5)+((~A1)*A2*A4*A5)+((~A1)*A2*(~A4)*(~A5))+((~A1)*(~A2)*A4*(~A5))+((~A1)*(~A2)*(~A4)*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#12 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo3/ATG_FF_0.addr_base_ff_reg[9]_i_1__2/LUTCY2_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo3/ATG_FF_0.addr_base_ff_reg[9]_i_1__2 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo3/ATG_FF_0.addr_base_ff_reg[9]_i_1__2/LUTCY2_INST/I0) in site SLICE_X171Y185 is not included in the LUT equation: 'O6=(A1*A2*A4*A5)+(A1*A2*(~A4))+(A1*(~A2)*A4*A5)+((~A1)*A2*(~A4)*A5)+((~A1)*(~A2)*A4*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#13 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[8]_i_1/LUTCY1_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[8]_i_1 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[8]_i_1/LUTCY1_INST/I2) in site SLICE_X163Y185 is not included in the LUT equation: 'O5=(A2*A4*A1*(~A5))+(A2*A4*(~A1)*A5)+(A2*(~A4)*A1*A5)+(A2*(~A4)*(~A1)*(~A5))+((~A2)*A4*A1*A5)+((~A2)*A4*(~A1)*(~A5))+((~A2)*(~A4)*A1*(~A5))+((~A2)*(~A4)*(~A1)*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#14 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[8]_i_1/LUTCY2_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[8]_i_1 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[8]_i_1/LUTCY2_INST/I2) in site SLICE_X163Y185 is not included in the LUT equation: 'O6=(A2*A4*A1*A5)+(A2*A4*(~A1))+(A2*(~A4)*A1)+(A2*(~A4)*(~A1)*A5)+((~A2)*A4*(~A1)*A5)+((~A2)*(~A4)*A1*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#15 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[9]_i_1/LUTCY1_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[9]_i_1 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[9]_i_1/LUTCY1_INST/I0) in site SLICE_X163Y185 is not included in the LUT equation: 'O5=(A1*A2*(~A5))+(A1*(~A2)*A5)+((~A1)*A4*A2*A5)+((~A1)*A4*(~A2)*(~A5))+((~A1)*(~A4)*A2*(~A5))+((~A1)*(~A4)*(~A2)*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#16 Warning
+LUT equation term check  
+Used physical LUT pin 'A3' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[9]_i_1/LUTCY2_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[9]_i_1 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_wr/Maw_fifow/ATG_FF_0.addr_base_ff_reg[9]_i_1/LUTCY2_INST/I0) in site SLICE_X163Y185 is not included in the LUT equation: 'O6=(A1*A4*A2*A5)+(A1*A4*(~A2))+(A1*(~A4)*A2*A5)+((~A1)*A4*(~A2)*A5)+((~A1)*(~A4)*A2*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#17 Warning
+LUT equation term check  
+Used physical LUT pin 'A4' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo2/ATG_FF_0.addr_base_ff_reg[8]_i_1__1/LUTCY1_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo2/ATG_FF_0.addr_base_ff_reg[8]_i_1__1 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo2/ATG_FF_0.addr_base_ff_reg[8]_i_1__1/LUTCY1_INST/I2) in site SLICE_X167Y177 is not included in the LUT equation: 'O5=(A2*A1*A3*(~A5))+(A2*A1*(~A3)*A5)+(A2*(~A1)*A3*A5)+(A2*(~A1)*(~A3)*(~A5))+((~A2)*A1*A3*A5)+((~A2)*A1*(~A3)*(~A5))+((~A2)*(~A1)*A3*(~A5))+((~A2)*(~A1)*(~A3)*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#18 Warning
+LUT equation term check  
+Used physical LUT pin 'A4' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo2/ATG_FF_0.addr_base_ff_reg[8]_i_1__1/LUTCY2_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo2/ATG_FF_0.addr_base_ff_reg[8]_i_1__1 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo2/ATG_FF_0.addr_base_ff_reg[8]_i_1__1/LUTCY2_INST/I2) in site SLICE_X167Y177 is not included in the LUT equation: 'O6=(A2*A1*A3*A5)+(A2*A1*(~A3))+(A2*(~A1)*A3)+(A2*(~A1)*(~A3)*A5)+((~A2)*A1*(~A3)*A5)+((~A2)*(~A1)*A3*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#19 Warning
+LUT equation term check  
+Used physical LUT pin 'A4' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo2/ATG_FF_0.addr_base_ff_reg[9]_i_1__1/LUTCY1_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo2/ATG_FF_0.addr_base_ff_reg[9]_i_1__1 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo2/ATG_FF_0.addr_base_ff_reg[9]_i_1__1/LUTCY1_INST/I0) in site SLICE_X167Y177 is not included in the LUT equation: 'O5=(A2*A1*(~A5))+(A2*(~A1)*A5)+((~A2)*A3*A1*A5)+((~A2)*A3*(~A1)*(~A5))+((~A2)*(~A3)*A1*(~A5))+((~A2)*(~A3)*(~A1)*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#20 Warning
+LUT equation term check  
+Used physical LUT pin 'A4' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo2/ATG_FF_0.addr_base_ff_reg[9]_i_1__1/LUTCY2_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo2/ATG_FF_0.addr_base_ff_reg[9]_i_1__1 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo2/ATG_FF_0.addr_base_ff_reg[9]_i_1__1/LUTCY2_INST/I0) in site SLICE_X167Y177 is not included in the LUT equation: 'O6=(A2*A3*A1*A5)+(A2*A3*(~A1))+(A2*(~A3)*A1*A5)+((~A2)*A3*(~A1)*A5)+((~A2)*(~A3)*A1*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#21 Warning
+LUT equation term check  
+Used physical LUT pin 'A4' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo3/ATG_FF_0.addr_base_ff_reg[8]_i_1__2/LUTCY1_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo3/ATG_FF_0.addr_base_ff_reg[8]_i_1__2 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo3/ATG_FF_0.addr_base_ff_reg[8]_i_1__2/LUTCY1_INST/I2) in site SLICE_X171Y185 is not included in the LUT equation: 'O5=(A3*A1*A2*(~A5))+(A3*A1*(~A2)*A5)+(A3*(~A1)*A2*A5)+(A3*(~A1)*(~A2)*(~A5))+((~A3)*A1*A2*A5)+((~A3)*A1*(~A2)*(~A5))+((~A3)*(~A1)*A2*(~A5))+((~A3)*(~A1)*(~A2)*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+PDCN-1569#22 Warning
+LUT equation term check  
+Used physical LUT pin 'A4' of cell top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo3/ATG_FF_0.addr_base_ff_reg[8]_i_1__2/LUTCY2_INST (in top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo3/ATG_FF_0.addr_base_ff_reg[8]_i_1__2 macro) (pin top_i/RP2/axi_traffic_gen_0/inst/ATG_MODE_AXI_BASIC_FULL.basic_n_full_top/mst_rd/ATG_M_R_OOO_F_YES.Mar_fifo3/ATG_FF_0.addr_base_ff_reg[8]_i_1__2/LUTCY2_INST/I2) in site SLICE_X171Y185 is not included in the LUT equation: 'O6=(A3*A1*A2*A5)+(A3*A1*(~A2))+(A3*(~A1)*A2)+(A3*(~A1)*(~A2)*A5)+((~A3)*A1*(~A2)*A5)+((~A3)*(~A1)*A2*A5)'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+Related violations: <none>
+
+RTSTAT-10#1 Warning
+No routable loads  
+41 net(s) have no routable loads. The problem bus(es) and/or net(s) are top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_ARREADY,
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_BRESP[1:0],
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_RDATA[31:0],
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_RID[0],
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_RLAST[0],
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_RRESP[1:0],
+top_i/RP2/axi_noc2_0/inst/S00_AXI_nmu/bd_32f6_S00_AXI_nmu_0_top_INST/IF_NOC_AXI_RVALID
+top_i/RP2/axi_traffic_gen_0/inst/ext_st_sync_flop_1/q.
+Related violations: <none>
+
+

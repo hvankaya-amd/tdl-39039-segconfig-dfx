@@ -1,0 +1,23 @@
+{
+  "SystemProperties": {
+    "DeviceName": "xc2ve3858"
+  },
+  "LogicalInstances": [
+    {
+      "Name": "axi_noc2_0/inst/S00_AXI_nmu",
+      "DesignName": "/axi_noc2_0/S00_AXI",
+      "IsMaster": true,
+      "CompType": "PL_NMU_2",
+      "Protocol": "AXI_MM",
+      "ReadTC": "BE",
+      "WriteTC": "BE",
+      "AxiDataWidth": 32,
+      "SysAddresses": [],
+      "SimMetaData": {
+        "IPName": "bd_32f6_S00_AXI_nmu_0"
+      },
+      "ExternalConn": "axi_noc2_0/inst/M00_INI M00_INI"
+    }
+  ],
+  "Paths": []
+}

@@ -1,0 +1,8 @@
+vhdl xil_defaultlib  \
+"../../../bd/top/ip/top_util_ds_buf_0_0/util_ds_buf.vhd" \
+"../../../bd/top/ip/top_util_ds_buf_0_0/sim/top_util_ds_buf_0_0.vhd" \
+"../../../bd/top/ip/top_proc_sys_reset_0_0/sim/top_proc_sys_reset_0_0.vhd" \
+"../../../bd/top/ip/top_sim_trig_0_0/ip_0/sim/axi_apb_bridge_0.vhd" \
+
+# Do not sort compile order
+nosort

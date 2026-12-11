@@ -1,0 +1,356 @@
+{
+  "SystemProperties": {
+    "Frequency": 1000,
+    "DeviceName": "xc2ve3858"
+  },
+  "LogicalInstances": [
+    {
+      "Name": "axi_noc_0/inst/MC0_ddrc",
+      "DesignName": "/axi_noc_0/ddrmc",
+      "IsMaster": false,
+      "CompType": "DDR5E",
+      "Protocol": "AXI_MM",
+      "Ports": [
+        "PORT0"
+      ],
+      "SysAddresses": [
+        {
+          "Base": "0x0",
+          "Size": "0x80000000"
+        },
+        {
+          "Base": "0x800000000",
+          "Size": "0x80000000"
+        }
+      ],
+      "MemoryParams": {
+        "Component_Name": "bd_d0e7_MC0_ddrc_0",
+        "DDRMC5_CONTROLLERTYPE": "LPDDR5_SDRAM",
+        "DDRMC5_DATA_WIDTH": "32",
+        "DDRMC5_DEVICE_TYPE": "Components",
+        "DDRMC5_DRAM_WIDTH": "x16",
+        "DDRMC5_F0_TCK": "938",
+        "DDRMC5_F1_TCK": "938",
+        "DDRMC5_MEMORY_DENSITY": "4GB",
+        "DDRMC5_NUM_CH": "1",
+        "MC_CHAN_REGION0": "DDR_CH0_LEGACY",
+        "MC_CHAN_REGION0_BASEADDR": "0x0",
+        "MC_CHAN_REGION0_RANGE": "0x80000000",
+        "MC_CHAN_REGION1": "DDR_CH0_MED",
+        "MC_CHAN_REGION1_BASEADDR": "0x800000000",
+        "MC_CHAN_REGION1_RANGE": "0x800000000",
+        "MC_MEMORY_CAPACITY": "4GB"
+      }
+    },
+    {
+      "Name": "axi_noc_0/inst/S00_AXI_nmu",
+      "DesignName": "/axi_noc_0/S00_AXI",
+      "IsMaster": true,
+      "CompType": "PS_CCI_NMU_2",
+      "Protocol": "AXI_MM",
+      "ReadTC": "BE",
+      "WriteTC": "BE",
+      "SysAddresses": [],
+      "SimMetaData": {
+        "IPName": "bd_d0e7_S00_AXI_nmu_0"
+      }
+    },
+    {
+      "Name": "axi_noc_0/inst/S01_AXI_nmu",
+      "DesignName": "/axi_noc_0/S01_AXI",
+      "IsMaster": true,
+      "CompType": "PS_CCI_NMU_2",
+      "Protocol": "AXI_MM",
+      "ReadTC": "BE",
+      "WriteTC": "BE",
+      "SysAddresses": [],
+      "SimMetaData": {
+        "IPName": "bd_d0e7_S01_AXI_nmu_0"
+      }
+    },
+    {
+      "Name": "axi_noc_0/inst/S02_AXI_nmu",
+      "DesignName": "/axi_noc_0/S02_AXI",
+      "IsMaster": true,
+      "CompType": "PS_CCI_NMU_2",
+      "Protocol": "AXI_MM",
+      "ReadTC": "BE",
+      "WriteTC": "BE",
+      "SysAddresses": [],
+      "SimMetaData": {
+        "IPName": "bd_d0e7_S02_AXI_nmu_0"
+      }
+    },
+    {
+      "Name": "axi_noc_0/inst/S03_AXI_nmu",
+      "DesignName": "/axi_noc_0/S03_AXI",
+      "IsMaster": true,
+      "CompType": "PS_CCI_NMU_2",
+      "Protocol": "AXI_MM",
+      "ReadTC": "BE",
+      "WriteTC": "BE",
+      "SysAddresses": [],
+      "SimMetaData": {
+        "IPName": "bd_d0e7_S03_AXI_nmu_0"
+      }
+    },
+    {
+      "Name": "axi_noc_0/inst/S04_AXI_nmu",
+      "DesignName": "/axi_noc_0/S04_AXI",
+      "IsMaster": true,
+      "CompType": "PS_CCI_NMU_2",
+      "Protocol": "AXI_MM",
+      "ReadTC": "BE",
+      "WriteTC": "BE",
+      "SysAddresses": [],
+      "SimMetaData": {
+        "IPName": "bd_d0e7_S04_AXI_nmu_0"
+      }
+    },
+    {
+      "Name": "axi_noc_0/inst/S05_AXI_nmu",
+      "DesignName": "/axi_noc_0/S05_AXI",
+      "IsMaster": true,
+      "CompType": "PS_CCI_NMU_2",
+      "Protocol": "AXI_MM",
+      "ReadTC": "BE",
+      "WriteTC": "BE",
+      "SysAddresses": [],
+      "SimMetaData": {
+        "IPName": "bd_d0e7_S05_AXI_nmu_0"
+      }
+    },
+    {
+      "Name": "axi_noc_0/inst/S06_AXI_nmu",
+      "DesignName": "/axi_noc_0/S06_AXI",
+      "IsMaster": true,
+      "CompType": "PS_CCI_NMU_2",
+      "Protocol": "AXI_MM",
+      "ReadTC": "BE",
+      "WriteTC": "BE",
+      "SysAddresses": [],
+      "SimMetaData": {
+        "IPName": "bd_d0e7_S06_AXI_nmu_0"
+      }
+    },
+    {
+      "Name": "axi_noc_0/inst/S07_AXI_nmu",
+      "DesignName": "/axi_noc_0/S07_AXI",
+      "IsMaster": true,
+      "CompType": "PS_CCI_NMU_2",
+      "Protocol": "AXI_MM",
+      "ReadTC": "BE",
+      "WriteTC": "BE",
+      "SysAddresses": [],
+      "SimMetaData": {
+        "IPName": "bd_d0e7_S07_AXI_nmu_0"
+      }
+    },
+    {
+      "Name": "axi_noc_0/inst/S08_AXI_rpu",
+      "DesignName": "/axi_noc_0/S08_AXI",
+      "IsMaster": true,
+      "CompType": "RPU_NMU_2",
+      "Protocol": "AXI_MM",
+      "ReadTC": "BE",
+      "WriteTC": "BE",
+      "SysAddresses": [],
+      "SimMetaData": {
+        "IPName": "bd_d0e7_S08_AXI_rpu_0"
+      }
+    },
+    {
+      "Name": "axi_noc_0/inst/S09_AXI_nmu",
+      "DesignName": "/axi_noc_0/S09_AXI",
+      "IsMaster": true,
+      "CompType": "PMC_NMU_2",
+      "Protocol": "AXI_MM",
+      "ReadTC": "BE",
+      "WriteTC": "BE",
+      "SysAddresses": [],
+      "SimMetaData": {
+        "IPName": "bd_d0e7_S09_AXI_nmu_0"
+      }
+    },
+    {
+      "Name": "axi_noc_0/inst/S10_AXI_nmu",
+      "DesignName": "/axi_noc_0/S10_AXI",
+      "IsMaster": true,
+      "CompType": "PL_NMU_2",
+      "Protocol": "AXI_MM",
+      "ReadTC": "BE",
+      "WriteTC": "BE",
+      "AxiDataWidth": 512,
+      "SysAddresses": [],
+      "SimMetaData": {
+        "IPName": "bd_d0e7_S10_AXI_nmu_0"
+      }
+    }
+  ],
+  "Paths": [
+    {
+      "Phase": 0,
+      "From": "axi_noc_0/inst/S00_AXI_nmu",
+      "To": "axi_noc_0/inst/MC0_ddrc",
+      "Port": "PORT0",
+      "CommType": "MM_ReadWrite",
+      "ReadBW": 100,
+      "ReadLatency": 300,
+      "ReadAvgBurst": 4,
+      "WriteBW": 100,
+      "WriteLatency": 300,
+      "WriteAvgBurst": 4,
+      "WriteOrder": "relaxed",
+      "InitialBoot": true
+    },
+    {
+      "Phase": 0,
+      "From": "axi_noc_0/inst/S01_AXI_nmu",
+      "To": "axi_noc_0/inst/MC0_ddrc",
+      "Port": "PORT0",
+      "CommType": "MM_ReadWrite",
+      "ReadBW": 100,
+      "ReadLatency": 300,
+      "ReadAvgBurst": 4,
+      "WriteBW": 100,
+      "WriteLatency": 300,
+      "WriteAvgBurst": 4,
+      "WriteOrder": "relaxed",
+      "InitialBoot": true
+    },
+    {
+      "Phase": 0,
+      "From": "axi_noc_0/inst/S02_AXI_nmu",
+      "To": "axi_noc_0/inst/MC0_ddrc",
+      "Port": "PORT0",
+      "CommType": "MM_ReadWrite",
+      "ReadBW": 100,
+      "ReadLatency": 300,
+      "ReadAvgBurst": 4,
+      "WriteBW": 100,
+      "WriteLatency": 300,
+      "WriteAvgBurst": 4,
+      "WriteOrder": "relaxed",
+      "InitialBoot": true
+    },
+    {
+      "Phase": 0,
+      "From": "axi_noc_0/inst/S03_AXI_nmu",
+      "To": "axi_noc_0/inst/MC0_ddrc",
+      "Port": "PORT0",
+      "CommType": "MM_ReadWrite",
+      "ReadBW": 100,
+      "ReadLatency": 300,
+      "ReadAvgBurst": 4,
+      "WriteBW": 100,
+      "WriteLatency": 300,
+      "WriteAvgBurst": 4,
+      "WriteOrder": "relaxed",
+      "InitialBoot": true
+    },
+    {
+      "Phase": 0,
+      "From": "axi_noc_0/inst/S04_AXI_nmu",
+      "To": "axi_noc_0/inst/MC0_ddrc",
+      "Port": "PORT0",
+      "CommType": "MM_ReadWrite",
+      "ReadBW": 100,
+      "ReadLatency": 300,
+      "ReadAvgBurst": 4,
+      "WriteBW": 100,
+      "WriteLatency": 300,
+      "WriteAvgBurst": 4,
+      "WriteOrder": "relaxed",
+      "InitialBoot": true
+    },
+    {
+      "Phase": 0,
+      "From": "axi_noc_0/inst/S05_AXI_nmu",
+      "To": "axi_noc_0/inst/MC0_ddrc",
+      "Port": "PORT0",
+      "CommType": "MM_ReadWrite",
+      "ReadBW": 100,
+      "ReadLatency": 300,
+      "ReadAvgBurst": 4,
+      "WriteBW": 100,
+      "WriteLatency": 300,
+      "WriteAvgBurst": 4,
+      "WriteOrder": "relaxed",
+      "InitialBoot": true
+    },
+    {
+      "Phase": 0,
+      "From": "axi_noc_0/inst/S06_AXI_nmu",
+      "To": "axi_noc_0/inst/MC0_ddrc",
+      "Port": "PORT0",
+      "CommType": "MM_ReadWrite",
+      "ReadBW": 100,
+      "ReadLatency": 300,
+      "ReadAvgBurst": 4,
+      "WriteBW": 100,
+      "WriteLatency": 300,
+      "WriteAvgBurst": 4,
+      "WriteOrder": "relaxed",
+      "InitialBoot": true
+    },
+    {
+      "Phase": 0,
+      "From": "axi_noc_0/inst/S07_AXI_nmu",
+      "To": "axi_noc_0/inst/MC0_ddrc",
+      "Port": "PORT0",
+      "CommType": "MM_ReadWrite",
+      "ReadBW": 100,
+      "ReadLatency": 300,
+      "ReadAvgBurst": 4,
+      "WriteBW": 100,
+      "WriteLatency": 300,
+      "WriteAvgBurst": 4,
+      "WriteOrder": "relaxed",
+      "InitialBoot": true
+    },
+    {
+      "Phase": 0,
+      "From": "axi_noc_0/inst/S08_AXI_rpu",
+      "To": "axi_noc_0/inst/MC0_ddrc",
+      "Port": "PORT0",
+      "CommType": "MM_ReadWrite",
+      "ReadBW": 100,
+      "ReadLatency": 300,
+      "ReadAvgBurst": 4,
+      "WriteBW": 100,
+      "WriteLatency": 300,
+      "WriteAvgBurst": 4,
+      "WriteOrder": "relaxed",
+      "InitialBoot": true
+    },
+    {
+      "Phase": 0,
+      "From": "axi_noc_0/inst/S09_AXI_nmu",
+      "To": "axi_noc_0/inst/MC0_ddrc",
+      "Port": "PORT0",
+      "CommType": "MM_ReadWrite",
+      "ReadBW": 100,
+      "ReadLatency": 300,
+      "ReadAvgBurst": 4,
+      "WriteBW": 100,
+      "WriteLatency": 300,
+      "WriteAvgBurst": 4,
+      "WriteOrder": "relaxed",
+      "InitialBoot": true
+    },
+    {
+      "Phase": 0,
+      "From": "axi_noc_0/inst/S10_AXI_nmu",
+      "To": "axi_noc_0/inst/MC0_ddrc",
+      "Port": "PORT0",
+      "CommType": "MM_ReadWrite",
+      "ReadBW": 4000,
+      "ReadLatency": 300,
+      "ReadAvgBurst": 4,
+      "WriteBW": 4000,
+      "WriteLatency": 300,
+      "WriteAvgBurst": 4,
+      "WriteOrder": "relaxed"
+    }
+  ]
+}
